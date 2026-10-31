@@ -4,6 +4,8 @@ Workspace baru untuk uji coba terisolasi dan pengembangan UI PT Agrinas Palma Nu
 
 ## Acuan utama
 
+[Peta Dokumentasi](docs/PETA_DOKUMENTASI.md) menjelaskan lokasi ketentuan, riwayat keputusan dan arsip PRD sebelum restrukturisasi. Ketentuan visual serta ketentuan teknis PRD yang dipindahkan ke lampiran Desain Teknis tetap wajib; skenario minimum asli tersedia pada Checklist.
+
 [PRD v2.8 Final](PRD_Dashboard_Monitoring_AlatBerat_v2_8.md), ditetapkan 26 Oktober 2026, adalah acuan aktif. Ketentuan bisnis mengikuti dokumen ini, bukan kode, mockup atau contoh skill versi lama yang bertentangan. Versi 2.7 tetap disimpan sebagai arsip di folder sebelumnya.
 
 Mulai pekerjaan dari [Aturan Proyek — AGENTS.md](AGENTS.md), yang memuat ketentuan wajib pemilik untuk seluruh workspace. Lanjutkan ke [Pedoman Pengembangan](PANDUAN_PENGEMBANGAN.md) untuk batas tahap, peta rujukan PRD, konflik panduan lama, struktur berkas, aturan revisi dan kriteria penyelesaian.
@@ -58,6 +60,8 @@ Fix Version 2.8/
 - `uji-coba/`: skrip pemeriksaan, bukti prototipe, serta harness dan catatan lingkungan Google Tahap 4.
 
 ## Status dan urutan kerja
+
+**Restrukturisasi dokumentasi, 31 Oktober 2026:** riwayat, ketentuan visual, ketentuan teknis yang disetujui, dan skenario minimum ditautkan dari PRD ke dokumen pendamping. Peta blok dan arsip mempertahankan keterlacakan PRD awal. Ini pekerjaan dokumentasi; status aplikasi, hasil uji terdahulu, dan empat temuan audit tidak berubah.
 
 Tahap 1 menghasilkan pedoman pengembangan dan penyelarasan acuan. Tahap 2 menghasilkan Desain Teknis DT-1 dan Checklist CP-1. **Tahap 3 menghasilkan komponen UI bersama serta prototipe Login, Input Harian, Monitoring dan Rekap Kebun (27 Oktober 2026), dengan data dummy dan pemeriksaan lokal desktop/mobile.** Aturan kerja tetap AGENTS.md. PRD final, Desain Teknis dan Checklist tidak diubah pada Tahap 3.
 

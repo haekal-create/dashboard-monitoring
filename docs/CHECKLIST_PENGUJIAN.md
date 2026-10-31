@@ -287,3 +287,162 @@ Tahap hanya boleh dinyatakan selesai setelah skenario terkait dan variasinya tel
 
 Untuk pilot, pastikan seluruh skenario wajib yang relevan pada implementasi telah lulus, tidak ada cacat keamanan/integritas/konsistensi kritis, ekspor diperiksa visual, dan pemilik menerima batas kapasitas yang terukur. Jangan menyebut seluruh aplikasi aman/100% bebas cacat hanya karena PRD atau kedua dokumen ini telah selesai.
 
+## Lampiran — Skenario Minimum dari PRD v2.8
+Skenario di bawah dipertahankan dari PRD sebelum restrukturisasi. ID DOC merupakan indeks tambahan, terpisah dari 120 skenario CP-1; status awal bukan pernyataan hasil uji. Hasil nyata tetap dicatat pada bukti pelaksanaan.
+<a id="skenario-prd-7-6-8"></a>
+### Skenario PRD 7.6.8
+| ID | Skenario | Hasil yang diwajibkan | Status awal |
+|---|---|---|---|
+| DOC-PRD-7.6.8-01 | Sumber berisi 50 Selesai dan 3 Progres sesuai periode/wilayah | Dashboard dan Rekap menghitung 50; Data Monitoring Status Semua memiliki 53 catatan dan pembagian administratif 50/3. | Belum diuji |
+| DOC-PRD-7.6.8-02 | Matriks GENSET Rusak Berat = 1; terdapat pula 2 GENSET Rusak Berat berstatus Progres | Lihat Data membawa Status Selesai dan Kondisi Rusak Berat sehingga hasil 1 jika sumber belum berubah; bukan 3. | Belum diuji |
+| DOC-PRD-7.6.8-03 | Dua laporan berbeda memiliki seluruh atribut sama | Tetap dua catatan/kontribusi sesuai Record ID; tidak disatukan atau dianggap satu aset teridentifikasi. | Belum diuji |
+| DOC-PRD-7.6.8-04 | Meter 0, operator/tahun opsional kosong pada laporan Selesai | Tetap dihitung; kosong opsional bukan kesalahan dan 0 bukan kosong. | Belum diuji |
+| DOC-PRD-7.6.8-05 | Laporan tanggal 1 disubmit tanggal 2 | Filter operasional tanggal 1 menemukan laporan; urutan Data Monitoring berdasarkan waktu submit sebenarnya. | Belum diuji |
+| DOC-PRD-7.6.8-06 | User mengedit Selesai, memindah tanggal, mengubah ke Progres, atau menghapus | Pemuatan berikutnya mengikuti nilai/periode/status/keberadaan terbaru, tanpa duplikasi. Rekap historis dapat berubah; layar terbuka tidak dijanjikan push otomatis. | Belum diuji |
+| DOC-PRD-7.6.8-07 | Hasil filter 100 catatan, satu halaman menampilkan 25 | Jumlah hasil/agregat berasal dari seluruh 100; ekspor Data Monitoring seluruh hasil berisi 100, bukan 25. | Belum diuji |
+| DOC-PRD-7.6.8-08 | Setelah halaman 1 dimuat, User menambah/menghapus/mengedit laporan sebelum Admin/Viewer meminta halaman 2 | Jika hasil lama masih tersedia dan terverifikasi, halaman 2 serta jumlah hasil tetap memakai versi dan waktu data yang sama tanpa laporan berulang/terlewat. Jika tidak dapat dipastikan, halaman 2 pengganti tidak ditampilkan; beri pemberitahuan dan minta Muat Ulang. Setelah berhasil, kembali ke halaman 1 dengan filter tetap dan jumlah/baris terbaru; jangan mencampur dua versi. | Belum diuji |
+| DOC-PRD-7.6.8-09 | Hasil pagination tidak tersedia atau tidak terverifikasi, lalu respons halaman lama tiba setelah Muat Ulang | Jangan menyatakan hasil 0 atau mengizinkan ekspor dari versi tidak terverifikasi. Respons lama diabaikan; hanya hasil pemuatan terbaru yang sah boleh mengganti daftar/jumlah/waktu data. | Belum diuji |
+| DOC-PRD-7.6.8-10 | Filter berubah atau Muat Ulang berulang; respons lama tiba terakhir | Hanya respons terbaru diterapkan, tidak mencampur angka/baris/grafik/konteks/waktu. | Belum diuji |
+| DOC-PRD-7.6.8-11 | Pemuatan gagal dibandingkan pembacaan sukses tanpa hasil | Gagal menampilkan kesalahan dan keluaran tidak tersedia; sukses kosong menampilkan 0/keadaan kosong dan keluaran kosong yang sah boleh dibuat. | Belum diuji |
+| DOC-PRD-7.6.8-12 | Data berubah sebelum ekspor dan isi hasil lengkap lama tidak dapat diverifikasi lagi | Minta Muat Ulang; jangan ekspor nilai terbaru/halaman parsial sebagai hasil tampilan lama. | Belum diuji |
+| DOC-PRD-7.6.8-13 | Filter Bulan/Kuartal aktif bersamaan, tanggal keluar periode, Regional/Rincian tidak cocok induk | Selaraskan pilihan sebelum pemuatan dan tolak parameter tidak sah di server; jangan memuat konteks campuran. | Belum diuji |
+| DOC-PRD-7.6.8-14 | Buka Monitoring langsung, buka dari Lihat Data, lalu Muat Ulang | Langsung: bulan berjalan/Tanggal kosong; dari Dashboard: konteks dibawa dan Selesai; Muat Ulang mempertahankan filter. Executive tetap default hari ini. | Belum diuji |
+| DOC-PRD-7.6.8-15 | Viewer meminta daftar/Detail/Excel/PDF/Print, lalu mencoba Edit atau akses Master/Log; User meminta nasional | Baca/keluaran Viewer yang sah diizinkan; aksi ubah/pengelolaan dan akses nasional User ditolak server. | Belum diuji |
+| DOC-PRD-7.6.8-16 | Rekap Admin dibandingkan Rekap User dan laporan nasional lama | Admin/Viewer menampilkan individual Selesai dalam 23 kolom termasuk Keterangan Rusak; User tetap format 7.10 dan kedua status. Format agregat lama tidak dijalankan bersamaan. | Belum diuji |
+| DOC-PRD-7.6.8-17 | Matriks GENSET berisi Baik 3, Ringan 2, Sedang 1, Berat 0 | Grafik GENSET satu batang horizontal bertumpuk total 6 dengan segmen 3/2/1/0, bukan 6 aset atau grafik 100%; grafik/matriks/keluaran sama. | Belum diuji |
+| DOC-PRD-7.6.8-18 | Data Monitoring ditampilkan dengan 11 kolom termasuk tombol Detail | Excel/PDF/Print berisi 10 kolom informasi tanpa tombol/kolom Detail, meliputi seluruh hasil filter terverifikasi. | Belum diuji |
+| DOC-PRD-7.6.8-19 | Laporan Selesai Rusak Berat memiliki Keterangan Rusak panjang | Rekap layar dan Excel/PDF/Print memuat keterangannya pada kolom setelah Kondisi, tidak hanya di Detail atau dipotong diam-diam. | Belum diuji |
+| DOC-PRD-7.6.8-20 | Type/No Mesin bernilai teks dengan nol awal, isian opsional kosong, dan Liter 0 | Keluaran menjaga teks/nol awal, kosong tetap kosong, Liter tetap angka 0,00; teks pengguna tidak menjadi rumus. | Belum diuji |
+| DOC-PRD-7.6.8-21 | Laporan operasional tanggal 1 disimpan tanggal 2, Progres kemudian menjadi Selesai | Tanggal Input Rekap Admin/Viewer tetap tanggal 1; setelah pemuatan baru tampil sebagai satu baris pada Record ID yang sama, bukan dua atau tanggal 2. | Belum diuji |
+| DOC-PRD-7.6.8-22 | CP1 memiliki 4 GENSET, CP2 memiliki 3 GENSET di master berlaku | Filter CP1: 4 aset GENSET; Regional yang memuat keduanya: 7 ditambah Kebun lain yang sesuai. Mengubah periode laporan tidak mengubah aset posisi hari ini. Matriks Kondisi tetap menghitung laporan, bukan angka 4/7. | Belum diuji |
+| DOC-PRD-7.6.8-23 | Laporan KM, HM, JAM berada pada hasil yang sama | Tidak ada total meter campuran/faktor rata-rata langsung atau klaim konsumsi aktual/RFU/aset unik. | Belum diuji |
+
+<a id="skenario-prd-8-7"></a>
+### Skenario PRD 8.7
+| ID | Skenario | Hasil yang diwajibkan | Status awal |
+|---|---|---|---|
+| DOC-PRD-8.7-01 | Filter satu Tanggal operasional; laporan tanggal itu disubmit belakangan | Laporan Selesai tetap masuk tanggal operasional tersebut, bukan tanggal submit. | Belum diuji |
+| DOC-PRD-8.7-02 | Tanggal keluar dari Tahun/Bulan/Kuartal aktif | Selaraskan pilihan atau tolak kombinasi; jangan menghitung konteks campuran. | Belum diuji |
+| DOC-PRD-8.7-03 | Jenis = Mesin, tanpa filter Rincian | Semua Rincian kategori Mesin yang sesuai konteks masuk; kategori lain tidak ikut. | Belum diuji |
+| DOC-PRD-8.7-04 | Dua Selesai sama tanggal/Kebun/Rincian/Type: 10,00 dan 4,00 Liter | Satu baris Rekap 14,00 Liter, dua laporan berkontribusi; dua Record ID/pasangan sumber tetap. | Belum diuji |
+| DOC-PRD-8.7-05 | Tambahan Progres 20,00 Liter pada kelompok yang sama | Tidak mengubah total 14,00 atau jumlah dua laporan berkontribusi. | Belum diuji |
+| DOC-PRD-8.7-06 | Type sama pada Kebun berbeda atau tanggal operasional berbeda | Baris/kelompok terpisah. | Belum diuji |
+| DOC-PRD-8.7-07 | Satu laporan Selesai 0,00 Liter | Kelompok tetap sah bernilai 0,00; tidak menambah Jumlah Laporan Berkontribusi positif. | Belum diuji |
+| DOC-PRD-8.7-08 | Satu aset dilaporkan 30 hari dengan Liter positif | Dapat menghasilkan 30 laporan berkontribusi dan 30 kelompok tanggal; bukan 30 aset master. | Belum diuji |
+| DOC-PRD-8.7-09 | Penjumlahan seluruh baris Rekap dibandingkan Dashboard | Sama untuk filter/status sumber/hasil pemuatan yang sama; bukan jumlah halaman terlihat saja. | Belum diuji |
+| DOC-PRD-8.7-10 | Jenis = Semua dan sumber sukses | Dua grafik batang biasa per Jenis/per Rincian; setiap penjumlahan grafik sama dengan total estimasi Liter, bukan jumlah aset/laporan. | Belum diuji |
+| DOC-PRD-8.7-11 | Jenis = Mesin | Pada data awal grafik memuat lima Rincian Mesin; sesudah Admin menambah Rincian Mesin, seluruh tambahan ikut menurut urutan master. Tanpa dropdown filter Rincian tambahan. | Belum diuji |
+| DOC-PRD-8.7-12 | Tanggal = 22 Oktober 2026 | Total dan komposisi hanya untuk tanggal itu; tren bulanan tidak ditampilkan meskipun Bulan/Kuartal juga menjadi konteks filter. | Belum diuji |
+| DOC-PRD-8.7-13 | Tanggal kosong, Kuartal II aktif | Grafik garis mengikuti April–Mei–Juni dan jumlah ketiga bulan sama dengan total periode. | Belum diuji |
+| DOC-PRD-8.7-14 | Tanggal/Bulan/Kuartal kosong dan Tahun dipilih | Grafik garis Januari–Desember dalam Tahun itu; tidak memakai data dari luar Tahun. | Belum diuji |
+| DOC-PRD-8.7-15 | Satu Bulan dipilih tanpa Tanggal | Total/komposisi untuk bulan tersebut; tidak menambah tren harian yang belum disetujui. | Belum diuji |
+| DOC-PRD-8.7-16 | Kedua halaman BBM dibuka pertama kali | Tahun/Bulan berjalan server Asia/Jakarta; Tanggal/Kuartal kosong; CRO/Regional/Kebun/Jenis Semua. | Belum diuji |
+| DOC-PRD-8.7-17 | Dua laporan Selesai positif digabung satu kelompok Rekap | Informasi bawah total menyebut dua laporan berkontribusi, bukan satu kelompok/aset. | Belum diuji |
+| DOC-PRD-8.7-18 | Ada laporan Selesai tetapi seluruh Liter 0,00 | Total 0,00 dan kontribusi positif 0; kelompok nol tetap terlihat, bukan dianggap tidak ada laporan. | Belum diuji |
+| DOC-PRD-8.7-19 | Dua laporan 10,00 dan 4,00 berada pada bagian sumber berbeda | Kelompokkan seluruh sumber terfilter lebih dulu: satu baris 14,00 sebelum pagination, bukan dua kelompok parsial. | Belum diuji |
+| DOC-PRD-8.7-20 | Muat Ulang pada halaman Rekap selain pertama | Filter tetap, sumber terbaru, kembali halaman pertama setelah sukses. | Belum diuji |
+| DOC-PRD-8.7-21 | Sumber berubah saat berpindah pagination atau ekspor | Pakai hasil terverifikasi yang sama; jika tidak tersedia, minta Muat Ulang tanpa mencampur versi/mengganti hasil diam-diam. | Belum diuji |
+| DOC-PRD-8.7-22 | Dua permintaan selesai terbalik atau respons tiba sesudah logout | Hanya respons terbaru yang sesuai sesi/halaman/filter diterapkan; akses tidak dibuka kembali. | Belum diuji |
+| DOC-PRD-8.7-23 | Muat gagal ketika filter berubah | Tampilkan gagal/coba lagi, bukan 0; keluaran tidak tersedia sampai hasil sesuai konteks berhasil. | Belum diuji |
+| DOC-PRD-8.7-24 | Ekspor Dashboard ketika filter Tanggal diisi | Total/tabel komposisi/angka grafik hanya tanggal itu; tidak menambahkan tren bulanan tersembunyi. | Belum diuji |
+| DOC-PRD-8.7-25 | Lima kategori Jenis dan seluruh Rincian terdaftar, termasuk tambahan, memiliki total Liter sama | Kesamaan total nilai Liter dianggap sah; jumlah batang tidak dipaksa sama atau dibatasi 23. | Belum diuji |
+
+<a id="skenario-prd-10-2-6"></a>
+### Skenario PRD 10.2.6
+| ID | Skenario | Hasil yang diwajibkan | Status awal |
+|---|---|---|---|
+| DOC-PRD-10.2.6-01 | Tiga aset GENSET berlaku di CP2, satu belum berlaku | Daftar tetap memuat tanggalnya; footer menghitung **3 aset GENSET di Kebun CP2**, bukan empat catatan atau jumlah halaman terlihat. | Belum diuji |
+| DOC-PRD-10.2.6-02 | Admin salah menambah pendaftaran aset yang tanggal mulainya belum tiba | Tidak tersedia pembatalan pendaftaran tersimpan/Undo Tambah khusus; tanggung jawab pendataan Admin menurut #108. Edit/jadwal yang sudah ada tetap mengikuti validasi; jangan menyamakan H dengan mulai, menulis tanggal H hari ini/mundur, atau menghapus laporan untuk mengakalinya. | Belum diuji |
+| DOC-PRD-10.2.6-03 | Admin mendaftarkan Type sama pada CP1 dan CP2 | Sah dan terpisah. User masing-masing hanya mendapat pilihan Kebun sesinya. | Belum diuji |
+| DOC-PRD-10.2.6-04 | Type sama ditambahkan lagi pada Kebun + Rincian sama, termasuk beda kapital/spasi pinggir/tanggal mulai | Ditolak sebagai duplikasi master; Admin memberi pembeda untuk aset yang benar-benar lain. Isian tidak dibuang karena validasi gagal. | Belum diuji |
+| DOC-PRD-10.2.6-05 | Respons Tambah master hilang, lalu retry aksi sama | Satu aset saja, bukan dua; hasil sebelumnya dikembalikan setelah diverifikasi. | Belum diuji |
+| DOC-PRD-10.2.6-06 | User mengganti Rincian/tanggal sehingga Type lama tidak sah | Pilihan direset/dimuat ulang; isian lain dipertahankan; server menolak ID master lintas Kebun/Rincian atau belum berlaku. | Belum diuji |
+| DOC-PRD-10.2.6-07 | User mengirim banyak laporan pada aset yang sama, kemudian Hapus satu laporan | Jumlah laporan mengikuti Record ID/status, jumlah aset tetap. Tidak mengaktifkan larangan laporan ganda/kelengkapan otomatis. | Belum diuji |
+| DOC-PRD-10.2.6-08 | Aset belum berlaku hari ini; hari server mencapai Berlaku Mulai | Masuk hitungan aset pada pemuatan baru; cache memperhitungkan tanggal server, bukan bergantung pada laporan baru. | Belum diuji |
+| DOC-PRD-10.2.6-09 | User/Viewer memanggil jalur tambah master langsung | Ditolak server; dropdown/hitungan bukan izin menulis master. | Belum diuji |
+| DOC-PRD-10.2.6-10 | Admin menetapkan penghapusan tanggal 10 sebelum tanggal itu | Sampai 9 aset tetap aktif/dihitung; pada pemuatan tanggal 10 aset keluar dari daftar aktif/hitungan. Tidak perlu menekan Hapus lagi. | Belum diuji |
+| DOC-PRD-10.2.6-11 | Laporan tanggal 8 tersimpan, lalu penghapusan aset berlaku tanggal 10 | Laporan tanggal 8 tetap di Data Monitoring/Rekap dan tetap masuk perhitungan Selesai sesuai filter. Asetnya tidak masuk jumlah aset posisi tanggal 10. | Belum diuji |
+| DOC-PRD-10.2.6-12 | User memilih tanggal operasional 8 dibanding 10 untuk aset yang keluar tanggal 10 | Tanggal 8 tetap dalam rentang berlaku untuk Input/Edit sesuai hak User semula; tanggal 10 tidak menjadi pilihan sah. Pemeriksaan memakai tanggal operasional, bukan hari submit. | Belum diuji |
+| DOC-PRD-10.2.6-13 | Sudah ada laporan tanggal 12 untuk suatu aset; Admin mengajukan Hapus mulai tanggal 10 | Tolak penetapan; master/laporan/relasi tidak berubah. Berlaku untuk laporan Progres maupun Selesai. | Belum diuji |
+| DOC-PRD-10.2.6-14 | Laporan aset bertanggal tepat sama dengan Tanggal Penghapusan yang diajukan | Tolak, karena tanggal penghapusan merupakan batas akhir eksklusif. | Belum diuji |
+| DOC-PRD-10.2.6-15 | Hanya ada laporan tanggal 8; Admin mengajukan Hapus mulai tanggal 10 | Laporan tanggal 8 bukan benturan. Penetapan tetap memerlukan seluruh validasi Hapus; jika sah, laporan/relasi historis dipertahankan. | Belum diuji |
+| DOC-PRD-10.2.6-16 | Type bernama sama ada pada aset Kebun lain | Pemeriksaan benturan berdasarkan ID master/penghubung; laporan aset Kebun lain tidak menghalangi penetapan ini. | Belum diuji |
+| DOC-PRD-10.2.6-17 | Input/Edit laporan dan penetapan Hapus pada aset sama berjalan bersamaan | Periksa keadaan terbaru dalam lock bersama. Jika laporan pada/setelah H tersimpan lebih dulu, penetapan H ditolak; jika H tersimpan lebih dulu, Input/Edit pada/setelah H ditolak. Jangan menghasilkan kombinasi laporan dan rentang aset yang bertabrakan. | Belum diuji |
+| DOC-PRD-10.2.6-18 | Tanggal 9 Juni, jadwal Hapus 10 Juni diubah menjadi 16 Juni | Jika versi/validasi sah, ID aset tetap; berlaku sampai 15 Juni, mulai 16 keluar. Laporan/relasi tidak berubah. | Belum diuji |
+| DOC-PRD-10.2.6-19 | Tanggal 9 Juni, jadwal Hapus 10 Juni dibatalkan dengan konfirmasi | Kosongkan tanggal Hapus pada aset yang sama; tetap ikuti Berlaku Mulai, tanpa membuat aset/laporan baru. | Belum diuji |
+| DOC-PRD-10.2.6-20 | Dialog Ubah/Batalkan Jadwal dibuka 9 Juni, tetapi disimpan ketika hari server sudah 10 Juni | Tolak aksi baru karena jadwal sudah berlaku. Membuka dialog sebelum tengah malam bukan izin melewati batas waktu. | Belum diuji |
+| DOC-PRD-10.2.6-21 | Dua tab Admin mengubah/membatalkan jadwal aset yang sama | Aksi dari versi master lama ditolak; muat ulang dan konfirmasi kembali. Retry aksi yang sudah berhasil tidak dijalankan ulang. | Belum diuji |
+| DOC-PRD-10.2.6-22 | Dialog penetapan Hapus baru terbuka, lalu tab Admin lain lebih dulu menetapkan jadwal aset yang sama | Penetapan dari konteks/versi lama ditolak; jangan menimpa jadwal atau melewati alur koreksi/batal yang berwenang. | Belum diuji |
+| DOC-PRD-10.2.6-23 | Ubah Jadwal berhasil, kemudian jadwal dibatalkan; retry aksi Ubah lama datang belakangan | Kembalikan kepastian aksi lama tanpa menulis ulang; jadwal tetap batal dan tampilan membaca master terkini. | Belum diuji |
+| DOC-PRD-10.2.6-24 | Hari server sudah mencapai/melewati tanggal Hapus; Admin mencoba Batalkan Jadwal | Tolak melalui jalur #93; tidak mengaktifkan kembali aset atau membuka periode historis otomatis. Mekanisme lanjutan tetap 10.2.5. | Belum diuji |
+| DOC-PRD-10.2.6-25 | Berlaku Mulai 10 November; Admin menetapkan Hapus 10 November atau sebelumnya | Tolak H ≤ Berlaku Mulai di server; jangan membuat rentang kosong, menghapus master permanen, atau membuat laporan otomatis. | Belum diuji |
+| DOC-PRD-10.2.6-26 | Jadwal Hapus mendatang diubah menjadi tanggal yang sama dengan Berlaku Mulai | Tolak meskipun H_baru masih > hari ini dan tidak ada benturan laporan; tetap wajib H_baru > Berlaku Mulai. | Belum diuji |
+| DOC-PRD-10.2.6-27 | Berlaku Mulai dikoreksi menjadi tanggal Hapus tersimpan atau sesudahnya | Tolak koreksi; versi/master/laporan/relasi tetap. | Belum diuji |
+| DOC-PRD-10.2.6-28 | Berlaku Mulai 10 November dan Hapus 11 November, seluruh validasi lain terpenuhi | Rentang memuat satu hari operasional, 10 November; mulai 11 keluar. Ini tidak mengizinkan tanggal mundur atau pemulihan setelah H yang tidak disediakan menurut #107. | Belum diuji |
+| DOC-PRD-10.2.6-29 | Jadwal Hapus mendatang tersimpan; Admin melihat daftar, mengubah, atau membatalkan jadwal | Teks jadwal terlihat di Aksi tanpa kolom baru; tanggal/penanda diperbarui atau hilang sesudah mutasi berhasil dan pemuatan sukses, bukan karena dialog dibatalkan. | Belum diuji |
+| DOC-PRD-10.2.6-30 | Hari server 9 Juni; penetapan awal H diajukan 8, 9, atau 10 Juni | 8/9 ditolak meskipun tidak ada laporan berbenturan; 10 baru boleh jika H > Berlaku Mulai dan seluruh validasi lain terpenuhi. | Belum diuji |
+| DOC-PRD-10.2.6-31 | Dialog penetapan H 10 Juni dibuka 9 Juni, tetapi commit baru terjadi saat server sudah 10 Juni | Tolak aksi baru karena H tidak lagi mendatang; versi/konfirmasi lama tidak memberi pengecualian. | Belum diuji |
+| DOC-PRD-10.2.6-32 | Penetapan H 10 Juni berhasil pada 9 Juni, respons hilang dan retry aksi sama datang 10 Juni | Pastikan hasil aksi lama lalu kembalikan kepastiannya tanpa penetapan ulang, perubahan tanggal, atau audit keberhasilan kedua. Bukan izin aksi baru H hari ini. | Belum diuji |
+| DOC-PRD-10.2.6-33 | H 10 Juni sudah berlaku; Admin pada 12 Juni baru menyadari seharusnya memilih 20 Juni | Koreksi/pembatalan/pemulihan tidak tersedia melalui aplikasi; kesalahan ini keterbatasan #107. H/ID master tetap, laporan sebelum H tidak dihapus, tidak membuat laporan tanggal ≥ H otomatis. | Belum diuji |
+| DOC-PRD-10.2.6-34 | Hapus asal CP1 H = 10 Juni dan Tambah penerima CP2 S = 10 Juni dijadwalkan sebelum tanggal 10 | Pada pemuatan tanggal 9 hanya asal berlaku; mulai 10 hanya penerima berlaku, sepanjang rentang lain valid. ID/laporan asal tetap CP1 dan penerima memakai ID baru; bukan fitur mutasi. | Belum diuji |
+
+<a id="skenario-prd-10-5-6"></a>
+### Skenario PRD 10.5.6
+| ID | Skenario | Hasil yang diwajibkan | Status awal |
+|---|---|---|---|
+| DOC-PRD-10.5.6-01 | Admin menambah MESIN PENCACAH ke MESIN | Satu klasifikasi baru di akhir kelompok MESIN; urutan relatif data awal tetap. Tidak ada aset, Type atau laporan yang otomatis dibuat. | Belum diuji |
+| DOC-PRD-10.5.6-02 | Dua tab mencoba Nama yang sama atau warna sama untuk Rincian berbeda | Validasi dalam penguncian mencegah duplikasi; penolakan tidak meninggalkan perubahan parsial atau audit keberhasilan palsu. | Belum diuji |
+| DOC-PRD-10.5.6-03 | Rincian baru sudah ada, tetapi Kebun belum mempunyai aset dengan Rincian itu | Tidak ada Type sah untuk dipilih/disimpan pada konteks tersebut; tidak membuka Type bebas atau membuat aset otomatis. | Belum diuji |
+| DOC-PRD-10.5.6-04 | Admin mendaftarkan aset Rincian baru untuk CP1 dengan tanggal mulai yang sah | User CP1 memperoleh Type sesuai tanggal; CP2 tidak memperoleh aset CP1. Laporan harian berikutnya tetap boleh memakai Type yang sama. | Belum diuji |
+| DOC-PRD-10.5.6-05 | Admin mengubah warna GENSET | Warna kategori mengikuti setelah Muat Ulang; jumlah aset, laporan dan Liter tetap, empat warna Kondisi/dua Status Penginput tidak berubah. | Belum diuji |
+| DOC-PRD-10.5.6-06 | Tab lama hendak menyimpan warna setelah diubah tab lain | Tolak versi lama dan tampilkan keadaan terbaru; tidak menimpa diam-diam. | Belum diuji |
+| DOC-PRD-10.5.6-07 | Palet berubah setelah dashboard dimuat, kemudian pengguna mengekspor | Hasil yang masih sah memakai palet/konteks tampilannya atau meminta Muat Ulang, bukan mencampur palet baru hanya pada keluaran. File terdahulu tetap. | Belum diuji |
+| DOC-PRD-10.5.6-08 | Jumlah Rincian lebih dari 23 dan ada laporan pada Rincian tambahan | Semua halaman/keluaran terkait mencakupnya; total per Rincian = total per Jenis menurut ukuran yang sama, urutan/pagination stabil dan tidak terpotong. | Belum diuji |
+| DOC-PRD-10.5.6-09 | Permintaan langsung User/Viewer mengelola master atau Admin menghapus/mengubah Jenis Rincian | Ditolak server; tidak ada perubahan referensi, aset, laporan atau hubungan historis. | Belum diuji |
+| DOC-PRD-10.5.6-10 | Tab Dropdown Sistem tidak ditampilkan | Dropdown dan validasi Kondisi/Satuan/Status/Type tetap berfungsi; SIO/SIM dan Uraian Pekerjaan tetap teks opsional. | Belum diuji |
+
+<a id="skenario-prd-11-4"></a>
+### Skenario PRD 11.4
+| ID | Skenario | Hasil yang diwajibkan | Status awal |
+|---|---|---|---|
+| DOC-PRD-11.4-01 | Laporan tanggal 20 Oktober diedit pada 23 Oktober | Log berada pada kejadian 23 Oktober, bukan dipindahkan ke tanggal operasional laporan. | Belum diuji |
+| DOC-PRD-11.4-02 | Admin mereset password CP1, lalu filter Kebun CP1 | Kejadian muncul dengan aktor Admin dan sasaran CP1, tanpa isi password. | Belum diuji |
+| DOC-PRD-11.4-03 | Login gagal dengan mengaku Admin/CP1 | Tetap kejadian gagal yang dapat ditelusuri, bukan bukti identitas terautentikasi atau role baru. | Belum diuji |
+| DOC-PRD-11.4-04 | User Hapus Permanen laporan | Laporan/pasangan hilang sesuai aturan; jejak Hapus tetap tanpa aksi pemulihan. | Belum diuji |
+| DOC-PRD-11.4-05 | Retry setelah respons sukses mutasi terputus | Tidak mengulang mutasi atau menggandakan log keberhasilan aksi yang sama. | Belum diuji |
+| DOC-PRD-11.4-06 | Permintaan Print atau file berhasil dibuat | Log menyatakan kejadian yang dapat dipastikan, bukan bukti kertas tercetak/unduhan selesai. | Belum diuji |
+| DOC-PRD-11.4-07 | Sumber bertambah saat pagination/Muat Ulang gagal | Tidak mencampur versi/urutan; kegagalan bukan riwayat kosong, minta pemuatan ulang bila diperlukan. | Belum diuji |
+| DOC-PRD-11.4-08 | User/Viewer meminta daftar/Detail log atau Admin mencoba Edit/Hapus log | Ditolak server, tidak mengubah jejak. | Belum diuji |
+
+<a id="skenario-prd-12-4"></a>
+### Skenario PRD 12.4
+| ID | Skenario | Hasil yang diwajibkan | Status awal |
+|---|---|---|---|
+| DOC-PRD-12.4-01 | Admin menonaktifkan/menghapus akses Admin sendiri atau mengganti Role melalui permintaan langsung | Tolak di server; akses Admin aktif tetap, tidak ada perubahan laporan atau sesi User/Viewer. | Belum diuji |
+| DOC-PRD-12.4-02 | Password Lama salah, isian kosong, konfirmasi baru tidak sama, atau password baru sama dengan yang lama | Tolak dengan pesan terkait; kredensial tidak berubah dan sesi tidak dicabut akibat validasi gagal. | Belum diuji |
+| DOC-PRD-12.4-03 | Admin membatalkan form/konfirmasi | Tidak ada perubahan kredensial atau sesi. | Belum diuji |
+| DOC-PRD-12.4-04 | Ganti password berhasil | Password baru berlaku; password/sesi Admin lama tidak dapat digunakan lagi; login ulang diperlukan. User/Viewer dan datanya tetap. | Belum diuji |
+| DOC-PRD-12.4-05 | Dua tab Admin mencoba mengganti password menggunakan sesi lama yang sama | Setelah perubahan pertama berhasil, permintaan tab lain ditolak; tidak menimpa password yang baru atau membuka reset. | Belum diuji |
+| DOC-PRD-12.4-06 | Respons simpan terputus setelah kemungkinan commit | Status belum pasti diberitahukan; periksa melalui login normal, tanpa janji password lama tetap berlaku atau pengulangan tulis tanpa otorisasi. | Belum diuji |
+| DOC-PRD-12.4-07 | Admin lupa password dan sesi sudah habis | Tidak tersedia reset/pemulihan; pengelolaan Admin tidak dapat diakses, tetapi laporan tersimpan dan akses User/Viewer yang valid tidak dihapus/dicabut. | Belum diuji |
+| DOC-PRD-12.4-08 | Reset password Kebun/Viewer sebagai aksi Admin terpisah | Tetap diperbolehkan sesuai hak; tidak mengganti kredensial Admin dan tidak menyediakan reset Admin. | Belum diuji |
+| DOC-PRD-12.4-09 | Audit/peringatan/hasil aksi dibaca | Tidak mengandung password, hash, salt, token sesi, atau payload rahasia. | Belum diuji |
+
+<a id="skenario-prd-13-3-4"></a>
+### Skenario PRD 13.3.4
+| ID | Skenario minimum | Hasil yang harus dibuktikan | Status awal |
+|---|---|---|---|
+| DOC-PRD-13.3.4-01 | Meter 5,00 × Faktor 2,00; Meter 0,00 dengan Faktor/Satuan sah | Liter 10,00 / 0,00 otomatis, tersimpan sebagai angka; kosong tetap ditolak. | Belum diuji |
+| DOC-PRD-13.3.4-02 | Input operasional tanggal 25 disimpan tanggal 26 | Laporan/filter/keluaran mengikuti 25; timestamp/kartu Submit/log mengikuti kejadian 26. | Belum diuji |
+| DOC-PRD-13.3.4-03 | Klik Simpan berulang atau respons hilang setelah kemungkinan commit | Satu kiriman tidak membuat dua laporan/pasangan/metadata/audit keberhasilan; hasil diperiksa sebelum retry. | Belum diuji |
+| DOC-PRD-13.3.4-04 | Dua tab Edit/Hapus atas versi yang sama | Aksi baru dari versi usang ditolak tanpa menimpa/menghapus versi terbaru; konfirmasi ulang mengikuti PRD. | Belum diuji |
+| DOC-PRD-13.3.4-05 | Hapus laporan lalu retry kiriman Tambah/Edit/Hapus terdahulu | Laporan/pasangan/metadata aktif tidak hidup kembali; bukti hasil/audit tetap tanpa pemulihan. | Belum diuji |
+| DOC-PRD-13.3.4-06 | Subrequest salah pada batch laporan/relasi/versi/hasil/audit | Tidak ada penulisan parsial atau keberhasilan palsu. | Belum diuji |
+| DOC-PRD-13.3.4-07 | Aset Hapus berlaku tanggal 10 | Tanggal sebelum 10 tetap dapat ditelusuri/susulan sesuai rentang; tanggal operasional mulai 10 ditolak, stok baru mengecualikan aset. | Belum diuji |
+| DOC-PRD-13.3.4-08 | Progres berubah Selesai atau sebaliknya | Record ID tetap; kontribusi laporan Admin/Viewer mengikuti status setelah pemuatan baru, bukan jumlah aset. | Belum diuji |
+| DOC-PRD-13.3.4-09 | User/Viewer memanipulasi cakupan atau memanggil tindakan terlarang | Tolak server; metadata/penanda hasil tidak membuka akses nasional User atau hak ubah/pengelolaan Viewer. | Belum diuji |
+| DOC-PRD-13.3.4-10 | Sesi habis, Nonaktif atau password berubah saat permintaan berjalan | Terapkan urutan commit, pemeriksaan akses dan cakupan pencabutan yang sudah disepakati; tidak menghapus data sah terdahulu. | Belum diuji |
+| DOC-PRD-13.3.4-11 | Pagination/ekspor ketika sumber/palet/hari acuan berubah atau hasil sementara hilang | Tetap satu hasil terverifikasi atau minta Muat Ulang; tidak mencampur versi, memotong hasil atau mengganti kegagalan menjadi 0. | Belum diuji |
+| DOC-PRD-13.3.4-12 | Cakupan ekspor lebih dari satu halaman | Seluruh hasil filter yang sah tercakup dalam kolom/urutan format halaman, bukan hanya halaman pertama. | Belum diuji |
+| DOC-PRD-13.3.4-13 | Inisialisasi diulang/redeploy sesudah Admin ada | Tidak membuat Admin kedua, menimpa/reset kredensial, membuka endpoint publik atau mengimpor data lama. | Belum diuji |
+

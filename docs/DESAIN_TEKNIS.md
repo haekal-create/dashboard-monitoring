@@ -686,5 +686,69 @@ Perubahan mekanisme atau parameter dicatat sebagai DT-2 dan seterusnya beserta a
 
 Rujukan platform pada dokumen ini menjelaskan pilihan teknik, bukan menggantikan aturan PRD. Validasi dokumentasi dapat dilakukan sekarang; uji perilaku aplikasi membutuhkan tahap implementasi berikutnya.
 
+## Lampiran — Ketentuan Teknis PRD v2.8
+
+Ketentuan berikut dipindahkan dari PRD 13.3.1–13.3.3 secara editorial dan tetap wajib. DT-1, DT-2, dan DT-3 menjelaskan pelaksanaan serta bukti; jika bertentangan, ketentuan PRD berikut mengendalikan.
+
+<a id="ketentuan-prd-13-3-1"></a>
+### Ketentuan PRD 13.3.1
 
 
+**Keputusan #159.** META_LAPORAN dan HASIL_KIRIMAN menjadi nama acuan sheet teknis dalam **file spreadsheet database yang sama** dengan laporan/penghubung. Data internal ini tidak menjadi menu/form/ekspor baru, tidak diisi atau diedit manual melalui aplikasi, dan tidak menambah kolom laporan ke-30 atau kolom ketiga penghubung. Istilah metadata aktif berarti metadata bagi laporan yang masih tersimpan, baik Progres maupun Selesai; bukan status bisnis baru.
+
+| Penyimpanan | Isi logis dan ketentuan |
+|---|---|
+| **META_LAPORAN** | Satu metadata aktif per Record ID laporan tersimpan; memuat Record ID dan nomor versi internal. Nomor versi berubah pada setiap Edit berhasil dan diverifikasi untuk Edit/Hapus baru, bukan hanya jam tampilan berpresisi detik. |
+| **HASIL_KIRIMAN** | Penanda kiriman unik, jenis tindakan, identitas akses/aktor dan cakupan yang diverifikasi server, sasaran/Record ID bila relevan, identitas isi kiriman laporan, serta hasil/status/waktu yang dapat dipastikan. Bukti cukup untuk membedakan retry aksi yang sama dari aksi baru tanpa menyimpan seluruh laporan untuk pemulihan. |
+
+**Perilaku yang diwajibkan:**
+
+1. Pada Input laporan baru yang sah, buat satu Record ID, satu pasangan aset dan metadata versi awal. Pada Edit, Record ID/TIMESTAMP INPUT tetap; nomor versi bertambah sehingga perubahan yang berdekatan tetap dapat dibedakan. Periksa versi dasar form terhadap META_LAPORAN terbaru dalam lock bersama sesuai 7.4.5.
+2. Pada Hapus Permanen, hapus laporan, pasangan dan metadata aktifnya secara bersama. **Bukti hasil kiriman dan audit tidak ikut hilang**; retry Tambah/Edit/Hapus yang sudah berhasil hanya mengembalikan kepastian hasil, bukan membuat laporan/pasangan/metadata kembali. Bukan soft delete, tempat sampah atau pemulihan.
+3. Ikat penanda pada jenis aksi, akses/cakupan, sasaran, versi dasar bila relevan dan isi kiriman yang sama. Penanda yang dipakai dengan konteks/isi berbeda ditolak, bukan dipakai untuk menimpa. Laporan baru yang sengaja berisi identik tetap memakai penanda/Record ID baru dan sah menurut 7.4.4.
+4. Pada jalur tulis laporan, validasi ulang sesi, hak Kebun, versi, master/rentang dan keadaan kiriman di dalam penguncian bersama. Simpan **laporan + pasangan + perubahan metadata versi + bukti keberhasilan kiriman + audit keberhasilan terkait** sebagai satu batch spreadsheets.batchUpdate pada file yang sama (7.3.1). Lock bukan pengganti commit bersama; kegagalan satu bagian tidak boleh meninggalkan keberhasilan parsial yang diklaim sukses.
+5. Bukti hasil kiriman bukan hanya tombol nonaktif, state browser atau CacheService. Jika hasil belum dapat dipastikan, verifikasi/nyatakan belum pasti; jangan membuat penanda/laporan pengganti atau menyimpulkan tidak tersimpan hanya karena cache/response hilang. Perilaku form tetap 7.4.2; tidak ada autosave lintas halaman/sesi.
+6. Semua baca/ubah metadata melalui server yang memeriksa sesi/peran/cakupan; tidak menyediakan CRUD metadata manual kepada Admin/User/Viewer atau hak Admin mengubah laporan lewat jalur ini. Akses fisik database dibatasi; menyembunyikan tab bukan pengamanan.
+7. Jangan menyimpan password, konfirmasi, hash/salt kredensial, token sesi/Remember Login atau payload rahasia pada kedua sheet ini, audit, hasil ekspor maupun pesan. Hash/salt tetap hanya pada penyimpanan akses yang berwenang. Identitas isi kiriman laporan bukan izin menyimpan identitas rahasia dari form password. Penerapan retry pada master/akses tetap mengikuti aturan masing-masing tanpa membuka reset Admin.
+
+Contoh penerimaan: tab A/B membuka versi 3; tab A berhasil menjadi versi 4; aksi Edit baru tab B dengan dasar versi 3 ditolak. Jika respons sukses tab A hilang, retry penanda yang sama mengenali hasil terdahulu tanpa Edit kedua. Jika laporannya kemudian dihapus, retry tersebut tetap tidak menghidupkannya kembali.
+
+**Penjelasan retry #163:** bukti bahwa kiriman pernah berhasil tidak berarti laporan masih ada atau belum berubah sekarang. Setelah Hapus, bukti lama hanya memastikan hasil aksi terdahulu; tampilan tetap membaca keadaan laporan terkini. Identitas isi kiriman/versi dasar dirancang untuk membedakan retry dari aksi perubahan baru, tanpa menyalin seluruh laporan untuk pemulihan. Hasil belum pasti tetap diverifikasi dan dinyatakan belum pasti, bukan diperlakukan sebagai gagal agar dapat membuat laporan pengganti.
+
+Nama/isi logis serta commit bersama sudah ditetapkan; urutan kolom fisik, tipe/indeks, format identitas kiriman dan penanganan hasil yang masih diproses dirinci pada Desain Teknis dan diuji. Tidak menambah aturan satu laporan per aset/tanggal atau mengganti penghubung dua kolom.
+
+<a id="ketentuan-prd-13-3-2"></a>
+### Ketentuan PRD 13.3.2
+
+
+**Keputusan #160.** Gunakan pendekatan sesuai ukuran hasil, bukan menyimpan salinan permanen seluruh laporan nasional untuk setiap pembukaan halaman.
+
+- **Ringkasan dashboard:** simpan sementara paket hasil yang memuat angka/kelompok ringkasan yang disetujui, filter, waktu pengambilan, tanggal acuan aset, konteks referensi/palet dan identitas hasil yang dibentuk atau diverifikasi server. Paket bukan database operasional baru atau perubahan model harian menjadi snapshot aset bulanan.
+- **Daftar besar:** gunakan acuan versi sumber/hasil yang dapat diverifikasi untuk memastikan seluruh halaman, urutan, jumlah hasil dan isi keluaran merujuk hasil yang sama. Verifikasi mencakup seluruh hasil filter, bukan hanya halaman yang pernah terlihat; tidak mewajibkan semua laporan nasional dikirim/disimpan di browser.
+- Jika hasil terpilih masih tersedia dan sah, pakai hasil tersebut dengan waktu aslinya. Jika hasil tidak tersedia, versi berubah sehingga isi lama tidak dapat dipastikan, atau konsistensi gagal, hentikan penelusuran/keluaran dan minta **Muat Ulang**, dengan filter tetap dan halaman pertama setelah sukses. Jangan mengganti halaman/file diam-diam dengan sumber baru, mencampur versi, menganggap gagal sebagai 0 atau mengekspor halaman pertama saja.
+- Konsekuensi yang diterima: daftar besar dapat meminta Muat Ulang setelah sumber berubah bila hasil lama tidak dapat dipertahankan. Ini memenuhi fallback PRD, bukan fitur push otomatis atau perubahan hak User. Data sumber tetap dapat diperbarui oleh User menurut aturan yang sudah fix.
+- Cache hanya membantu performa/paket sementara, **bukan satu-satunya bukti hasil kiriman**. Kehilangan cache hasil tampilan boleh memicu Muat Ulang; kehilangan informasi verifikasi kiriman bukan izin menulis laporan ulang. Cache tidak boleh melewati otorisasi atau menyebabkan sebagian halaman mengambil versi berbeda.
+- Deteksi perubahan memperhitungkan laporan, master/referensi/palet yang memengaruhi hasil dan **pergantian hari/rentang aset**. Jangan menganggap sumber tetap sama hanya karena tidak ada Edit laporan, sementara tanggal acuan aset atau referensi yang digunakan sudah berubah.
+- Ikat konteks keluaran saat aksi dimulai. Perubahan filter/Muat Ulang sesudahnya tidak mengganti file yang sedang dibuat. Verifikasi sesi/peran Admin/Viewer dan konteks server tetap berlaku; jangan mempercayai angka, label/versi atau penanda bebas dari client. Hak User tetap tanpa Export/Print.
+
+**Verifikasi sepanjang pembacaan #163:** acuan versi sumber/hasil daftar bukan nomor versi satu laporan pada META_LAPORAN. Desain Teknis wajib menjelaskan cara memastikan seluruh data yang dibaca untuk membentuk ringkasan, halaman atau keluaran berasal dari hasil yang konsisten, termasuk perubahan yang terjadi selama pengambilan data. Pemeriksaan sekali sebelum membaca lalu menerima bagian dari sumber yang sudah berubah tidak cukup. Jika pembacaan konsisten tidak dapat dipastikan, jangan terapkan hasil campuran; ikuti penanganan pemuatan/Muat Ulang yang sudah ditetapkan. Format/lokasi acuan versi fisik masih dirinci dalam dokumen pendamping, bukan tambahan kolom bisnis.
+
+Contoh: Admin memuat 100 laporan pukul 14.00, lalu satu laporan dihapus pukul 14.05. Hasil lama dapat digunakan dengan waktu 14.00 bila seluruh isi yang diperlukan masih tersedia dan terverifikasi; bila tidak, halaman/ekspor pengganti dihentikan dan diminta Muat Ulang, yang dapat menghasilkan 99. Jangan memakai hitungan 100 dengan sebagian baris dari sumber 99. Paket tampilan yang hilang boleh memicu Muat Ulang, sedangkan bukti kiriman yang belum pasti tidak boleh memicu penulisan ulang laporan. Masa simpan paket tampilan tidak mengubah batas sesi/Remember Login pada 6.3.
+
+Lokasi/format acuan versi sumber, mekanisme penyimpanan/verifikasi paket, ukuran/masa berlaku dan ambang ekspor dirinci serta diuji pada Desain Teknis. Tidak menetapkan durasi/kuota baru secara sepihak atau menambah sheet operasional BBM. Tampilan/kolom/grafik/urutan keluaran per halaman tetap 7.6/8/9.
+
+<a id="ketentuan-prd-13-3-3"></a>
+### Ketentuan PRD 13.3.3
+
+
+**Keputusan #161 mempertegas #152/12.8**, bukan menggantikannya dengan jalur reset/pemulihan baru.
+
+1. Pengelola teknis yang berwenang menetapkan sasaran **database baru**, lalu menyiapkan struktur sheet/metadata dan master awal resmi: CRO/Regional, Rincian beserta hubungan ke lima Jenis, serta nilai Kondisi/Satuan/Status yang dikunci. Laporan dimulai kosong; kode/data/kredensial lama hanya referensi, tanpa impor/migrasi.
+2. Setelah prasyarat struktur/data awal siap, siapkan **tepat satu Admin awal** memakai rahasia dari pemilik secara aman; simpan hash/salt pada data akses dan ikuti kebijakan password 12.6. Jangan menanam password awal dalam dokumen/kode/log atau melaporkan aplikasi siap saat struktur/data awal/kredensial yang diperlukan belum tersimpan konsisten.
+3. Pemeriksaan bahwa Admin belum ada dan keputusan penyiapan diperiksa kembali dalam penguncian berwenang. Retry/kegagalan respons tidak membuat Admin kedua, menimpa data yang sudah berhasil, atau mereset password. Jika Admin sudah ada, tolak inisialisasi baru; redeploy bukan izin kembali ke password awal. Desain pelaksanaan/verifikasi menghindari status siap palsu/penulisan parsial.
+4. Admin login normal, kemudian mendaftarkan Kebun beserta password melalui Master Wilayah, satu Viewer pertama melalui Pengaturan, serta aset melalui Master Alat Kebun. Menambah wilayah/akses bukan otomatis membuat aset/laporan.
+5. Inisialisasi bukan tombol/endpoint publik tanpa otorisasi, Super Admin atau jalur pemulihan ketika Admin lupa password. Seluruh perlindungan 12.1–12.8 tetap, termasuk tidak mencabut akses pengguna lain karena aksi terhadap Admin.
+
+**Penyiapan terputus #163:** verifikasi hasil/prasyarat sebelum menyatakan aplikasi siap. Bila proses terputus, pengelola teknis berwenang memeriksa keadaan yang benar-benar tersimpan; jangan menyatakan siap dari sebagian struktur/data awal atau menimpa kredensial Admin yang sudah terbentuk untuk mengatasi kegagalan bagian lain. Pemeriksaan/verifikasi teknis ini bukan izin menjalankan inisialisasi baru saat Admin sudah ada, endpoint perbaikan publik atau reset password. Mekanisme pelaksanaan rinci dan bukti uji dicatat dalam dokumen pendamping.
+
+Pelaksanaan dan hasil verifikasi penyiapan dicatat pada Dokumen Desain Teknis/Checklist Pengujian; status pelaksanaan mengacu Bagian 17.
