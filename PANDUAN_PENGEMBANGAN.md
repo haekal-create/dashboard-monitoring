@@ -31,7 +31,7 @@ Perubahan Tahap 1 dibatasi pada pedoman ini dan README terkait. Catatan keadaan 
 |---|---|
 | PRD v2.8 Final | Sumber ketentuan produk aktif. Baca Bagian 3, ketentuan aktif Bagian 5–17 dan Lampiran A; Bagian 15 merangkum aturan. |
 | Lampiran A PRD | Peta koreksi terhadap mockup/contoh lama; dibaca bersama ketentuan aktif. |
-| Lampiran B PRD | Riwayat keputusan. Aturan yang telah digantikan tidak diterapkan bersamaan dengan aturan aktif. |
+| [Riwayat keputusan](docs/RIWAYAT_KEPUTUSAN.md) (Lampiran B PRD) | Riwayat keputusan. Aturan yang telah digantikan tidak diterapkan bersamaan dengan aturan aktif. |
 | AGENTS.md | Ketentuan wajib kerja lokal dari pemilik untuk root workspace beserta seluruh subfolder; tidak mengganti kebutuhan produk PRD. |
 | Pedoman ini dan README | Batas kerja, susunan berkas, urutan pelaksanaan dan pencatatan kemajuan. |
 | Desain Teknis, dibuat pada Tahap 2 | Cara memenuhi PRD: struktur fisik, kontrak antarmuka, alur server, konsistensi dan batas teknis yang harus diuji. |
@@ -114,7 +114,7 @@ Identitas sumber:
 - **D** — skill alatberat-domain: SKILL.md, references/kolom-data-monitoring.md dan references/rbac-matrix.md.
 - **U** — skill apex-ui-kit: SKILL.md dan references/components.md.
 - **G** — skill gas-backend-standards: SKILL.md, references/file-structure.md dan references/security-checklist.md.
-- **R** — [RBAC_AUDIT.md versi lama](<../Version 2.7/RBAC_AUDIT.md>).
+- **R** — RBAC_AUDIT.md versi lama, dari arsip `Version 2.7` yang dicatat saat Tahap 1; berkas arsip tersebut tidak tersedia pada lokasi relatif checkout saat ini.
 - **M** — mockup yang dikoreksi dalam Lampiran A PRD. Temuan mockup di bawah bersumber dari peta koreksi tersebut, bukan klaim bahwa seluruh berkas mockup telah diaudit ulang.
 
 Lokasi skill terpasang saat pemeriksaan:
@@ -219,3 +219,23 @@ Laporan penyerahan singkat memuat:
 - Tahap berikutnya yang disarankan, tanpa otomatis mengerjakannya.
 
 Tahap 1 dan 2 telah selesai pada lingkup dokumentasi. Penetapan aturan kerja di AGENTS.md tidak memulai tahap implementasi. **Tahap berikutnya adalah Tahap 3 — Prototipe UI User**, setelah ada instruksi pemilik. Status kemajuan aktual selanjutnya dicatat di README.
+
+## Lampiran — Fase Pengembangan PRD v2.8
+
+Fase berikut mempertahankan usulan asli PRD Bagian 16; nomor fase berbeda dari nomor tahap pada Bagian 7 pedoman ini.
+
+## 16. Usulan Fase Pengembangan
+
+| Fase | Cakupan | Prasyarat |
+|---|---|---|
+| **Fase 1** | Login/RBAC/proteksi akses Admin, sesi biasa/Remember Login/password/pembatasan login (#138–#142), Logout per sesi dan pencatatan audit inti sejak aksi tersedia; Master Wilayah tiga tab, Tambah CRO, kode/status/Reset Password Kebun dan pendaftaran Kebun/password terpadu tanpa Master Akses (#114–#120); database baru dan satu Admin awal (#152/12.8), Pengaturan satu Viewer pertama/reset password (#133/#153); Master Rincian Alat dengan Tambah/Ubah Warna dan urutan dinamis (#126–#130); histori wilayah terpakai, MASTER_ALAT_KEBUN, laporan 29 kolom/penghubung dua kolom serta struktur META_LAPORAN/HASIL_KIRIMAN (#159); Hapus mendatang, koreksi/jadwal terbatas, perpindahan manual | PRD final dan Desain Teknis/Checklist Pengujian disiapkan menurut #159–#162; penyiapan terlindungi mengikuti 13.3.3, uji terkait tiap tahap harus lulus; log tanpa penghapusan/arsip/ekspor sudah ditetapkan #154. Tanpa Super Admin/banyak akun global; inisialisasi tidak menjadi reset Admin. Parameter akses/keadaan awal/filter per halaman kini tetap (#143–#144); uji batas waktu server, aktivitas/per sesi, kedaluwarsa, pencabutan, aturan password dan jeda lintas tab/perangkat. Batas pendataan #107–#108; database baru tanpa migrasi data/kredensial lama; uji guard inisialisasi berulang; verifikasi reset sasaran, audit, keunikan dan konsistensi wilayah/akses/kredensial |
+| **Fase 2** | META_LAPORAN/HASIL_KIRIMAN dan commit audit bersama (#159), hasil terverifikasi (#160), Monitoring User lima kolom, validasi Tahun/teks/produk Liter (#147–#151), Dropdown Type, CRUD User dengan mutasi atomik/lock/retry/versi termasuk Hapus Permanen, meter × faktor, Executive aset saat ini/BBM/Kondisi periode, Dashboard matriks/grafik bertumpuk, Data/Detail/keluaran 10 kolom, Rekap lengkap 23 kolom Selesai, pagination/keluaran konsisten, penanda jadwal dan rentang aset tidak kosong; uji Rincian lebih dari 23, perubahan palet, pemisahan warna semantik serta nama historis Rekap User #136 | Fase 1 |
+| **Fase 3** | Halaman Modul 5 — Log Aktivitas dengan filter/Detail/Muat Ulang/pagination (#131–#132); pencatatan otomatis sudah menyertai aksi Fase 1–2, bukan baru diaktifkan setelah halaman log dibuat. Modul Laporan & Analisis terpisah ditiadakan; keluaran tetap bagian halaman sumber | Fase 2; skenario audit tanpa rahasia, retry dan konsistensi hasil diverifikasi |
+| **Fase 4** | Modul 2 — Dashboard & Rekap Estimasi Kebutuhan BBM (agregasi `SUM(LITER)`, Bagian 8), termasuk pemilihan nama kelompok #137 dan konsistensi layar/keluaran | Fase 2 *(tidak lagi menunggu input apa pun)* |
+| **Fase 5** | Penyempurnaan (Executive Dashboard polish, Pengaturan, optimasi performa, uji beban 100.000 baris); tanpa Analisis Nasional menurut #113 | Fase 2–4 |
+
+> **Catatan v2.7:** Fase 4 kini jauh lebih ringan karena BBM hanya berupa agregasi dari data Modul 1. Fase ini dapat digabung ke akhir Fase 2 bila tim memilih demikian.
+
+> **Pengujian per tahap #162:** setiap fase menjalankan skenario terkait sebelum dinyatakan selesai/menjadi dasar fase bergantung berikutnya. Uji beban besar pada Fase 5 bukan berarti uji fungsi, keamanan, retry, audit dan keluaran baru dimulai di akhir. Rincian 13.3.4.
+
+---

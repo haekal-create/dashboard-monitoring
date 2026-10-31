@@ -18,7 +18,7 @@ Acuan kebutuhan utama:
 
 - Gunakan [PRD v2.8 Final](PRD_Dashboard_Monitoring_AlatBerat_v2_8.md) sebagai acuan kebutuhan.
 - Baca Bagian 3, ketentuan aktif Bagian 5–17, serta Lampiran A. Sebelum mengerjakan suatu fitur, rujuk kembali bagian detail yang mengaturnya.
-- Lampiran B merupakan riwayat keputusan; aturan yang sudah digantikan tidak diterapkan bersamaan dengan ketentuan aktif.
+- Lampiran B merujuk [riwayat keputusan](docs/RIWAYAT_KEPUTUSAN.md); aturan yang sudah digantikan tidak diterapkan bersamaan dengan ketentuan aktif. Pemetaan dokumen tersedia pada [Peta Dokumentasi](docs/PETA_DOKUMENTASI.md).
 - Ikuti [Pedoman Pengembangan](PANDUAN_PENGEMBANGAN.md) untuk urutan tahap; [Desain Teknis](docs/DESAIN_TEKNIS.md) untuk cara implementasi; [Checklist Pengujian](docs/CHECKLIST_PENGUJIAN.md) untuk pembuktian.
 - PRD menetapkan kebutuhan produk. AGENTS.md menetapkan aturan kerja lokal. Dokumen teknis dan checklist menjelaskan pelaksanaan/pengujian, tidak mengganti kebutuhan PRD.
 
