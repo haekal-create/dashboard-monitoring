@@ -1,0 +1,108 @@
+{
+  "scope": "Hanya UI/adaptor dummy, bukan autentikasi/penyimpanan server",
+  "executedAt": "2026-10-30T12:29:08.633Z",
+  "browser": "156.0.8078.74",
+  "results": [
+    {
+      "id": "T3-U01",
+      "description": "Login dua jalur, password tidak dikumpulkan, cascading wilayah",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U02",
+      "description": "Masuk gagal mempertahankan wilayah, lalu simulasi masuk berhasil",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U03",
+      "description": "Form awal, komponen visual dan navigasi desktop",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U04",
+      "description": "24 Rincian dinamis dan rentang Type sesuai tanggal",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U05",
+      "description": "Validasi koma, fokus error, nilai lain bertahan",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U06",
+      "description": "Simpan gagal mempertahankan seluruh form",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U07",
+      "description": "Selesai wajib konfirmasi, Batal tidak menghapus isian",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U08",
+      "description": "Progres tanpa konfirmasi, respons terputus diverifikasi",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U09",
+      "description": "Monitoring tepat lima kolom, pagination, tanpa fitur tambahan",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U10",
+      "description": "Edit lengkap tetap Monitoring dan mempertahankan Record ID",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U11",
+      "description": "Benturan Edit dan Hapus tidak menimpa/hapus laporan",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U12",
+      "description": "Hapus konfirmasi Batal dan berhasil mengurangi satu laporan",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U13",
+      "description": "Filter diingat per halaman, rekap 12 kolom dan dua kartu",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U14",
+      "description": "Memuat, kosong, gagal dan pemulihan daftar",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U15",
+      "description": "Respons lambat lama tidak menimpa filter yang lebih baru",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U16",
+      "description": "Desktop/tablet/mobile tidak overflow, tabel scroll lokal",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U17",
+      "description": "Form dibuang ketika pindah menu, modal tetap dapat dipakai mobile",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U18",
+      "description": "Logout konfirmasi Batal; sesi habis membuang form",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U19",
+      "description": "Kebun lain terpisah dan refresh mengembalikan fixture/login dummy",
+      "status": "Lulus pada prototipe dummy"
+    },
+    {
+      "id": "T3-U20",
+      "description": "Tidak ada error JavaScript browser",
+      "status": "Lulus pada prototipe dummy"
+    }
+  ],
+  "errors": []
+}

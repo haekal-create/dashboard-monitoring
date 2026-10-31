@@ -1,0 +1,94 @@
+✖ PRD 11.2: rejected Master validation has Ditolak outcome and no business change (182.405041ms)
+✖ PRD 11.1: Admin reset records the verified target Kebun, once on retry (345.669792ms)
+✖ PRD 6.2 and 11: capability logout retains verified actor and logs once (345.00325ms)
+✖ PRD 10.2.9: asset correction audit records verified context and before/after (261.300333ms)
+✔ security control: response and audit of a successful Master action exclude fixture credentials (343.22475ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 1
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1612.771
+
+✖ failing tests:
+
+test at uji-coba/audit-prd-v2.8/20261030-192724/audit-regresi.test.cjs:28:1
+✖ PRD 11.2: rejected Master validation has Ditolak outcome and no business change (182.405041ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  'Gagal' !== 'Ditolak'
+  
+      at TestContext.<anonymous> (/Users/haekal/Documents/Magang/Project/Fix Version 2.8/uji-coba/audit-prd-v2.8/20261030-192724/audit-regresi.test.cjs:36:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.start (node:internal/test_runner/test:1242:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Gagal',
+    expected: 'Ditolak',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at uji-coba/audit-prd-v2.8/20261030-192724/audit-regresi.test.cjs:39:1
+✖ PRD 11.1: Admin reset records the verified target Kebun, once on retry (345.669792ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  null !== 'DUMMY-K1'
+  
+      at TestContext.<anonymous> (/Users/haekal/Documents/Magang/Project/Fix Version 2.8/uji-coba/audit-prd-v2.8/20261030-192724/audit-regresi.test.cjs:47:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: null,
+    expected: 'DUMMY-K1',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at uji-coba/audit-prd-v2.8/20261030-192724/audit-regresi.test.cjs:50:1
+✖ PRD 6.2 and 11: capability logout retains verified actor and logs once (345.00325ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at TestContext.<anonymous> (/Users/haekal/Documents/Magang/Project/Fix Version 2.8/uji-coba/audit-prd-v2.8/20261030-192724/audit-regresi.test.cjs:63:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at uji-coba/audit-prd-v2.8/20261030-192724/audit-regresi.test.cjs:68:1
+✖ PRD 10.2.9: asset correction audit records verified context and before/after (261.300333ms)
+  AssertionError [ERR_ASSERTION]: Before/after asset details present
+      at TestContext.<anonymous> (/Users/haekal/Documents/Magang/Project/Fix Version 2.8/uji-coba/audit-prd-v2.8/20261030-192724/audit-regresi.test.cjs:75:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

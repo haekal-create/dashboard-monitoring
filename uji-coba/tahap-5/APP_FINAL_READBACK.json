@@ -1,0 +1,11 @@
+{
+  "status": "MATCH",
+  "files": [
+    "Code.gs",
+    "appsscript.json"
+  ],
+  "codeSha256": "0550b7a40929037891d6610638e619d0ce7afc91f03b8c0da62b58aab811595f",
+  "temporaryInstrumentationAbsent": true,
+  "access": "MYSELF",
+  "executeAs": "USER_DEPLOYING"
+}

@@ -1,0 +1,22 @@
+{
+  "targetScriptId": "1rfa2YHWkuXAzzs-PnrzEpxmBTjpv6zJzEvCfOcVkLI1zuQAhheoFU_Gq",
+  "files": [
+    {
+      "name": "Code.gs",
+      "bytes": 108161,
+      "sha256": "decccc19c4cff535f75ec8348d13e1cc883e90a5fa71f271a9add5f48043899a"
+    },
+    {
+      "name": "OwnerSetup.html",
+      "bytes": 2997,
+      "sha256": "ea2d7850c67848b6bc419d06e67d1b4a8102bea25f23a72e1c1fe02483348e5b"
+    },
+    {
+      "name": "appsscript.json",
+      "bytes": 321,
+      "sha256": "90d512693dae9ca9dd1f6d34327788d14801c3d7f7b6dd655a2565737bdbc438"
+    }
+  ],
+  "mode": "REMOTE_READBACK_MATCH",
+  "manifestComparedSemantically": true
+}

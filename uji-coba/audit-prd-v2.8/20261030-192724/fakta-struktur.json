@@ -1,0 +1,35 @@
+{
+  "sheetCount": 18,
+  "reportColumns": 29,
+  "relationColumns": 2,
+  "publishedFacades": [
+    "apiLoginOptions",
+    "apiLogin",
+    "apiSession",
+    "apiActivity",
+    "apiLogout",
+    "apiCompleteLogout",
+    "apiMasterRead",
+    "apiMasterMutate",
+    "apiAccessSettings",
+    "apiAccessMutate",
+    "apiInputReferences",
+    "apiMutationStatus"
+  ],
+  "facadesNotYetPresent": [
+    "apiReportForEdit",
+    "apiReportForDelete",
+    "apiReportDetail",
+    "apiMutateReport",
+    "apiLoadView",
+    "apiPage",
+    "apiExport",
+    "apiExportChunk",
+    "apiPrint",
+    "apiLogDetail"
+  ],
+  "doGetIsFoundationPlaceholder": true,
+  "uiUsesDummy": true,
+  "syntaxFilesPassed": 18,
+  "logoCopiesIdentical": true
+}

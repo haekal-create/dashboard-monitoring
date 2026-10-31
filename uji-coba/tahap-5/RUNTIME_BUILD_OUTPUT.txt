@@ -1,0 +1,20 @@
+{
+  "kind": "OWNER_ONLY_TEST_DUMMY_RUNTIME_INSTRUMENT",
+  "files": [
+    {
+      "name": "Code.gs",
+      "bytes": 106766,
+      "sha256": "2d001fff22a7eafc4266ff53c9db82eede92d485569c0815fd57a1e5162851b3"
+    },
+    {
+      "name": "RuntimeProbe.html",
+      "bytes": 18433,
+      "sha256": "8f5db5f22d7f43171dd2edf9e938a4386adb3158b6ba36a7e4b93b2098d2cff1"
+    },
+    {
+      "name": "appsscript.json",
+      "bytes": 462,
+      "sha256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{"build":"app","bytes":100245,"sha256":"0550b7a40929037891d6610638e619d0ce7afc91f03b8c0da62b58aab811595f"}
+{"build":"bootstrap","bytes":108161,"sha256":"decccc19c4cff535f75ec8348d13e1cc883e90a5fa71f271a9add5f48043899a"}
+{
+  "checks": [
+    {
+      "file": "uji-coba/tahap-5/build/app/Code.gs",
+      "match": true
+    },
+    {
+      "file": "uji-coba/tahap-5/build/app/appsscript.json",
+      "match": true
+    },
+    {
+      "file": "uji-coba/tahap-5/build/bootstrap/Code.gs",
+      "match": true
+    },
+    {
+      "file": "uji-coba/tahap-5/build/bootstrap/appsscript.json",
+      "match": true
+    },
+    {
+      "file": "uji-coba/tahap-5/build/bootstrap/OwnerSetup.html",
+      "match": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "environment": "TEST_DUMMY",
+  "directDatabase": {
+    "found": true,
+    "version": 4,
+    "end": null,
+    "cancelOutcome": "COMMITTED",
+    "cancelVersion": 4
+  },
+  "oldObjectRpc": {
+    "hasEnd": false,
+    "endType": "undefined",
+    "endIsNull": false,
+    "hasRaw": false,
+    "rawIsNull": false,
+    "version": 4
+  },
+  "jsonStringRpc": {
+    "inputHasEnd": true,
+    "inputIsNull": true,
+    "hasEnd": true,
+    "endIsNull": true,
+    "hasRaw": true,
+    "rawIsNull": true
+  },
+  "source": "Owner-only HtmlService diagnostic and direct asset read; recorded from on-screen result",
+  "credentialValuesIncluded": false
+}

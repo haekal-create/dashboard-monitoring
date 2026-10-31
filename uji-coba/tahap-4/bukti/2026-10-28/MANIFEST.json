@@ -1,0 +1,38 @@
+{
+  "source": "Unduhan browser LAB owner-only; DATA DUMMY",
+  "initialFetchedAt": "2026-10-28 14:23:14 WIB",
+  "revisedFetchedAt": "2026-10-28 22:26:12 WIB",
+  "bundleSha256": "7c51c5eaf847da6bfa344eff1aacd1d10e1a620f57f17199f687e56a8d644744",
+  "files": [
+    {
+      "name": "Rekap_DUMMY_awal.xlsx",
+      "bytes": 3627,
+      "sha256": "860ce6602901a03421c9fd8d9e547b04d5126d1862f09517e20d97233185bb5b"
+    },
+    {
+      "name": "Rekap_DUMMY_awal.pdf",
+      "bytes": 56329,
+      "sha256": "f157b5393a577eec2b3fc3bf005baa1a23631e58bd3646d579f813d83e641335"
+    },
+    {
+      "name": "Rekap_DUMMY_awal_print.html",
+      "bytes": 11408,
+      "sha256": "e99d749c910133b46ee072044e1802bb50d694b2300c06b28eea456f61a3d830"
+    },
+    {
+      "name": "Rekap_DUMMY_perbaikan.xlsx",
+      "bytes": 3631,
+      "sha256": "3335f5fd4d9b684ace801dfe20c6c683e58bee14f56cb30bd5e682a1a5de94d0"
+    },
+    {
+      "name": "Rekap_DUMMY_perbaikan.pdf",
+      "bytes": 41310,
+      "sha256": "bfecae1305b00bb6fe832aea5354dd6ffed049734530c79dd04a2aaaef89b329"
+    },
+    {
+      "name": "Rekap_DUMMY_perbaikan_print.html",
+      "bytes": 15011,
+      "sha256": "8c7f6c0f4980f2bdcc14701a4b809a3d6ca894fd43a2f0fd961b5b3e097c0738"
+    }
+  ]
+}

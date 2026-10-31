@@ -1,0 +1,14 @@
+{
+  "sourceCodeUnchanged": true,
+  "htmlUnchanged": true,
+  "runtimeManifestUnchangedExceptWebapp": true,
+  "webapp": {
+    "executeAs": "USER_DEPLOYING",
+    "access": "MYSELF"
+  },
+  "verification": "REMOTE_HEAD_MANIFEST_ONLY",
+  "deploymentFinalStatus": "ACTIVE_VERSION_1_VERIFIED_IN_MANAGE_DEPLOYMENTS",
+  "checkedAt": "2026-10-30T02:25:35.373Z",
+  "deploymentId": "AKfycbwaZe8hFFFazeZcqXdpfxIVyoZUpVjcGp_jNJKhTwUJWAdfGJcpmplwOT0YkK60ACdHBQ",
+  "accessVerifiedInUi": "Hanya saya sendiri"
+}

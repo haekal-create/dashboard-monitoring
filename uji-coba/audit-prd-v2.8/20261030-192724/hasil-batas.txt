@@ -1,0 +1,12 @@
+✔ FORM-05: all valid combinations of condition, operating status and input status remain independent (6.791125ms)
+✔ FORM-02/03/04: zero is valid; empty, invalid format and unrepresentable product are rejected (1.923042ms)
+✔ FORM-07: each text field counts Unicode code points and rejects one beyond the limit (14.995125ms)
+✔ FORM-06/08: optional fields and acquisition year use the operational date (2.361667ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 141.769167

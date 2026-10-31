@@ -1,0 +1,31 @@
+✔ BOOT-01/02/04/06: schema, explicit dummy, protected single Admin, official template incomplete (62.978667ms)
+✔ AUTH-01/02: Unicode code points, exact spaces, no composition, common/password patterns (0.267208ms)
+✔ AUTH-06/07: persistent five failures, exact pause boundary, replay count once and mismatched password rejected (439.743833ms)
+✔ AUTH-08/09/10: normal and Remember deadlines, reads do not touch, expired heartbeat rejected (250.735458ms)
+✔ AUTH-11/12: capability revokes only its session, repeated logout logs once, token forgery denied (180.476708ms)
+✔ AUTH-03/04/05 and SEC-03: Viewer uniqueness/reset, no self settings; Admin password revokes only Admin (740.819584ms)
+✔ AUTH-14/MASTER-01/02/03/04: hierarchy immutable, separate statuses, no history rewrite, reactivate no old session (408.830708ms)
+✔ MASTER-05/06/07 and TX: dynamic 24th Rincian, color equality, order, optimistic version, one audit/receipt (118.777042ms)
+✔ MASTER-08/09/10/12: asset unique by scoped normalized type; H exclusive, scheduled cancel and no reuse (305.188083ms)
+✔ MASTER-11/13: linked Progres and Selesai enforce ranges; missing relation fails closed; labels remain historic (173.43775ms)
+✔ SEC-01/05/08: session scope, foreign envelope fields, tampered confirmation and secret-safe DTOs (227.320208ms)
+✔ TX-ambiguous: after-commit response loss recovers once; before-commit ambiguity remains fenced, no TTL (120.409291ms)
+✔ AUTH-15: KDF runs outside lock; credential change during verification cannot issue stale session (177.0495ms)
+✔ RNG: persisted advance, ambiguous state recovery, missing/rollback state rejects; no output on write failure (0.69125ms)
+✔ BOOT-08 build separation and source integrity: no bootstrap endpoint in application, pinned primitive golden vector (911.44375ms)
+✔ LOG/TX: rejected mutation is audited once, no data/version changes; replay remains rejected (120.323708ms)
+✔ AUTH-07 concurrent interleaving: two failures retain both counts; malformed input does not count (177.861583ms)
+✔ AUTH-09 Remember absolute seven days survives activity only until exact deadline (113.634833ms)
+✔ AUTH-05: resetting inactive Kebun keeps it inactive and invalidates old session only (342.1ms)
+✔ MASTER: code comparison remains exact; CRO numeric ordering; escaped literals and Unicode master limits (127.735834ms)
+✔ BOOT/RNG: failure before state write stays fenced and cannot return bytes or silently reseed (0.348875ms)
+✔ TX: lost witness read after successful dispatch is UNKNOWN, never a false failed save (122.103917ms)
+✔ BOOT-07: header corruption and duplicate global role refuse service instead of guessing (120.263ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5329.127125

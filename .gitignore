@@ -1,0 +1,11 @@
+
+# Rahasia OAuth dan dependensi alat pengembangan lokal
+**/.clasprc.json
+**/.clasprc.*.json
+**/.clasp.json
+**/.env
+**/.env.*
+**/node_modules/
+.DS_Store
+*.pem
+*.key

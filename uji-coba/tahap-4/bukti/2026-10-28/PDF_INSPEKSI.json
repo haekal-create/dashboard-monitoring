@@ -1,0 +1,46 @@
+{
+  "file": "Rekap_DUMMY_perbaikan.pdf",
+  "pages": 9,
+  "mediaBoxPoints": [
+    1191.12,
+    841.91998
+  ],
+  "visualPagesInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "fontResources": [
+    "Poppins-SemiBold",
+    "Poppins-Regular"
+  ],
+  "longTextComparedToActualXlsx": {
+    "K5": {
+      "characters": 2000,
+      "chunks1200MatchedAfterWhitespaceNormalization": [
+        true,
+        true
+      ]
+    },
+    "U5": {
+      "characters": 3000,
+      "chunks1200MatchedAfterWhitespaceNormalization": [
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "printPreviewPages": 9,
+  "limits": [
+    "Judul Status Operasional masih membungkus panjang",
+    "Hanya dua laporan sintetis",
+    "Tidak menguji printer fisik"
+  ]
+}

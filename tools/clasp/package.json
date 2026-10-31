@@ -1,0 +1,8 @@
+{
+  "name": "apn-v28-clasp-tooling",
+  "private": true,
+  "description": "Alat lokal untuk target T5; bukan runtime/backend aplikasi",
+  "dependencies": {
+    "@google/clasp": "3.4.1"
+  }
+}

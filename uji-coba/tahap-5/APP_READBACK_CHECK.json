@@ -1,0 +1,10 @@
+{
+  "mode": "APP_REMOTE_READBACK_MATCH",
+  "files": [
+    "Code.gs",
+    "appsscript.json"
+  ],
+  "bootstrapAbsent": true,
+  "access": "MYSELF",
+  "codeSha256": "8f81b3d539d0588363337ff56b3dcd93cbab950f2a013becbab60c345d1ed046"
+}

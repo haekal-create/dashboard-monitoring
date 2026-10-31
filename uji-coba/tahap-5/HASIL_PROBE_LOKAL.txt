@@ -1,0 +1,14 @@
+✔ Probe boundary: foreign Google identity denied before database adapter opens (4.960542ms)
+✔ Probe boundary: official or missing environment refused without database reads (1.021625ms)
+✔ Probe evidence: exact counts/schema and audit consistency, no private credentials or state exposed (93.347208ms)
+✔ Probe build: no bootstrap, MYSELF deployment, diagnostic not present in application bundle (1.681125ms)
+✔ Read-only asset diagnosis returns fixed dummy fields without credentials (87.547125ms)
+✔ Nullable RPC diagnostic is owner-only and preserves null before transport (87.573042ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 395.373333

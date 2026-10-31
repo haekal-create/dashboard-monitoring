@@ -1,0 +1,22 @@
+{
+  "at": "2026-10-30T01:18:02.586Z",
+  "targetScriptId": "1rfa2YHWkuXAzzs-PnrzEpxmBTjpv6zJzEvCfOcVkLI1zuQAhheoFU_Gq",
+  "folder": "backup-online-20261030-before-clasp",
+  "files": [
+    {
+      "name": "Kode.gs",
+      "bytes": 108161,
+      "sha256": "decccc19c4cff535f75ec8348d13e1cc883e90a5fa71f271a9add5f48043899a"
+    },
+    {
+      "name": "OwnerSetup.html",
+      "bytes": 99,
+      "sha256": "1467661b3d702f6101c4d4ab03abe72897122c0a43ee0a35350f88051344f9d7"
+    },
+    {
+      "name": "appsscript.json",
+      "bytes": 120,
+      "sha256": "2f7274c6ef8581113ccff43846b977ef561406a76c3249481f79b64dbef98785"
+    }
+  ]
+}

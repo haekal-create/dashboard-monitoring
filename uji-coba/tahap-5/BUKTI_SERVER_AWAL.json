@@ -1,0 +1,44 @@
+{
+  "instrument": "APN28_T5_RUNTIME_DUMMY",
+  "createdAt": "2026-10-30T03:01:26.331Z",
+  "results": [
+    {
+      "name": "Status READY, satu Admin, fence kosong",
+      "status": "PASS",
+      "at": "2026-10-30T02:59:50.947Z"
+    },
+    {
+      "name": "Status READY, satu Admin, fence kosong",
+      "status": "PASS",
+      "at": "2026-10-30T03:00:09.732Z"
+    }
+  ],
+  "evidence": {
+    "everyReceiptHasAudit": true,
+    "reportColumns": 29,
+    "counts": {
+      "receipts": 1,
+      "cro": 10,
+      "sessions": 0,
+      "kebun": 0,
+      "regional": 17,
+      "rincian": 23,
+      "audit": 1,
+      "aset": 0,
+      "laporan": 0
+    },
+    "viewerCount": 0,
+    "publicJsonKeysSafe": true,
+    "relationColumns": 2,
+    "bootstrapFlagPresent": false,
+    "mode": "TEST_DUMMY",
+    "pendingDatabaseCommit": false,
+    "pendingRngCommit": false,
+    "initialMaterialPresent": true,
+    "adminCount": 1,
+    "state": "READY",
+    "auditEventIdsUnique": true,
+    "sheetCount": 18
+  },
+  "limits": "Fixture kecil; bukan uji beban, timeout jaringan nyata, reset password, lintas perangkat atau seluruh CP-1. Tanpa password/token/payload permintaan."
+}

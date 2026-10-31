@@ -1,0 +1,20 @@
+{
+  "kind": "OWNER_ONLY_TEST_DUMMY_FINALIZER",
+  "files": [
+    {
+      "name": "Code.gs",
+      "bytes": 104716,
+      "sha256": "e4faa0f08b53d7a044fc15a82309826d565339da756ff214c4cee1a3779144ba"
+    },
+    {
+      "name": "Finalize.html",
+      "bytes": 2325,
+      "sha256": "c662614bc6bb855f17c827e0c54f7d31d893ba8277eb6fa3c6f9d0862273e609"
+    },
+    {
+      "name": "appsscript.json",
+      "bytes": 462,
+      "sha256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2"
+    }
+  ]
+}

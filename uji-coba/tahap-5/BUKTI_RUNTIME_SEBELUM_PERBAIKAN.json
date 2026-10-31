@@ -1,0 +1,119 @@
+{
+  "instrument": "APN28_T5_RUNTIME_DUMMY",
+  "createdAt": "2026-10-30T09:10:10.352Z",
+  "results": [
+    {
+      "name": "Status READY, satu Admin, fence kosong",
+      "status": "PASS",
+      "at": "2026-10-30T02:59:50.947Z"
+    },
+    {
+      "name": "Status READY, satu Admin, fence kosong",
+      "status": "PASS",
+      "at": "2026-10-30T03:00:09.732Z"
+    },
+    {
+      "name": "Pemeriksaan terhenti",
+      "status": "LOGIN_FAILED",
+      "at": "2026-10-30T03:06:14.079Z"
+    },
+    {
+      "name": "Login Admin, sesi normal 30 menit",
+      "status": "PASS",
+      "at": "2026-10-30T03:06:56.689Z"
+    },
+    {
+      "name": "Pemeriksaan terhenti",
+      "status": "PASSWORD_WEAK",
+      "at": "2026-10-30T03:07:31.819Z"
+    },
+    {
+      "name": "Pemeriksaan terhenti",
+      "status": "PASSWORD_WEAK",
+      "at": "2026-10-30T03:07:50.718Z"
+    },
+    {
+      "name": "Status READY, satu Admin, fence kosong",
+      "status": "PASS",
+      "at": "2026-10-30T03:08:02.570Z"
+    },
+    {
+      "name": "Kebun + akses, login User dan role guard",
+      "status": "PASS",
+      "at": "2026-10-30T03:11:06.451Z"
+    },
+    {
+      "name": "Viewer, login dan role guard",
+      "status": "PASS",
+      "at": "2026-10-30T03:11:38.757Z"
+    },
+    {
+      "name": "Skema Google 18 sheet, 29/2 kolom dan bootstrap tertutup",
+      "status": "PASS",
+      "at": "2026-10-30T03:13:38.822Z"
+    },
+    {
+      "name": "Pagination Master di server",
+      "status": "PASS",
+      "at": "2026-10-30T03:13:43.337Z"
+    },
+    {
+      "name": "CRO baru dan urut numerik",
+      "status": "PASS",
+      "at": "2026-10-30T03:13:53.396Z"
+    },
+    {
+      "name": "Regional dan penolakan versi usang",
+      "status": "PASS",
+      "at": "2026-10-30T03:14:08.256Z"
+    },
+    {
+      "name": "Retry mutasi identik tidak menggandakan",
+      "status": "PASS",
+      "at": "2026-10-30T03:14:15.627Z"
+    },
+    {
+      "name": "Rincian dinamis, warna dan versi",
+      "status": "PASS",
+      "at": "2026-10-30T03:14:28.255Z"
+    },
+    {
+      "name": "Aset dan keunikan Type dalam Kebun/Rincian",
+      "status": "PASS",
+      "at": "2026-10-30T03:14:42.537Z"
+    },
+    {
+      "name": "Pemeriksaan terhenti",
+      "status": "CANCEL_NOT_APPLIED",
+      "at": "2026-10-30T03:14:58.464Z"
+    }
+  ],
+  "evidence": {
+    "everyReceiptHasAudit": true,
+    "reportColumns": 29,
+    "counts": {
+      "receipts": 9,
+      "cro": 10,
+      "kebun": 1,
+      "sessions": 3,
+      "rincian": 23,
+      "regional": 17,
+      "audit": 9,
+      "aset": 0,
+      "laporan": 0
+    },
+    "viewerCount": 1,
+    "publicJsonKeysSafe": true,
+    "bootstrapFlagPresent": false,
+    "relationColumns": 2,
+    "mode": "TEST_DUMMY",
+    "pendingDatabaseCommit": false,
+    "pendingRngCommit": false,
+    "initialMaterialPresent": true,
+    "adminCount": 1,
+    "state": "READY",
+    "auditEventIdsUnique": true,
+    "sheetCount": 18
+  },
+  "limits": "Fixture kecil; bukan uji beban, timeout jaringan nyata, reset password, lintas perangkat atau seluruh CP-1. Tanpa password/token/payload permintaan."
+}

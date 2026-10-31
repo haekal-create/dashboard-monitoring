@@ -1,0 +1,115 @@
+{
+  "mode": "TEST_DUMMY",
+  "regions": [
+    {
+      "code": "DUMMY-R01",
+      "name": "Regional Sumut",
+      "cro": "CRO 1"
+    },
+    {
+      "code": "DUMMY-R02",
+      "name": "Regional Aceh",
+      "cro": "CRO 1"
+    },
+    {
+      "code": "DUMMY-R03",
+      "name": "Regional Riau 1",
+      "cro": "CRO 2"
+    },
+    {
+      "code": "DUMMY-R04",
+      "name": "Regional Riau 2",
+      "cro": "CRO 3"
+    },
+    {
+      "code": "DUMMY-R05",
+      "name": "Regional Riau 3",
+      "cro": "CRO 3"
+    },
+    {
+      "code": "DUMMY-R06",
+      "name": "Regional Riau 4",
+      "cro": "CRO 4"
+    },
+    {
+      "code": "DUMMY-R07",
+      "name": "Regional Babel",
+      "cro": "CRO 5"
+    },
+    {
+      "code": "DUMMY-R08",
+      "name": "Regional Jambi",
+      "cro": "CRO 5"
+    },
+    {
+      "code": "DUMMY-R09",
+      "name": "Regional Sumbar",
+      "cro": "CRO 5"
+    },
+    {
+      "code": "DUMMY-R10",
+      "name": "Regional Sumsel",
+      "cro": "CRO 5"
+    },
+    {
+      "code": "DUMMY-R11",
+      "name": "Regional Kalbar",
+      "cro": "CRO 6"
+    },
+    {
+      "code": "DUMMY-R12",
+      "name": "Regional Kalsel",
+      "cro": "CRO 7"
+    },
+    {
+      "code": "DUMMY-R13",
+      "name": "Regional Kaltim",
+      "cro": "CRO 7"
+    },
+    {
+      "code": "DUMMY-R14",
+      "name": "Regional Kaltara",
+      "cro": "CRO 7"
+    },
+    {
+      "code": "DUMMY-R15",
+      "name": "Regional Kalteng 1",
+      "cro": "CRO 8"
+    },
+    {
+      "code": "DUMMY-R16",
+      "name": "Regional Kalteng 2",
+      "cro": "CRO 9"
+    },
+    {
+      "code": "DUMMY-R17",
+      "name": "Regional Sulawesi",
+      "cro": "CRO 10"
+    }
+  ],
+  "colors": [
+    "#6D4C41",
+    "#795548",
+    "#5D4037",
+    "#00796B",
+    "#546E7A",
+    "#527342",
+    "#827717",
+    "#9E6D25",
+    "#8D6E63",
+    "#607D8B",
+    "#455A64",
+    "#B46B26",
+    "#A06840",
+    "#935E4C",
+    "#70583F",
+    "#5B6742",
+    "#6F7449",
+    "#4F6E8A",
+    "#536878",
+    "#67648D",
+    "#6C5B7B",
+    "#89616B",
+    "#9A4A54"
+  ]
+}

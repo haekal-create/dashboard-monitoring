@@ -1,0 +1,18 @@
+✔ Probe boundary: foreign Google identity denied before database adapter opens (5.034375ms)
+✔ Probe boundary: official or missing environment refused without database reads (1.043584ms)
+✔ Probe evidence: exact counts/schema and audit consistency, no private credentials or state exposed (94.722583ms)
+✔ Probe build: no bootstrap, MYSELF deployment, diagnostic not present in application bundle (1.959042ms)
+✔ Read-only asset diagnosis returns fixed dummy fields without credentials (88.589667ms)
+✔ Nullable RPC diagnostic is owner-only and preserves null before transport (87.934833ms)
+✔ JSON-string transport probe preserves null and rejects nonowner (105.886375ms)
+✔ JSON facade preserves null, zero, false and leading-zero text across observed transport (2.352209ms)
+✔ Invalid server response shapes or object transport fail closed (0.642ms)
+✔ Unsupported values and service exceptions return sanitized unresolved error JSON (3.115083ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 631.733208

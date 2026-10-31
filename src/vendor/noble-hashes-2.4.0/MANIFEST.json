@@ -1,0 +1,54 @@
+{
+  "version": "2.4.0",
+  "purpose": "LAB maintained KDF candidate; public vectors only",
+  "files": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/paulmillr/noble-hashes/2.4.0/LICENSE",
+      "bytes": 1109,
+      "sha256": "4f221aee6e072336700c408c68ab3b96a3fc09f6aebe6f48f1bd99e5ef13faec"
+    },
+    {
+      "path": "package.json",
+      "url": "https://raw.githubusercontent.com/paulmillr/noble-hashes/2.4.0/package.json",
+      "bytes": 2583,
+      "sha256": "3e361734f5269de162fa362483d7f45dee7efb533ec217157945338f7591baaf"
+    },
+    {
+      "path": "src/utils.ts",
+      "url": "https://raw.githubusercontent.com/paulmillr/noble-hashes/2.4.0/src/utils.ts",
+      "bytes": 35685,
+      "sha256": "df2e7c132fb6c451c792dd32dc8a7643de449bcb7782f50fd23664696fbc5962"
+    },
+    {
+      "path": "src/_md.ts",
+      "url": "https://raw.githubusercontent.com/paulmillr/noble-hashes/2.4.0/src/_md.ts",
+      "bytes": 9933,
+      "sha256": "d469c5ca7f638b0ec14df23acd9e631f7f04592bfb8cdd7a13918f178ebeb19d"
+    },
+    {
+      "path": "src/_u64.ts",
+      "url": "https://raw.githubusercontent.com/paulmillr/noble-hashes/2.4.0/src/_u64.ts",
+      "bytes": 5799,
+      "sha256": "3dd3e0a061dfedf2fd3a0c622e746b2927c141dcde8045e5f7cbc5df0b758a74"
+    },
+    {
+      "path": "src/sha2.ts",
+      "url": "https://raw.githubusercontent.com/paulmillr/noble-hashes/2.4.0/src/sha2.ts",
+      "bytes": 19175,
+      "sha256": "27447d36015d30a97dbe68a08978af65094208ba6f093d9197785105d95c20bc"
+    },
+    {
+      "path": "src/hmac.ts",
+      "url": "https://raw.githubusercontent.com/paulmillr/noble-hashes/2.4.0/src/hmac.ts",
+      "bytes": 4200,
+      "sha256": "74a1ac9f74e3cb97076665c6deada914c3b8e3d645fc65e7e64b71b6d43728fe"
+    },
+    {
+      "path": "src/pbkdf2.ts",
+      "url": "https://raw.githubusercontent.com/paulmillr/noble-hashes/2.4.0/src/pbkdf2.ts",
+      "bytes": 8260,
+      "sha256": "1a6230a1c1b18a090601667b28b32b2b7843dfb80539bd33d9be5bb3d20d23ca"
+    }
+  ]
+}

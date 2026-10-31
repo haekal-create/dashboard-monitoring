@@ -1,0 +1,11 @@
+{
+  "recordedDate": "2026-10-30",
+  "source": "ownerBootstrapStatus through owner-only Google HtmlService after owner submitted private credential",
+  "state": "READY",
+  "adminCount": 1,
+  "rngStatePresent": true,
+  "pendingDatabaseCommit": false,
+  "pendingRngCommit": false,
+  "passwordEnteredConfirmedAndSubmittedByOwner": true,
+  "credentialValuesIncluded": false
+}

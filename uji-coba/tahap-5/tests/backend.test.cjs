@@ -1,0 +1,106 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
+const {fixture}=require('./fake-google.cjs'),root=path.resolve(__dirname,'../../..'),ctx=vm.createContext({Uint8Array,Date,console});
+const files=['Util','Schema','Repo','Crypto','Auth','Mutation','Masters','App'];
+vm.runInContext(files.map(n=>fs.readFileSync(path.join(root,'src/server',n+'.gs'),'utf8')).join('\n')+'\n'+fs.readFileSync(path.join(root,'src/bootstrap/Bootstrap.gs'),'utf8')+'\nglobalThis.lib={U_,Schema_,Crypto_,Repo_,Mutation_,Bootstrap_,AppCore_};',ctx);
+const L=ctx.lib,seed=JSON.parse(fs.readFileSync(path.join(root,'uji-coba/tahap-5/seed/SEED_DUMMY.json')));
+// Public synthetic passphrases used only in an in-memory provider, never live credentials.
+const password='Public fixture alpha9!',other='Public fixture beta92!';
+function boot(){const f=fixture(),b=L.Bootstrap_(f.p);b.setup(seed);b.createAdmin(seed,password,password);f.app=L.AppCore_(f.p);return f;}
+let count=0;
+const e=payload=>({protocolVersion:1,callId:'test-'+(++count),payload});
+function call(f,name,payload,extras){return f.app.call(name,Object.assign(e(payload),extras));}
+function login(f,pw=password,role='Admin',remember=false,attempt){return call(f,'apiLogin',{path:'GLOBAL',role,regional:null,kebun:null,password:pw,remember,loginAttemptId:attempt||'attempt-'+(++count)});}
+function ok(r){assert.equal(r.ok,true,JSON.stringify(r.error));return r.data;}
+function fail(r,code){assert.equal(r.ok,false);if(code)assert.equal(r.error.code,code);return r.error;}
+function credentialId(f,role='Admin'){const headers=f.rows('ACCESS_GLOBAL')[0],row=f.rows('ACCESS_GLOBAL').slice(1).find(r=>r[headers.indexOf('ROLE')]===role);return row[0];}
+function request(f,token,action,payload,targetId=null,expectedVersion=null,requestId){const r=Object.assign(e(payload),{sessionToken:token,action,targetId,expectedVersion,requestId:requestId||'request-'+(++count)});const c=L.Crypto_(f.p),m=L.Mutation_(f.p,L.Repo_(f.p),c);if(!action.endsWith('_CREATE'))r.confirmation={kind:action,payloadDigest:m.identity(r,credentialId(f))};return r;}
+function mutate(f,token,action,payload,target=null,version=null,id){const name=['VIEWER_CREATE','VIEWER_RESET_PASSWORD','ADMIN_CHANGE_PASSWORD'].includes(action)?'apiAccessMutate':'apiMasterMutate';return f.app.call(name,request(f,token,action,payload,target,version,id));}
+function admin(f){return ok(login(f)).sessionToken;}
+function addK(f,token,code='DUMMY-K1'){return ok(mutate(f,token,'KEBUN_CREATE',{code,name:'Kebun '+code,regional:'DUMMY-R01',password,confirmation:password}));}
+function userLogin(f,code='DUMMY-K1',pw=password,attempt){return call(f,'apiLogin',{path:'KEBUN',role:null,regional:'DUMMY-R01',kebun:code,password:pw,remember:false,loginAttemptId:attempt||'attempt-'+(++count)});}
+function master(f,token,domain,filters={}){return call(f,'apiMasterRead',Object.assign({domain,regional:null,kebun:null,rincian:null,page:1,pageSize:100},filters),{sessionToken:token});}
+function addA(f,token,type='GNS-001',start='2026-06-01'){return ok(mutate(f,token,'ASSET_CREATE',{kebun:'DUMMY-K1',rincian:'GENSET',type,start}));}
+function report(f,asset,date,status='Progres'){const a=f.rows('MASTER_ALAT_KEBUN').find(r=>r[0]===asset),id='REPORT-'+(++count),r=Array(29).fill(null);Object.assign(r,{0:id,2:L.U_.day(date),3:'Nama historis',4:'GENSET',5:'MESIN',6:a[3],22:'DUMMY-K1',25:status});f.rows('DATA_MONITORING_ALAT_BERAT').push(r);f.rows('RELASI_LAPORAN_ASET').push([id,asset]);f.rows('META_LAPORAN').push([id,1]);return id;}
+
+test('BOOT-01/02/04/06: schema, explicit dummy, protected single Admin, official template incomplete',()=>{
+ const f=fixture(),b=L.Bootstrap_(f.p),official=JSON.parse(fs.readFileSync(path.join(root,'uji-coba/tahap-5/seed/TEMPLATE_KODE_RESMI.json')));assert.throws(()=>b.setup(official));assert.equal(f.sheets.size,1);f.owner(false);assert.throws(()=>b.setup(seed));f.owner(true);b.setup(seed);assert.equal(f.sheets.size,18);assert.equal(f.rows('DATA_MONITORING_ALAT_BERAT')[0].length,29);assert.equal(f.rows('RELASI_LAPORAN_ASET')[0].length,2);assert.equal(f.rows('MASTER_RINCIAN_ALAT').length,24);b.createAdmin(seed,password,password);const saved=JSON.stringify(f.rows('ACCESS_GLOBAL'));f.props.set('BOOTSTRAP_ALLOWED','OWNER_ONLY');assert.throws(()=>b.createAdmin(seed,other,other),/ADMIN_ALREADY_INITIALIZED/);assert.equal(JSON.stringify(f.rows('ACCESS_GLOBAL')),saved);assert.equal(b.setup(seed).state,'READY');
+});
+test('AUTH-01/02: Unicode code points, exact spaces, no composition, common/password patterns',()=>{
+ const policy=L.U_.password.bind(L.U_);for(const s of ['Sun cloud 9','🌴🌿🌸🌻🌺🌹🍀🍁','漢字密碼測試通過','aB 928xy','a'.repeat(63)+'Z'])assert.equal(policy(s,s,[]),s);for(const s of ['12345678','password','1223334444','aaaaaaaZ'.repeat(9),'aB 928x',' '.repeat(8),'z'.repeat(8)])assert.throws(()=>policy(s,s,[]));assert.equal(policy('  abc deF9  ','  abc deF9  ',[]),'  abc deF9  ');assert.throws(()=>policy(password,other,[]));
+});
+test('AUTH-06/07: persistent five failures, exact pause boundary, replay count once and mismatched password rejected',()=>{
+ const f=boot();const one='reused-attempt';assert.equal(ok(login(f,'bad', 'Admin',false,one)).code,'LOGIN_FAILED');assert.equal(ok(login(f,'bad','Admin',false,one)).replayed,true);fail(login(f,'different','Admin',false,one),'REQUEST_REUSE_MISMATCH');for(let i=0;i<4;i++)assert.equal(ok(login(f,'bad')).code,'LOGIN_FAILED');assert.equal(ok(login(f)).code,'LOGIN_PAUSED');const before=JSON.stringify(f.rows('LOGIN_LIMIT'));f.advance(299999);assert.equal(ok(login(f)).code,'LOGIN_PAUSED');assert.equal(f.rows('LOGIN_LIMIT')[1][2],JSON.parse(before)[1][2]);f.advance(1);assert.equal(ok(login(f)).code,'LOGIN_OK');assert.equal(f.rows('LOGIN_LIMIT')[1][1],0);
+});
+test('AUTH-08/09/10: normal and Remember deadlines, reads do not touch, expired heartbeat rejected',()=>{
+ const f=boot(),normal=ok(login(f));f.advance(1799999);ok(call(f,'apiSession',{}, {sessionToken:normal.sessionToken}));f.advance(1);fail(call(f,'apiActivity',{}, {sessionToken:normal.sessionToken}),'SESSION_EXPIRED');const remembered=ok(login(f,password,'Admin',true));f.advance(86400000);fail(call(f,'apiSession',{}, {sessionToken:remembered.sessionToken}),'SESSION_EXPIRED');const fresh=ok(login(f));f.advance(60000);ok(call(f,'apiActivity',{}, {sessionToken:fresh.sessionToken}));assert.equal(f.rows('SESSIONS').at(-1)[8],f.p.now());f.advance(8*3600000-60000);fail(call(f,'apiSession',{}, {sessionToken:fresh.sessionToken}),'SESSION_EXPIRED');
+});
+test('AUTH-11/12: capability revokes only its session, repeated logout logs once, token forgery denied',()=>{
+ const f=boot(),a=ok(login(f)),b=ok(login(f));const logs=f.rows('ACTIVITY_LOG').length;ok(call(f,'apiCompleteLogout',{logoutCapability:a.logoutCapability}));assert.equal(ok(call(f,'apiCompleteLogout',{logoutCapability:a.logoutCapability})).replayed,true);assert.equal(f.rows('ACTIVITY_LOG').length,logs+1);fail(call(f,'apiSession',{}, {sessionToken:a.sessionToken}));ok(call(f,'apiSession',{}, {sessionToken:b.sessionToken}));fail(call(f,'apiSession',{}, {sessionToken:b.sessionToken.slice(0,-1)+'x'}));fail(call(f,'apiSession',{}, {sessionToken:a.logoutCapability}));
+});
+test('AUTH-03/04/05 and SEC-03: Viewer uniqueness/reset, no self settings; Admin password revokes only Admin',()=>{
+ const f=boot(),t=admin(f);addK(f,t);const user=ok(userLogin(f));const viewer=ok(mutate(f,t,'VIEWER_CREATE',{password,confirmation:password}));fail(mutate(f,t,'VIEWER_CREATE',{password:other,confirmation:other}),'ALREADY_EXISTS');const vt=ok(login(f,password,'Viewer')).sessionToken;fail(master(f,vt,'CRO'),'FORBIDDEN');fail(call(f,'apiAccessSettings',{}, {sessionToken:vt}),'FORBIDDEN');ok(mutate(f,t,'VIEWER_RESET_PASSWORD',{password:other,confirmation:other},viewer.accessId,1));fail(call(f,'apiSession',{}, {sessionToken:vt}));ok(call(f,'apiSession',{}, {sessionToken:user.sessionToken}));const aid=credentialId(f);fail(mutate(f,t,'ADMIN_CHANGE_PASSWORD',{oldPassword:'bad',password:other,confirmation:other},aid,1),'OLD_PASSWORD_INVALID');ok(mutate(f,t,'ADMIN_CHANGE_PASSWORD',{oldPassword:password,password:other,confirmation:other},aid,1));fail(call(f,'apiSession',{}, {sessionToken:t}));ok(call(f,'apiSession',{}, {sessionToken:user.sessionToken}));assert.equal(ok(login(f,other)).code,'LOGIN_OK');
+});
+test('AUTH-14/MASTER-01/02/03/04: hierarchy immutable, separate statuses, no history rewrite, reactivate no old session',()=>{
+ const f=boot(),t=admin(f);addK(f,t);fail(mutate(f,t,'KEBUN_CREATE',{code:'DUMMY-K1',name:'duplicate',regional:'DUMMY-R02',password,confirmation:password}),'DUPLICATE');const ut=ok(userLogin(f)).sessionToken,asset=addA(f,t);report(f,asset.targetId,'2026-06-01');const before=JSON.stringify(f.rows('DATA_MONITORING_ALAT_BERAT'));ok(mutate(f,t,'KEBUN_RENAME',{name:'Nama Baru'},'DUMMY-K1',1));assert.equal(JSON.stringify(f.rows('DATA_MONITORING_ALAT_BERAT')),before);ok(mutate(f,t,'REGIONAL_SET_STATUS',{status:'Nonaktif'},'DUMMY-R01',1));fail(call(f,'apiSession',{}, {sessionToken:ut}),'REGIONAL_INACTIVE');assert.equal(ok(userLogin(f)).code,'REGIONAL_INACTIVE');assert.equal(ok(master(f,t,'ASSET')).assetCountToday,1);ok(mutate(f,t,'REGIONAL_SET_STATUS',{status:'Aktif'},'DUMMY-R01',2));fail(call(f,'apiSession',{}, {sessionToken:ut}),'SESSION_REVOKED');ok(userLogin(f));for(const act of ['CRO_DELETE','REGIONAL_MOVE','KEBUN_DELETE'])fail(mutate(f,t,act,{}),'ACTION_NOT_ALLOWED');
+});
+test('MASTER-05/06/07 and TX: dynamic 24th Rincian, color equality, order, optimistic version, one audit/receipt',()=>{
+ const f=boot(),t=admin(f),rid='same-rincian';const added=ok(mutate(f,t,'RINCIAN_CREATE',{name:'MESIN PENCACAH',kind:'MESIN',color:'#1122aa'},null,null,rid));assert.equal(ok(mutate(f,t,'RINCIAN_CREATE',{name:'MESIN PENCACAH',kind:'MESIN',color:'#1122aa'},null,null,rid)).replayed,true);let rows=ok(master(f,t,'RINCIAN')).rows;assert.equal(rows[5].NAMA_RINCIAN,'MESIN PENCACAH');assert.equal(rows[6].NAMA_RINCIAN,'EXCAVATOR');fail(mutate(f,t,'RINCIAN_CREATE',{name:'NEW',kind:'MESIN',color:'#1122AA'}),'DUPLICATE_COLOR');ok(mutate(f,t,'RINCIAN_SET_COLOR',{color:'#aabbcc'},added.targetId,1));fail(mutate(f,t,'RINCIAN_SET_COLOR',{color:'#aabbdd'},added.targetId,1),'VERSION_CONFLICT');fail(mutate(f,t,'RINCIAN_RENAME',{name:'wrong'},added.targetId,2),'ACTION_NOT_ALLOWED');
+});
+test('MASTER-08/09/10/12: asset unique by scoped normalized type; H exclusive, scheduled cancel and no reuse',()=>{
+ const f=boot(),t=admin(f);addK(f,t);const a=addA(f,t);fail(mutate(f,t,'ASSET_CREATE',{kebun:'DUMMY-K1',rincian:'GENSET',type:' gns-001 ',start:'2026-06-01'}),'DUPLICATE_TYPE');fail(mutate(f,t,'ASSET_SCHEDULE_DELETE',{end:'2026-06-01'},a.targetId,1),'INVALID_DELETE_DATE');ok(mutate(f,t,'ASSET_SCHEDULE_DELETE',{end:'2026-06-10'},a.targetId,1));ok(mutate(f,t,'ASSET_CANCEL_DELETE',{},a.targetId,2));ok(mutate(f,t,'ASSET_SCHEDULE_DELETE',{end:'2026-06-10'},a.targetId,3));f.advance(11*86400000);const ut=ok(userLogin(f)).sessionToken;assert.equal(ok(call(f,'apiInputReferences',{date:'2026-06-09',rincian:'GENSET'},{sessionToken:ut})).assets.length,1);assert.equal(ok(call(f,'apiInputReferences',{date:'2026-06-10',rincian:'GENSET'},{sessionToken:ut})).assets.length,0);const fresh=admin(f);fail(mutate(f,fresh,'ASSET_CANCEL_DELETE',{},a.targetId,4),'ASSET_DELETE_EFFECTIVE');fail(mutate(f,fresh,'ASSET_CREATE',{kebun:'DUMMY-K1',rincian:'GENSET',type:'GNS-001',start:'2026-07-01'}),'DUPLICATE_TYPE');
+});
+test('MASTER-11/13: linked Progres and Selesai enforce ranges; missing relation fails closed; labels remain historic',()=>{
+ const f=boot(),t=admin(f);addK(f,t);const a=addA(f,t);report(f,a.targetId,'2026-06-01','Progres');report(f,a.targetId,'2026-06-02','Selesai');fail(mutate(f,t,'ASSET_SCHEDULE_DELETE',{end:'2026-06-02'},a.targetId,1),'LINKED_REPORT_RANGE');fail(mutate(f,t,'ASSET_CORRECT',{type:'GNS-X',start:'2026-06-02'},a.targetId,1),'LINKED_REPORT_RANGE');ok(mutate(f,t,'ASSET_CORRECT',{type:'GNS-X',start:'2026-05-31'},a.targetId,1));assert.equal(f.rows('DATA_MONITORING_ALAT_BERAT')[1][6],'GNS-001');f.rows('RELASI_LAPORAN_ASET').pop();fail(mutate(f,t,'ASSET_SCHEDULE_DELETE',{end:'2026-06-10'},a.targetId,2),'INTEGRITY_ERROR');
+});
+test('SEC-01/05/08: session scope, foreign envelope fields, tampered confirmation and secret-safe DTOs',()=>{
+ const f=boot(),t=admin(f);addK(f,t);const ut=ok(userLogin(f)).sessionToken;fail(master(f,ut,'KEBUN'),'FORBIDDEN');const forged=request(f,t,'RINCIAN_CREATE',{name:'XYZ',kind:'MESIN',color:'#123abc'});forged.rowNumber=3;fail(f.app.call('apiMasterMutate',forged),'INVALID_REQUEST');const change=request(f,t,'KEBUN_RENAME',{name:'New'},'DUMMY-K1',1);change.confirmation.payloadDigest='wrong';fail(f.app.call('apiMasterMutate',change),'CONFIRMATION_REQUIRED');const raw=JSON.stringify(ok(master(f,t,'KEBUN')));assert.ok(!/PASSWORD|SALT|HASH|TOKEN/.test(raw));const audit=JSON.stringify(f.rows('ACTIVITY_LOG'))+JSON.stringify(f.rows('HASIL_KIRIMAN'));assert.ok(!audit.includes(password)&&!audit.includes(t));
+});
+test('TX-ambiguous: after-commit response loss recovers once; before-commit ambiguity remains fenced, no TTL',()=>{
+ const f=boot(),t=admin(f),r=request(f,t,'RINCIAN_CREATE',{name:'RECOVERY DUMMY',kind:'MESIN',color:'#aabb19'});f.inject('BATCH_AFTER');fail(f.app.call('apiMasterMutate',r),'COMMIT_UNKNOWN');assert.ok(f.props.get('WRITE_FENCE_JSON'));assert.equal(ok(f.app.call('apiMasterMutate',r)).replayed,true);const h=f.rows('HASIL_KIRIMAN')[0],last=f.rows('HASIL_KIRIMAN').at(-1);assert.ok(last[h.indexOf('TX_ID')]);const broken=request(f,t,'RINCIAN_CREATE',{name:'UNKNOWN DUMMY',kind:'MESIN',color:'#aabb29'});f.inject('BATCH_BEFORE');fail(f.app.call('apiMasterMutate',broken),'COMMIT_UNKNOWN');f.advance(30*86400000);fail(f.app.call('apiMasterMutate',broken),'COMMIT_UNKNOWN');assert.ok(f.props.get('WRITE_FENCE_JSON'));
+});
+test('AUTH-15: KDF runs outside lock; credential change during verification cannot issue stale session',()=>{
+ const f=boot(),t=admin(f);f.hook(()=>{const aid=credentialId(f);const hs=f.rows('ACCESS_GLOBAL')[0],r=f.rows('ACCESS_GLOBAL').find(r=>r[0]===aid);r[hs.indexOf('CREDENTIAL_REV')]++;});assert.equal(ok(login(f)).code,'LOGIN_RETRY');assert.equal(f.rows('SESSIONS').length,2);
+});
+test('RNG: persisted advance, ambiguous state recovery, missing/rollback state rejects; no output on write failure',()=>{
+ const f=fixture(),c=L.Crypto_(f.p);f.p.lock(()=>c.initializeLocked(f.p.config.entropy,f.p.config.nonce));const initial=f.props.get('RNG_STATE');const a=f.p.lock(()=>c.randomLocked(16));assert.equal(a.length,32);const advanced=f.props.get('RNG_STATE');assert.notEqual(advanced,initial);f.inject('PROP_AFTER');assert.throws(()=>f.p.lock(()=>c.randomLocked(16)));const b=f.p.lock(()=>c.randomLocked(16));assert.notEqual(a,b);f.props.set('RNG_STATE',initial);assert.throws(()=>f.p.lock(()=>c.randomLocked(16)),/RNG_UNAVAILABLE/);f.props.delete('RNG_STATE');assert.throws(()=>f.p.lock(()=>c.randomLocked(16)));assert.throws(()=>f.p.lock(()=>c.initializeLocked(f.p.config.entropy,f.p.config.nonce)),/RNG_ALREADY_EXISTS|RNG_UNAVAILABLE/);
+});
+test('BOOT-08 build separation and source integrity: no bootstrap endpoint in application, pinned primitive golden vector',()=>{
+ const code=fs.readFileSync(path.join(root,'uji-coba/tahap-5/build/app/Code.gs'),'utf8');assert.ok(!code.includes('ownerBootstrapSubmit')&&!code.includes('function Bootstrap_'));const nctx=vm.createContext({Uint8Array});vm.runInContext(code.slice(0,code.indexOf('/** PRD v2.8.'))+'\nglobalThis.n=APN_NOBLE_;',nctx);const p=Buffer.from('Public-é-漢字-🌴'),s=Buffer.from('public-salt');nctx.pw=Uint8Array.from(p);nctx.salt=Uint8Array.from(s);const actual=vm.runInContext('n.pbkdf2(n.sha256,pw,salt,{c:600000,dkLen:32})',nctx);assert.equal(Buffer.from(actual).toString('hex'),crypto.pbkdf2Sync(p,s,600000,32,'sha256').toString('hex'));
+});
+
+test('LOG/TX: rejected mutation is audited once, no data/version changes; replay remains rejected',()=>{
+ const f=boot(),t=admin(f),before=JSON.stringify(f.rows('MASTER_RINCIAN_ALAT')),logs=f.rows('ACTIVITY_LOG').length,r=request(f,t,'RINCIAN_CREATE',{name:'INVALID KIND DUMMY',kind:'UNKNOWN',color:'#bb9977'},null,null,'rejected-once');fail(f.app.call('apiMasterMutate',r),'INVALID_KIND');fail(f.app.call('apiMasterMutate',r),'INVALID_KIND');assert.equal(JSON.stringify(f.rows('MASTER_RINCIAN_ALAT')),before);assert.equal(f.rows('ACTIVITY_LOG').length,logs+1);assert.equal(f.rows('ACTIVITY_LOG').at(-1)[13],'Gagal');
+});
+test('AUTH-07 concurrent interleaving: two failures retain both counts; malformed input does not count',()=>{
+ const f=boot();const initial=f.rows('LOGIN_LIMIT')[1][1];fail(call(f,'apiLogin',{path:'GLOBAL',role:'Admin',regional:null,kebun:null,password:'',remember:false,loginAttemptId:'malformed'}),'INVALID_LOGIN');assert.equal(f.rows('LOGIN_LIMIT')[1][1],initial);f.hook(()=>assert.equal(ok(login(f,'bad nested')).code,'LOGIN_FAILED'));assert.equal(ok(login(f,'bad outer')).code,'LOGIN_FAILED');assert.equal(f.rows('LOGIN_LIMIT')[1][1],2);
+});
+test('AUTH-09 Remember absolute seven days survives activity only until exact deadline',()=>{
+ const f=boot(),a=ok(login(f,password,'Admin',true));for(let i=0;i<7;i++){f.advance(23*3600000);ok(call(f,'apiActivity',{}, {sessionToken:a.sessionToken}));}f.advance(7*3600000-1);ok(call(f,'apiSession',{}, {sessionToken:a.sessionToken}));f.advance(1);fail(call(f,'apiActivity',{}, {sessionToken:a.sessionToken}),'SESSION_EXPIRED');
+});
+test('AUTH-05: resetting inactive Kebun keeps it inactive and invalidates old session only',()=>{
+ const f=boot(),t=admin(f),k=addK(f,t),ut=ok(userLogin(f)).sessionToken;ok(mutate(f,t,'KEBUN_ACCESS_SET_STATUS',{status:'Nonaktif'},k.accessId,1));ok(mutate(f,t,'KEBUN_RESET_PASSWORD',{password:other,confirmation:other},k.accessId,2));assert.equal(ok(userLogin(f,'DUMMY-K1',other)).code,'ACCESS_INACTIVE');fail(call(f,'apiSession',{}, {sessionToken:ut}));ok(call(f,'apiSession',{}, {sessionToken:t}));
+});
+test('MASTER: code comparison remains exact; CRO numeric ordering; escaped literals and Unicode master limits',()=>{
+ const f=boot(),t=admin(f);ok(mutate(f,t,'CRO_CREATE',{code:'CRO 11'}));const cro=ok(master(f,t,'CRO')).rows;assert.equal(cro[9].NOMOR_CRO,10);assert.equal(cro[10].NOMOR_CRO,11);ok(mutate(f,t,'REGIONAL_CREATE',{code:'mixed-code ',name:'=Literal <script>',cro:'CRO 11'}));const regions=ok(master(f,t,'REGIONAL')).rows;assert.ok(regions.some(r=>r.KODE_REGIONAL==='mixed-code '&&r.NAMA_REGIONAL==='=Literal <script>'));ok(mutate(f,t,'RINCIAN_CREATE',{name:'🌴'.repeat(100),kind:'MESIN',color:'#1a2b3c'}));fail(mutate(f,t,'RINCIAN_CREATE',{name:'🌴'.repeat(101),kind:'MESIN',color:'#1a2b3d'}),'INVALID_FIELD');
+});
+test('BOOT/RNG: failure before state write stays fenced and cannot return bytes or silently reseed',()=>{
+ const f=fixture(),c=L.Crypto_(f.p);f.p.lock(()=>c.initializeLocked(f.p.config.entropy,f.p.config.nonce));f.inject('PROP_BEFORE');assert.throws(()=>f.p.lock(()=>c.randomLocked(16)));assert.ok(f.props.get('RNG_FENCE'));assert.throws(()=>f.p.lock(()=>c.randomLocked(16)),/RNG_UNAVAILABLE/);assert.throws(()=>f.p.lock(()=>c.initializeLocked(f.p.config.entropy,f.p.config.nonce)),/RNG_ALREADY_EXISTS/);
+});
+
+test('TX: lost witness read after successful dispatch is UNKNOWN, never a false failed save',()=>{
+ const f=boot(),t=admin(f),r=request(f,t,'RINCIAN_CREATE',{name:'WITNESS DUMMY',kind:'MESIN',color:'#99aa42'});f.inject('BATCH_WITNESS_LOST');const err=fail(f.app.call('apiMasterMutate',r),'COMMIT_UNKNOWN');assert.equal(err.outcome,'UNKNOWN');assert.equal(err.retryMode,'VERIFY_ONLY');assert.equal(ok(f.app.call('apiMasterMutate',r)).replayed,true);
+});
+test('BOOT-07: header corruption and duplicate global role refuse service instead of guessing',()=>{
+ const f=boot(),t=admin(f);const row=f.rows('MASTER_RINCIAN_ALAT')[0],prior=row[0];row[0]='WRONG';fail(master(f,t,'RINCIAN'),'INTEGRITY_ERROR');row[0]=prior;const key=f.rows('MASTER_RINCIAN_ALAT')[1][0];f.rows('MASTER_RINCIAN_ALAT')[1][0]=null;fail(master(f,t,'RINCIAN'),'INTEGRITY_ERROR');f.rows('MASTER_RINCIAN_ALAT')[1][0]=key;const duplicate=f.rows('ACCESS_GLOBAL')[1].slice();duplicate[0]='duplicate-admin';f.rows('ACCESS_GLOBAL').push(duplicate);fail(call(f,'apiSession',{}, {sessionToken:t}),'INTEGRITY_ERROR');
+});
+
+test('AUTH reset: two dummy roles get new credentials while pause and Admin session remain intact',()=>{
+ const f=boot(),t=admin(f),k=addK(f,t),v=ok(mutate(f,t,'VIEWER_CREATE',{password,confirmation:password}));
+ for(let i=0;i<5;i++){assert.equal(ok(userLogin(f,'DUMMY-K1','incorrect')).code,'LOGIN_FAILED');assert.equal(ok(login(f,'incorrect','Viewer')).code,'LOGIN_FAILED');}
+ ok(mutate(f,t,'KEBUN_RESET_PASSWORD',{password:other,confirmation:other},k.accessId,1));
+ ok(mutate(f,t,'VIEWER_RESET_PASSWORD',{password:other,confirmation:other},v.accessId,1));
+ assert.equal(ok(userLogin(f,'DUMMY-K1',other)).code,'LOGIN_PAUSED');assert.equal(ok(login(f,other,'Viewer')).code,'LOGIN_PAUSED');
+ ok(call(f,'apiSession',{}, {sessionToken:t}));f.advance(300000);
+ assert.equal(ok(userLogin(f,'DUMMY-K1',other)).code,'LOGIN_OK');assert.equal(ok(login(f,other,'Viewer')).code,'LOGIN_OK');
+});

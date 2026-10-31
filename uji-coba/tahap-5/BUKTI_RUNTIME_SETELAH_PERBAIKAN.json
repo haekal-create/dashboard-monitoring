@@ -1,0 +1,99 @@
+{
+  "instrument": "APN28_T5_RUNTIME_DUMMY",
+  "createdAt": "2026-10-30T09:55:45.332Z",
+  "results": [
+    {
+      "name": "Login Admin, sesi normal 30 menit",
+      "status": "PASS",
+      "at": "2026-10-30T09:52:41.900Z"
+    },
+    {
+      "name": "Kebun + akses, login User dan role guard",
+      "status": "PASS",
+      "at": "2026-10-30T09:53:09.022Z"
+    },
+    {
+      "name": "Viewer, login dan role guard",
+      "status": "PASS",
+      "at": "2026-10-30T09:53:37.781Z"
+    },
+    {
+      "name": "Skema Google 18 sheet, 29/2 kolom dan bootstrap tertutup",
+      "status": "PASS",
+      "at": "2026-10-30T09:54:15.566Z"
+    },
+    {
+      "name": "Pagination Master di server",
+      "status": "PASS",
+      "at": "2026-10-30T09:54:20.102Z"
+    },
+    {
+      "name": "CRO baru dan urut numerik",
+      "status": "PASS",
+      "at": "2026-10-30T09:54:26.685Z"
+    },
+    {
+      "name": "Regional dan penolakan versi usang",
+      "status": "PASS",
+      "at": "2026-10-30T09:54:39.042Z"
+    },
+    {
+      "name": "Rincian dinamis, warna dan versi",
+      "status": "PASS",
+      "at": "2026-10-30T09:54:51.232Z"
+    },
+    {
+      "name": "Aset dan keunikan Type dalam Kebun/Rincian",
+      "status": "PASS",
+      "at": "2026-10-30T09:54:57.698Z"
+    },
+    {
+      "name": "Hapus wajib ke depan, koreksi dan pembatalan jadwal",
+      "status": "PASS",
+      "at": "2026-10-30T09:55:14.545Z"
+    },
+    {
+      "name": "Admin ditolak menulis laporan melalui API Master",
+      "status": "PASS",
+      "at": "2026-10-30T09:55:17.844Z"
+    },
+    {
+      "name": "Pilihan Type User, tanggal dan pembatasan tulis",
+      "status": "PASS",
+      "at": "2026-10-30T09:55:23.805Z"
+    },
+    {
+      "name": "Audit/receipt konsisten, bootstrap tertutup, tanpa laporan",
+      "status": "PASS",
+      "at": "2026-10-30T09:55:28.192Z"
+    }
+  ],
+  "evidence": {
+    "reportColumns": 29,
+    "everyReceiptHasAudit": true,
+    "counts": {
+      "receipts": 47,
+      "cro": 11,
+      "kebun": 1,
+      "sessions": 11,
+      "rincian": 24,
+      "regional": 18,
+      "audit": 47,
+      "aset": 1,
+      "laporan": 0
+    },
+    "viewerCount": 1,
+    "publicJsonKeysSafe": true,
+    "bootstrapFlagPresent": false,
+    "relationColumns": 2,
+    "mode": "TEST_DUMMY",
+    "pendingDatabaseCommit": false,
+    "pendingRngCommit": false,
+    "initialMaterialPresent": true,
+    "adminCount": 1,
+    "state": "READY",
+    "auditEventIdsUnique": true,
+    "sheetCount": 18
+  },
+  "limits": "Fixture kecil; bukan uji beban, timeout jaringan nyata, reset password, lintas perangkat atau seluruh CP-1. Tanpa password/token/payload permintaan."
+}

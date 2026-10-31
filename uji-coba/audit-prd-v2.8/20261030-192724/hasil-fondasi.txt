@@ -1,0 +1,47 @@
+✔ BOOT-01/02/04/06: schema, explicit dummy, protected single Admin, official template incomplete (105.309709ms)
+✔ AUTH-01/02: Unicode code points, exact spaces, no composition, common/password patterns (0.454792ms)
+✔ AUTH-06/07: persistent five failures, exact pause boundary, replay count once and mismatched password rejected (609.003333ms)
+✔ AUTH-08/09/10: normal and Remember deadlines, reads do not touch, expired heartbeat rejected (348.876458ms)
+✔ AUTH-11/12: capability revokes only its session, repeated logout logs once, token forgery denied (259.624334ms)
+✔ AUTH-03/04/05 and SEC-03: Viewer uniqueness/reset, no self settings; Admin password revokes only Admin (1052.518834ms)
+✔ AUTH-14/MASTER-01/02/03/04: hierarchy immutable, separate statuses, no history rewrite, reactivate no old session (612.843042ms)
+✔ MASTER-05/06/07 and TX: dynamic 24th Rincian, color equality, order, optimistic version, one audit/receipt (177.155458ms)
+✔ MASTER-08/09/10/12: asset unique by scoped normalized type; H exclusive, scheduled cancel and no reuse (466.380584ms)
+✔ MASTER-11/13: linked Progres and Selesai enforce ranges; missing relation fails closed; labels remain historic (293.48575ms)
+✔ SEC-01/05/08: session scope, foreign envelope fields, tampered confirmation and secret-safe DTOs (351.614416ms)
+✔ TX-ambiguous: after-commit response loss recovers once; before-commit ambiguity remains fenced, no TTL (175.430667ms)
+✔ AUTH-15: KDF runs outside lock; credential change during verification cannot issue stale session (271.106084ms)
+✔ RNG: persisted advance, ambiguous state recovery, missing/rollback state rejects; no output on write failure (1.073958ms)
+✔ BOOT-08 build separation and source integrity: no bootstrap endpoint in application, pinned primitive golden vector (1333.938875ms)
+✔ LOG/TX: rejected mutation is audited once, no data/version changes; replay remains rejected (172.89975ms)
+✔ AUTH-07 concurrent interleaving: two failures retain both counts; malformed input does not count (257.403875ms)
+✔ AUTH-09 Remember absolute seven days survives activity only until exact deadline (174.609084ms)
+✔ AUTH-05: resetting inactive Kebun keeps it inactive and invalidates old session only (514.817167ms)
+✔ MASTER: code comparison remains exact; CRO numeric ordering; escaped literals and Unicode master limits (184.317917ms)
+✔ BOOT/RNG: failure before state write stays fenced and cannot return bytes or silently reseed (0.493583ms)
+✔ TX: lost witness read after successful dispatch is UNKNOWN, never a false failed save (171.618834ms)
+✔ BOOT-07: header corruption and duplicate global role refuse service instead of guessing (173.525334ms)
+✔ AUTH reset: two dummy roles get new credentials while pause and Admin session remain intact (1543.907334ms)
+✔ non-owner and non-test environment rejected before adapter (106.416167ms)
+✔ guarded cleanup removes only initialization material and is idempotent (90.771416ms)
+✔ invalid RNG head and pending database or RNG writes fail closed (265.427125ms)
+✔ ambiguous property write retains fence and prevents retry (89.828667ms)
+✔ explicit confirmation required (88.065292ms)
+✔ Probe boundary: foreign Google identity denied before database adapter opens (6.887459ms)
+✔ Probe boundary: official or missing environment refused without database reads (2.363792ms)
+✔ Probe evidence: exact counts/schema and audit consistency, no private credentials or state exposed (94.246208ms)
+✔ Probe build: no bootstrap, MYSELF deployment, diagnostic not present in application bundle (1.975959ms)
+✔ Read-only asset diagnosis returns fixed dummy fields without credentials (88.778209ms)
+✔ Nullable RPC diagnostic is owner-only and preserves null before transport (88.403916ms)
+✔ JSON-string transport probe preserves null and rejects nonowner (89.213417ms)
+✔ JSON facade preserves null, zero, false and leading-zero text across observed transport (3.504ms)
+✔ Invalid server response shapes or object transport fail closed (2.245875ms)
+✔ Unsupported values and service exceptions return sanitized unresolved error JSON (6.56775ms)
+ℹ tests 39
+ℹ suites 0
+ℹ pass 39
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9441.914959
