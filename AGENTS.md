@@ -67,3 +67,7 @@ Untuk pekerjaan berikutnya, periksa kembali README dan kondisi berkas. Bagian st
 
 Saat tahap/tugas selesai, laporkan berkas yang dibuat/diubah, hasil pemeriksaan yang benar-benar dilakukan, serta pekerjaan yang masih belum dibuat/diuji. Berhenti pada batas tahap yang diminta dan tunggu instruksi berikutnya.
 
+## 6. Pengecualian tugas UAT T5 yang disetujui pemilik
+
+Pada 14 November 2026, pemilik secara eksplisit memilih folder ini untuk melanjutkan UAT kandidat T5 yang sudah berjalan. Pengecualian ini hanya mencakup peninjauan ulang kandidat, pembuktian lokal, dan pencatatan hasil untuk rangkaian UAT tersebut. Workspace resmi `/Users/haekal/Documents/Magang/Project/Fix Version 2.8` tetap proyek terpisah dan tidak diubah oleh pengecualian ini. Setiap pemasangan, mutasi, atau deployment Google tetap memerlukan persetujuan spesifik sesuai Bagian 2.6.
+

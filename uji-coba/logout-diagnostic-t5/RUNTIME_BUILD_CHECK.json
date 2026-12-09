@@ -1,0 +1,18 @@
+{
+  "kind": "APN28_AUDIT_RUNTIME_DUMMY",
+  "sourceAppSHA256": "73da4421a8a37abf6dc4f17aaf3442ed585fd97ed85d3a4b840e0565c425c205",
+  "files": [
+    {
+      "name": "Code.gs",
+      "sha256": "9c099df5ed49606a5b1f26fe5b54633240d62458661f96841874fc2d4fb9c65d"
+    },
+    {
+      "name": "RuntimeProbe.html",
+      "sha256": "894f9db7dc52f4440bd1b5e78cdf785f89bbc83a9012057dcf7c8442c173fb48"
+    },
+    {
+      "name": "appsscript.json",
+      "sha256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2"
+    }
+  ]
+}

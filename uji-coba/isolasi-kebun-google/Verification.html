@@ -1,0 +1,54 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><title>Verifikasi privat — DATA DUMMY</title>
+<style>body{font:16px sans-serif;max-width:900px;margin:32px auto;padding:16px}label{display:block;margin:12px 0}pre{white-space:pre-wrap}button,input,select{padding:10px}strong{color:#1B5E20}</style>
+<h1>Verifikasi privat — DATA DUMMY</h1>
+<p>Pemeriksaan sementara khusus pemilik. Login memakai endpoint normal. Password dan token tidak dimasukkan dalam hasil dan tidak disimpan oleh halaman ini.</p>
+<button id="state">Baca status transaksi (tanpa perubahan)</button>
+<pre id="state-result"></pre>
+<form id="login"><label>Peran <select id="role"><option>Admin</option><option>Viewer</option><option>User Kebun</option></select></label>
+<p>User Kebun menggunakan DUMMY-T5-K2 / DUMMY-R01.</p>
+<label>Password <input id="password" type="password" autocomplete="off" required></label>
+<button id="run">Login, uji penolakan, lalu logout</button></form>
+<p>Uji khusus isolasi K2 terhadap laporan K1 yang sudah diverifikasi Admin. Permintaan mutasi tidak memiliki payload/konfirmasi sah, sehingga tidak dapat mengubah laporan. Tidak membuktikan seluruh endpoint.</p>
+<button id="copy" type="button" disabled>Salin hasil lengkap</button> <button id="download" type="button" disabled>Unduh JSON lengkap</button>
+<pre id="results" aria-live="polite"></pre>
+<script>/*__CASES__*/</script>
+<script>
+const output=document.querySelector('#results'),copyButton=document.querySelector('#copy'),downloadButton=document.querySelector('#download');let busy=false,exportReady=false;
+const saveResults=()=>{try{sessionStorage.setItem('k2-isolation-result',output.textContent);}catch(_){}};
+const showResults=value=>{output.textContent=value;saveResults();};
+copyButton.onclick=async()=>{if(!exportReady)return;try{await navigator.clipboard.writeText(output.textContent);copyButton.textContent='Tersalin';}catch(_){copyButton.textContent='Gagal menyalin';}};
+downloadButton.onclick=()=>{if(!exportReady)return;const blob=new Blob([output.textContent],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='hasil-isolasi-k2.json';a.click();URL.revokeObjectURL(url);};
+const invoke=(name,e)=>new Promise((resolve,reject)=>google.script.run.withSuccessHandler(raw=>{try{resolve(JSON.parse(raw));}catch(_){reject(Error('TRANSPORT_UNAVAILABLE'));}}).withFailureHandler(()=>reject(Error('SERVICE_UNAVAILABLE')))[name](e));
+document.querySelector('#state').onclick=async()=>{try{document.querySelector('#state-result').textContent=JSON.stringify(await invoke('ownerVerificationState',{}),null,2);}catch(_){document.querySelector('#state-result').textContent='Pemeriksaan tidak tersedia.';}};
+document.querySelector('#login').onsubmit=async event=>{
+ event.preventDefault();if(busy)return;busy=true;exportReady=false;copyButton.disabled=true;downloadButton.disabled=true;copyButton.textContent='Salin hasil lengkap';downloadButton.textContent='Unduh JSON lengkap';document.querySelector('#run').disabled=true;
+ let session=null,runFinished=false,logoutConfirmed=null;const results=[],role=document.querySelector('#role').value;
+ const rpc=(name,payload,extra={})=>invoke(name,{protocolVersion:1,callId:crypto.randomUUID(),payload,...(session?{sessionToken:session.sessionToken}:{}),...extra});
+ try {
+  const state=await invoke('ownerVerificationState',{});
+  if(!state.ok||!state.data.ready||state.data.pending)throw Error('ENVIRONMENT_NOT_READY');
+  let password=document.querySelector('#password').value;document.querySelector('#password').value='';
+  let pending=rpc('apiLogin',{path:role==='User Kebun'?'KEBUN':'GLOBAL',role:role==='User Kebun'?null:role,regional:role==='User Kebun'?'DUMMY-R01':null,kebun:role==='User Kebun'?'DUMMY-T5-K2':null,password,remember:false,loginAttemptId:crypto.randomUUID()});password='';
+  const login=await pending;if(!login.ok||login.data.code!=='LOGIN_OK')throw Error('LOGIN_NOT_CONFIRMED');session=login.data;
+  const date=new Date(Date.parse(login.serverTimeISO)+7*3600000).toISOString().slice(0,10);
+  showResults(JSON.stringify({complete:false,status:'RUNNING',role,results},null,2));
+  for(const c of verificationCases(role,date)){
+   const r=await rpc(c.name,c.payload,{requestId:crypto.randomUUID(),...c.extra});
+   const code=r.ok?'UNEXPECTED_SUCCESS':r.error.code;
+   results.push({endpoint:c.name,action:c.extra.action||null,expected:c.expected,actual:code,pass:!r.ok&&code===c.expected});
+   showResults(JSON.stringify({complete:false,status:'RUNNING',role,results},null,2));
+   if(r.ok)break;
+  }
+  if(role==='User Kebun'){
+   for(const view of ['USER_MONITORING','USER_REKAP']){const filters=view==='USER_MONITORING'?{status:'Semua',date:'',month:date.slice(0,7)}:{date:'',month:date.slice(5,7),year:date.slice(0,4)};const r=await rpc('apiLoadView',{view,filters,pageSize:25});results.push({view,pass:r.ok&&r.data.totalCount===0,totalCount:r.ok?r.data.totalCount:null,error:r.ok?null:r.error?.code||'UNKNOWN'});}
+   const refs=await rpc('apiInputReferences',{date,rincian:'GENSET'});results.push({case:'NO_K1_ASSETS_IN_K2',pass:refs.ok&&refs.data.assets.length===0,assetCount:refs.ok?refs.data.assets.length:null});
+  }
+  runFinished=true;
+ } catch(_){results.push({pass:false,error:'VERIFICATION_INCOMPLETE'});}
+ finally {
+  document.querySelector('#password').value='';
+  if(session){try{const r=await rpc('apiLogout',{confirmed:true});logoutConfirmed=r.ok&&r.data.revoked===true;results.push({logoutConfirmed});}catch(_){logoutConfirmed=false;results.push({logoutConfirmed:false});}session=null;}
+  exportReady=runFinished&&logoutConfirmed===true;showResults(JSON.stringify({complete:exportReady,status:exportReady?'FINISHED':'INCOMPLETE',role,results},null,2));copyButton.disabled=!exportReady;downloadButton.disabled=!exportReady;busy=false;document.querySelector('#run').disabled=false;
+ }
+};
+</script></html>

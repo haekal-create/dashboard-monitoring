@@ -1,0 +1,54 @@
+{
+  "level": 5,
+  "expected": {
+    "groups": 21,
+    "totalLiter": 311
+  },
+  "sessions": [
+    {
+      "alias": "c51bafa44c31cd4b0f34e9bd632ab0fc2befc6e9e0503a9df080a79fcba7dbec",
+      "role": "Viewer",
+      "start": "2026-12-08T01:22:30.821Z",
+      "end": "2026-12-08T01:22:33.159Z",
+      "status": "OK",
+      "groups": 21,
+      "totalLiter": 311
+    },
+    {
+      "alias": "53753a154a797949f7e95d200768ca4ba07e544941bb019e5dd764b85ccb1c6b",
+      "role": "Viewer",
+      "start": "2026-12-08T01:22:30.824Z",
+      "end": "2026-12-08T01:22:33.973Z",
+      "status": "OK",
+      "groups": 21,
+      "totalLiter": 311
+    },
+    {
+      "alias": "b64a0913ed369526db02f69e146b0b57613f5d202703ea89cfb4d7476b55a371",
+      "role": "Viewer",
+      "start": "2026-12-08T01:22:30.820Z",
+      "end": "2026-12-08T01:22:34.804Z",
+      "status": "OK",
+      "groups": 21,
+      "totalLiter": 311
+    },
+    {
+      "alias": "27d97ed1368455165e8361ea55e84d25150382cfa2366cc1969350939c37d666",
+      "role": "Viewer",
+      "start": "2026-12-08T01:22:30.826Z",
+      "end": "2026-12-08T01:22:35.660Z",
+      "status": "OK",
+      "groups": 21,
+      "totalLiter": 311
+    },
+    {
+      "alias": "c696899048a9c8d1aa34b8eb63d5988c866a5d1c6e84055d544e48ae00213a30",
+      "role": "Viewer",
+      "start": "2026-12-08T01:22:30.825Z",
+      "end": "2026-12-08T01:22:37.219Z",
+      "status": "OK",
+      "groups": 21,
+      "totalLiter": 311
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "target": "T5",
+  "mode": "READ_ONLY_PULL",
+  "files": [
+    {
+      "name": "Code.gs",
+      "expected": "04871c7663c5187385a2833376eaec0e4203cbef1b5ba3f7d505409df1260973",
+      "actual": "04871c7663c5187385a2833376eaec0e4203cbef1b5ba3f7d505409df1260973",
+      "match": true
+    },
+    {
+      "name": "UserApp.html",
+      "expected": "749737047040a3bc7d7533d70ce68c567f35e0937eb1c4e53dde64b2b7f2cc52",
+      "actual": "749737047040a3bc7d7533d70ce68c567f35e0937eb1c4e53dde64b2b7f2cc52",
+      "match": true
+    },
+    {
+      "name": "appsscript.json",
+      "expected": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2",
+      "actual": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2",
+      "match": true
+    }
+  ],
+  "allMatch": true,
+  "pendingCommitVerified": false
+}

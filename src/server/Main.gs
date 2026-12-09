@@ -27,4 +27,17 @@ function apiAccessSettings(e) { return appCall_('apiAccessSettings', e); }
 function apiAccessMutate(e) { return appCall_('apiAccessMutate', e); }
 function apiInputReferences(e) { return appCall_('apiInputReferences', e); }
 function apiMutationStatus(e) { return appCall_('apiMutationStatus', e); }
-function doGet() { return HtmlService.createHtmlOutput('<!doctype html><html lang="id"><meta charset="utf-8"><title>APN v2.8 — Fondasi Uji</title><p>Fondasi backend Tahap 5. Antarmuka User masih prototipe; integrasi laporan dilakukan pada Tahap 6.</p></html>'); }
+function apiMonitoringReferences(e) { return appCall_('apiMonitoringReferences', e); }
+function apiReportDetail(e) { return appCall_('apiReportDetail', e); }
+function apiReportForEdit(e) { return appCall_('apiReportForEdit', e); }
+function apiReportForDelete(e) { return appCall_('apiReportForDelete', e); }
+function apiMutateReport(e) { return appCall_('apiMutateReport', e); }
+function apiLoadView(e) { return appCall_('apiLoadView', e); }
+function apiPage(e) { return appCall_('apiPage', e); }
+function apiExport(e) { return appCall_('apiExport', e); }
+function apiPrint(e) { return appCall_('apiPrint', e); }
+function apiExportChunk(e) { return appCall_('apiExportChunk', e); }
+function apiLogLoad(e) { return appCall_('apiLogLoad', e); }
+function apiLogPage(e) { return appCall_('apiLogPage', e); }
+function apiLogDetail(e) { return appCall_('apiLogDetail', e); }
+function doGet() { return HtmlService.createHtmlOutputFromFile('UserApp').setTitle('APN — Monitoring Kebun'); }

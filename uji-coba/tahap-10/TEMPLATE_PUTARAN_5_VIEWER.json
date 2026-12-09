@@ -1,0 +1,54 @@
+{
+  "level": 5,
+  "expected": {
+    "groups": 21,
+    "totalLiter": 311
+  },
+  "sessions": [
+    {
+      "alias": "V1",
+      "role": "Viewer",
+      "start": null,
+      "end": null,
+      "status": null,
+      "groups": null,
+      "totalLiter": null
+    },
+    {
+      "alias": "V2",
+      "role": "Viewer",
+      "start": null,
+      "end": null,
+      "status": null,
+      "groups": null,
+      "totalLiter": null
+    },
+    {
+      "alias": "V3",
+      "role": "Viewer",
+      "start": null,
+      "end": null,
+      "status": null,
+      "groups": null,
+      "totalLiter": null
+    },
+    {
+      "alias": "V4",
+      "role": "Viewer",
+      "start": null,
+      "end": null,
+      "status": null,
+      "groups": null,
+      "totalLiter": null
+    },
+    {
+      "alias": "V5",
+      "role": "Viewer",
+      "start": null,
+      "end": null,
+      "status": null,
+      "groups": null,
+      "totalLiter": null
+    }
+  ]
+}

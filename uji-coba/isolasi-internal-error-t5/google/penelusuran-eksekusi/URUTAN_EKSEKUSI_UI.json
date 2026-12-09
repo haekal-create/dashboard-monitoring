@@ -1,0 +1,41 @@
+{
+  "source": "UI Google Apps Script, project T5, Eksekusi; diamati 7 November 2026",
+  "rows": [
+    {
+      "timeWIB": "2026-11-07 18:05:26",
+      "function": "ownerAuditEvidence",
+      "durationSeconds": 1.993,
+      "googleStatus": "Selesai"
+    },
+    {
+      "timeWIB": "2026-11-07 18:05:28",
+      "function": "apiMasterMutate",
+      "durationSeconds": 1.534,
+      "googleStatus": "Selesai",
+      "sequenceInterpretation": "replay jadwal asli setelah pembatalan"
+    },
+    {
+      "timeWIB": "2026-11-07 18:05:30",
+      "function": "apiMasterRead",
+      "durationSeconds": 1.538,
+      "googleStatus": "Selesai",
+      "sequenceInterpretation": "baca aset"
+    },
+    {
+      "timeWIB": "2026-11-07 18:05:32",
+      "function": "apiMasterMutate",
+      "durationSeconds": 3.659,
+      "googleStatus": "Selesai",
+      "sequenceInterpretation": "versi usang"
+    },
+    {
+      "timeWIB": "2026-11-07 18:05:36",
+      "function": "apiCompleteLogout",
+      "durationSeconds": 1.348,
+      "googleStatus": "Selesai",
+      "detail": "Tidak ada log yang tersedia untuk eksekusi ini"
+    }
+  ],
+  "inference": "apiCompleteLogout adalah panggilan terakhir sebelum suite berhenti; interpretasi tiga panggilan sebelumnya mengikuti urutan Client.js historis. Status Selesai pada Google tidak menyatakan respons aplikasi ok=true.",
+  "cause": "Belum diketahui; tidak ada log detail."
+}

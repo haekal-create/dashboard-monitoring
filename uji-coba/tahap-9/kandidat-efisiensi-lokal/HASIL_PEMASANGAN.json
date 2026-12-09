@@ -1,0 +1,374 @@
+{
+  "dateWIB": "2026-11-23",
+  "target": "T5 /dev DATA DUMMY",
+  "ownerApproved": true,
+  "backupMatchedRecordedT5": true,
+  "pushCompleted": true,
+  "readbackMatched": true,
+  "files": [
+    {
+      "name": "Code.gs",
+      "sha256": "65f65b065a55d12d60987c89f3dfe990f1353891b2c1ae21662c9bf3add280a6",
+      "readbackMatched": true
+    },
+    {
+      "name": "UserApp.html",
+      "sha256": "749737047040a3bc7d7533d70ce68c567f35e0937eb1c4e53dde64b2b7f2cc52",
+      "readbackMatched": true
+    },
+    {
+      "name": "appsscript.json",
+      "sha256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2",
+      "readbackMatched": true
+    }
+  ],
+  "runtimeSmoke": [
+    {
+      "role": "Admin",
+      "view": "EXECUTIVE",
+      "resultTimeWIB": "10:23:02",
+      "dateFilter": "2026-11-23",
+      "assets": 4,
+      "liter": 0,
+      "status": "PASS_OBSERVED"
+    },
+    {
+      "role": "Admin",
+      "view": "ALAT_DATA",
+      "resultTimeWIB": "10:25:59",
+      "year": 2026,
+      "month": 11,
+      "dateFilter": null,
+      "total": 26,
+      "selesai": 23,
+      "progres": 3,
+      "page": 1,
+      "status": "PASS_OBSERVED",
+      "pagesVerified": [
+        1,
+        2
+      ],
+      "lastPageRange": "26–26",
+      "lastRowLiter": 55
+    },
+    {
+      "role": "Viewer",
+      "view": "EXECUTIVE",
+      "resultTimeWIB": "10:28:03",
+      "dateFilter": "2026-11-23",
+      "assets": 4,
+      "liter": 0,
+      "status": "PASS_OBSERVED"
+    },
+    {
+      "role": "Viewer",
+      "view": "ALAT_DATA",
+      "resultTimeWIB": "10:28:29",
+      "year": 2026,
+      "month": 11,
+      "dateFilter": null,
+      "total": 26,
+      "selesai": 23,
+      "progres": 3,
+      "pagesVerified": [
+        1,
+        2
+      ],
+      "lastPageRange": "26–26",
+      "lastRowLiter": 55,
+      "status": "PASS_OBSERVED"
+    }
+  ],
+  "runtimeGoogleTested": true,
+  "pendingCommit": false,
+  "operationalDeploymentPerformed": false,
+  "concurrencyLevelsVerified": [],
+  "postInstallExportSamples": [
+    {
+      "role": "Viewer",
+      "format": "PDF",
+      "view": "ALAT_DATA",
+      "requestedFromPage": 2,
+      "resultTimeWIB": "10:28:29",
+      "rows": 26,
+      "columns": 10,
+      "selesai": 23,
+      "progres": 3,
+      "lastRowLiter": 55,
+      "file": "ALAT_DATA_VIEWER_20261123.pdf",
+      "sha256": "62a9c6abe5701e24f96088d1e2a2ebfb352a9527243f197867b468d508ce31ab",
+      "status": "PASS_CONTENT_CHECK",
+      "pages": 4,
+      "verification": "Extracted text matched prior sample report for report"
+    },
+    {
+      "role": "Admin",
+      "format": "XLSX",
+      "view": "ALAT_DATA",
+      "requestedFromPage": 2,
+      "resultTimeWIB": "10:25:59",
+      "rows": 26,
+      "columns": 10,
+      "selesai": 23,
+      "progres": 3,
+      "lastRowLiter": 55,
+      "file": "ALAT_DATA_ADMIN_20261123.xlsx",
+      "sha256": "6c8eacccfd21ae58dc8905bc0d1eb8b48367cc1e29fdaef8e4b4418b39a805ac",
+      "status": "PASS_CONTENT_CHECK",
+      "nativeExcelOpened": true,
+      "verification": "Workbook XML report cells and styles matched prior native Excel sample",
+      "nativeExcelUsedRange": "A1:J30",
+      "nativeExcelVerificationDateWIB": "2026-11-24"
+    },
+    {
+      "role": "Viewer",
+      "format": "XLSX",
+      "view": "ALAT_DATA",
+      "requestedFromPage": 2,
+      "resultTimeWIB": "10:48:49",
+      "rows": 26,
+      "columns": 10,
+      "selesai": 23,
+      "progres": 3,
+      "lastRowLiter": 55,
+      "file": "ALAT_DATA_VIEWER_20261123.xlsx",
+      "sha256": "dfbec1756b9169bfbf5940c597ab878f7bdc19240f33ee41327348ecbda93bb9",
+      "status": "PASS_CONTENT_CHECK",
+      "verification": "Report cells and styles matched Admin sample; source time matched Viewer screen",
+      "nativeExcelOpened": true,
+      "nativeExcelUsedRange": "A1:J30",
+      "nativeExcelVerificationDateWIB": "2026-11-24"
+    },
+    {
+      "role": "Admin",
+      "format": "PDF",
+      "view": "ALAT_DATA",
+      "dateWIB": "2026-11-24",
+      "requestedFromPage": 2,
+      "resultTimeWIB": "14:28:37",
+      "pages": 4,
+      "rows": 26,
+      "columns": 10,
+      "lastRowLiter": 55,
+      "file": "ALAT_DATA_ADMIN_20261124.pdf",
+      "sha256": "9bb85500c3c5fa48a824c37fc70bdce6d0f1b69deb507deb55b779d4115e3869",
+      "status": "PASS_CONTENT_CHECK"
+    },
+    {
+      "role": "Admin",
+      "view": "ALAT_REKAP",
+      "format": "XLSX",
+      "dateWIB": "2026-11-24",
+      "resultTimeWIB": "14:36:04",
+      "rows": 23,
+      "columns": 23,
+      "sha256": "bbd83a7f431890ff2be24196a64bf4327534ad6bb9994483b5e6931555864b27",
+      "file": "ALAT_REKAP_ADMIN_20261124.xlsx",
+      "status": "PASS_CONTENT_CHECK",
+      "verification": "Report cells match prior Viewer sample",
+      "nativeExcelOpened": false
+    },
+    {
+      "role": "Admin",
+      "view": "ALAT_REKAP",
+      "format": "PDF",
+      "dateWIB": "2026-11-24",
+      "resultTimeWIB": "15:06:23",
+      "rows": 23,
+      "columns": 23,
+      "pages": 72,
+      "file": "ALAT_REKAP_ADMIN_20261124.pdf",
+      "sha256": "849c30d96a43754b29cae097fa0af555159121d24884c654ad90ffb81cc31f6c",
+      "status": "PASS_CONTENT_CHECK",
+      "verification": "All pages match prior Viewer text after normalizing filter order and result time; all 23 reports ordered, 1358 extracted lines within page bounds",
+      "visualReviewComplete": false,
+      "priorAttempt": {
+        "resultTimeWIB": "15:05:32",
+        "message": "Hasil kedaluwarsa. Muat Ulang."
+      },
+      "visualPagesInspected": [
+        1,
+        64,
+        67,
+        69,
+        72
+      ],
+      "renderedBodyComparedPages": "2–72",
+      "renderedBodyComparison": "Identical to previously verified Viewer sample below the header (rendered at width 1600).",
+      "layoutObservation": "Operator Inti and Pembantu Operator headers wrap mid-word. Sampled tables and long narrative continuations are readable."
+    },
+    {
+      "role": "Admin",
+      "view": "BBM_REKAP",
+      "format": "XLSX",
+      "dateWIB": "2026-11-24",
+      "resultTimeWIB": "15:08:04",
+      "groups": 21,
+      "columns": 6,
+      "totalLiter": 311,
+      "file": "BBM_REKAP_ADMIN_20261124.xlsx",
+      "sha256": "d476993c93249a8023a84b403038537034a38b992b41517170a3a8fc02854a8b",
+      "status": "PASS_CONTENT_CHECK",
+      "nativeExcelOpened": false
+    },
+    {
+      "role": "Admin",
+      "view": "BBM_REKAP",
+      "format": "PDF",
+      "resultTimeWIB": "15:08:04",
+      "dateWIB": "2026-11-24",
+      "groups": 21,
+      "columns": 6,
+      "totalLiter": 311,
+      "pages": 2,
+      "file": "BBM_REKAP_ADMIN_20261124.pdf",
+      "sha256": "784a8d1efdb160c5a0649dd0110eb142f22ce5bb192a87876d7edaa63f9b2de2",
+      "status": "PASS_CONTENT_CHECK",
+      "visualReviewComplete": true,
+      "visualPagesInspected": [
+        1,
+        2
+      ],
+      "layoutObservation": "Six columns readable on both pages. Long Type Unit wraps within its cell."
+    },
+    {
+      "role": "Viewer",
+      "view": "BBM_REKAP",
+      "format": "PDF",
+      "dateWIB": "2026-11-27",
+      "resultTimeWIB": "14:02:20",
+      "groups": 21,
+      "columns": 6,
+      "totalLiter": 311,
+      "file": "BBM_REKAP_VIEWER_20261127.pdf",
+      "sha256": "36f31387c56280bec3bd09931c9c1f8f1020ad434d40391ce17aa80339110e27",
+      "status": "PASS_CONTENT_CHECK",
+      "pages": 2,
+      "visualReviewComplete": false
+    },
+    {
+      "role": "Viewer",
+      "view": "BBM_REKAP",
+      "format": "XLSX",
+      "dateWIB": "2026-11-27",
+      "resultTimeWIB": "14:02:20",
+      "groups": 21,
+      "columns": 6,
+      "totalLiter": 311,
+      "file": "BBM_REKAP_VIEWER_20261127.xlsx",
+      "sha256": "76dee23d7a808d06cff8e0e024c5786440ea3f1f4bb94e3e9628d739ba4bca32",
+      "status": "PASS_CONTENT_CHECK",
+      "nativeExcelOpened": false
+    }
+  ],
+  "runtimeFollowupOpen": [
+    "REMAINING_POST_INSTALL_EXPORT_VARIANTS",
+    "CONCURRENT_READS",
+    "GOOGLE_CAPACITY"
+  ],
+  "browserBlocker": "Browser host unavailable. Chrome native allowed sequential verification; independent concurrent sessions were not exercised.",
+  "rollbackPerformed": false,
+  "rollbackReason": null,
+  "postInstallExportFollowup": {
+    "adminPdf": "PASS_CONTENT_CHECK",
+    "priorAttemptReason": "The new PDF at 10:48 had the prior Viewer result time (10:28:29), so it could not establish an Admin export. No subsequent Admin PDF appeared."
+  },
+  "commitVerification": {
+    "checkedAtWIB": "2026-11-24T14:46:21+07:00",
+    "sourceReadbackMatched": true,
+    "files": [
+      {
+        "name": "Code.gs",
+        "sha256": "65f65b065a55d12d60987c89f3dfe990f1353891b2c1ae21662c9bf3add280a6",
+        "expectedSHA256": "65f65b065a55d12d60987c89f3dfe990f1353891b2c1ae21662c9bf3add280a6"
+      },
+      {
+        "name": "UserApp.html",
+        "sha256": "749737047040a3bc7d7533d70ce68c567f35e0937eb1c4e53dde64b2b7f2cc52",
+        "expectedSHA256": "749737047040a3bc7d7533d70ce68c567f35e0937eb1c4e53dde64b2b7f2cc52"
+      },
+      {
+        "name": "appsscript.json",
+        "sha256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2",
+        "expectedSHA256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2"
+      }
+    ],
+    "pendingCommitStatus": "TIDAK_ADA",
+    "pendingCommit": false,
+    "evidence": "OWNER_REPORTED_PRIVATE_SCRIPT_PROPERTIES_CHECK",
+    "ownerConfirmationRecordedAtWIB": "2026-11-24T14:48:15+07:00",
+    "propertyName": "WRITE_FENCE_JSON"
+  },
+  "concurrencyFollowup": {
+    "dateWIB": "2026-11-27",
+    "functionalBaselineSessions": 1,
+    "timedSessionsVerified": 0,
+    "levelsNotRun": [
+      5,
+      10,
+      25
+    ],
+    "status": "BLOCKED_BROWSER_AND_INDEPENDENT_SESSIONS",
+    "baseline": {
+      "role": "Viewer",
+      "view": "BBM_REKAP",
+      "year": 2026,
+      "month": 11,
+      "resultTimeWIB": "14:02:20",
+      "groups": 21,
+      "totalLiter": 311
+    },
+    "singleSessionObservedRead": {
+      "clickAttemptWIB": "14:07:01.335",
+      "resultTimeWIB": "14:07:04",
+      "observedByWIB": "14:07:26.014",
+      "groups": 21,
+      "totalLiter": 311,
+      "exactRequestIntervalVerified": false,
+      "limitation": "Intermittent native accessibility. The first snapshot after click still showed the prior result. The newer result was observed later. Browser host unavailable."
+    },
+    "ownerOpenedViewerCheck": {
+      "dateWIB": "2026-11-27",
+      "clickWIB": "14:17:53.316",
+      "priorResultStillVisibleAtWIB": "14:17:58.878",
+      "resultTimeWIB": "14:17:55",
+      "newResultObservedByWIB": "14:18:03.861",
+      "uiObservationUpperBoundMs": 10545,
+      "groups": 21,
+      "totalLiter": 311,
+      "exactRequestIntervalVerified": false
+    },
+    "ownerReadyFiveAttempt": {
+      "dateWIB": "2026-11-27",
+      "ownerReportedReady": 5,
+      "viewerTabsRead": 4,
+      "clickAttemptsWIB": [
+        "14:21:58.168",
+        "14:21:58.658",
+        "14:21:59.162",
+        "14:21:59.653"
+      ],
+      "newResultConfirmed": 0,
+      "status": "INCONCLUSIVE",
+      "reason": "One tab had no readable app body; four Viewer tabs retained prior result timestamps at follow-up. Browser host unavailable. No request intervals recorded."
+    },
+    "latestSingleSession": {
+      "dateWIB": "2026-11-30",
+      "role": "Viewer",
+      "view": "BBM_REKAP",
+      "year": 2026,
+      "month": 11,
+      "regionScope": "ALL",
+      "viewerWindowsReachable": 1,
+      "clickAttemptAtWIB": "2026-11-30T08:59:45.664+07:00",
+      "resultTimesWIB": [
+        "08:59:13",
+        "08:59:49"
+      ],
+      "groups": 21,
+      "totalLiter": 311,
+      "exactRequestIntervalVerified": false,
+      "reason": "The Chrome Network panel showed four requests before and after the controlled reload. The prior callback could not be linked to the new result."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "checkedAtUTC": "2026-11-05T02:19:14.220948+00:00",
+  "localSuite": {
+    "tests": 55,
+    "passed": 55,
+    "failed": 0,
+    "provider": "tiruan; bukan Google"
+  },
+  "chromeNativeControlAvailable": true,
+  "browserDirectHostAvailable": false,
+  "ownerAndTargetsVerifiedOnUI": true,
+  "instrumentReadbackVerified": true,
+  "devFormOpened": true,
+  "privateCredentialHandoff": "menunggu pemilik",
+  "runtimeCases": {
+    "F-01": "Belum diuji",
+    "F-02": "Belum diuji",
+    "F-03": "Belum diuji",
+    "F-04": "Belum diuji",
+    "retry": "Belum diuji",
+    "staleVersion": "Belum diuji"
+  },
+  "finalAppRestored": false,
+  "note": "Instrumen terpasang sementara untuk handoff aktif; tidak ada klaim runtime atau penutupan."
+}

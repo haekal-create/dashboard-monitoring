@@ -1,0 +1,40 @@
+{
+  "checkedAtUTC": "2026-11-10T03:46:23Z",
+  "browserRecovery": {
+    "initial": "BROWSER_ACCESS_HOST_UNAVAILABLE",
+    "controlRuntimeReset": true,
+    "afterReset": "BROWSER_ACCESS_HOST_UNAVAILABLE",
+    "chromeRunning": true,
+    "browserSurfaces": 0
+  },
+  "localTests": {
+    "passed": 64,
+    "failed": 0,
+    "provider": "tiruan"
+  },
+  "buildVerification": {
+    "sourceMatches": true,
+    "instrumentHashesMatch": true,
+    "finalAppInstrumentAbsent": true,
+    "localManifestPrivate": true,
+    "appSHA256": "a6d6e81cd594ec0eb7f1491feae8f7882f426338d819362eedcc59f2e43006b1"
+  },
+  "google": {
+    "actionsStopped": true,
+    "mutations": 0,
+    "newTestSessions": 0,
+    "ownerAndTargetVerified": false,
+    "sourceBackup": "NOT_RUN",
+    "installation": "NOT_RUN",
+    "runtimeTests": "NOT_RUN",
+    "currentPendingCommit": null,
+    "currentSessionsVerified": false,
+    "currentSourceReadbackVerified": false,
+    "currentPrivacyVerified": false
+  },
+  "responseFix": "PROVEN_LOCAL_ONLY",
+  "historicalCause": "BELUM_TERBUKTI",
+  "riskDecision": "MENUNGGU_PEMILIK",
+  "stage5Closed": false,
+  "stage6StartedThisRun": false
+}

@@ -1,0 +1,293 @@
+{
+  "note": "Milliseconds local Node; small samples, not Google SLO or concurrent-user capacity",
+  "measurements": [
+    {
+      "mode": "volume",
+      "count": 100,
+      "status": "PASS_LOCAL",
+      "perOperation": {
+        "EXECUTIVE": {
+          "samples": 3,
+          "p50ms": 2.097,
+          "p95ms": 3.008
+        },
+        "ALAT_DASHBOARD": {
+          "samples": 3,
+          "p50ms": 2.07,
+          "p95ms": 2.778
+        },
+        "ALAT_DATA": {
+          "samples": 3,
+          "p50ms": 2.457,
+          "p95ms": 2.467
+        },
+        "LAST_PAGE": {
+          "samples": 3,
+          "p50ms": 2.451,
+          "p95ms": 2.548
+        },
+        "ALAT_REKAP": {
+          "samples": 3,
+          "p50ms": 3.489,
+          "p95ms": 4.137
+        },
+        "BBM_DASHBOARD": {
+          "samples": 3,
+          "p50ms": 1.93,
+          "p95ms": 1.947
+        },
+        "BBM_REKAP": {
+          "samples": 3,
+          "p50ms": 1.791,
+          "p95ms": 1.967
+        }
+      }
+    },
+    {
+      "mode": "volume",
+      "count": 1000,
+      "status": "PASS_LOCAL",
+      "perOperation": {
+        "EXECUTIVE": {
+          "samples": 3,
+          "p50ms": 40.656,
+          "p95ms": 41.492
+        },
+        "ALAT_DASHBOARD": {
+          "samples": 3,
+          "p50ms": 39.786,
+          "p95ms": 41.413
+        },
+        "ALAT_DATA": {
+          "samples": 3,
+          "p50ms": 55.165,
+          "p95ms": 56.391
+        },
+        "LAST_PAGE": {
+          "samples": 3,
+          "p50ms": 55.701,
+          "p95ms": 58.544
+        },
+        "ALAT_REKAP": {
+          "samples": 3,
+          "p50ms": 48.994,
+          "p95ms": 52.948
+        },
+        "BBM_DASHBOARD": {
+          "samples": 3,
+          "p50ms": 38.109,
+          "p95ms": 50.321
+        },
+        "BBM_REKAP": {
+          "samples": 3,
+          "p50ms": 37.958,
+          "p95ms": 42.734
+        }
+      }
+    },
+    {
+      "mode": "volume",
+      "count": 10000,
+      "status": "STOP_TIMEOUT",
+      "perOperation": {}
+    },
+    {
+      "mode": "export",
+      "count": 100,
+      "status": "PASS_LOCAL",
+      "perOperation": {
+        "XLSX": {
+          "samples": 1,
+          "p50ms": 52.945,
+          "p95ms": 52.945
+        },
+        "PRINT": {
+          "samples": 1,
+          "p50ms": 4.97,
+          "p95ms": 4.97
+        },
+        "PDF": {
+          "samples": 1,
+          "p50ms": 4.089,
+          "p95ms": 4.089
+        }
+      }
+    },
+    {
+      "mode": "export",
+      "count": 200,
+      "status": "PASS_LOCAL",
+      "perOperation": {
+        "XLSX": {
+          "samples": 1,
+          "p50ms": 34.91,
+          "p95ms": 34.91
+        },
+        "PRINT": {
+          "samples": 1,
+          "p50ms": 6.92,
+          "p95ms": 6.92
+        },
+        "PDF": {
+          "samples": 1,
+          "p50ms": 6.59,
+          "p95ms": 6.59
+        }
+      }
+    },
+    {
+      "mode": "export",
+      "count": 201,
+      "status": "PASS_LOCAL",
+      "perOperation": {
+        "XLSX": {
+          "samples": 1,
+          "p50ms": 35.741,
+          "p95ms": 35.741
+        },
+        "PRINT": {
+          "samples": 1,
+          "p50ms": 3.252,
+          "p95ms": 3.252
+        },
+        "PDF": {
+          "samples": 1,
+          "p50ms": 2.85,
+          "p95ms": 2.85
+        }
+      }
+    },
+    {
+      "mode": "export",
+      "count": 1000,
+      "status": "PASS_LOCAL",
+      "perOperation": {
+        "XLSX": {
+          "samples": 1,
+          "p50ms": 51.96,
+          "p95ms": 51.96
+        },
+        "PRINT": {
+          "samples": 1,
+          "p50ms": 10.076,
+          "p95ms": 10.076
+        },
+        "PDF": {
+          "samples": 1,
+          "p50ms": 10.106,
+          "p95ms": 10.106
+        }
+      }
+    },
+    {
+      "mode": "export",
+      "count": 1001,
+      "status": "PASS_LOCAL",
+      "perOperation": {
+        "XLSX": {
+          "samples": 1,
+          "p50ms": 11.201,
+          "p95ms": 11.201
+        },
+        "PRINT": {
+          "samples": 1,
+          "p50ms": 9.292,
+          "p95ms": 9.292
+        },
+        "PDF": {
+          "samples": 1,
+          "p50ms": 9.719,
+          "p95ms": 9.719
+        }
+      }
+    },
+    {
+      "mode": "sessions",
+      "count": 1,
+      "status": "PASS_LOCAL",
+      "perOperation": {
+        "LOGIN": {
+          "samples": 1,
+          "p50ms": 56.108,
+          "p95ms": 56.108
+        },
+        "WRITE": {
+          "samples": 1,
+          "p50ms": 0.543,
+          "p95ms": 0.543
+        },
+        "USER_READ": {
+          "samples": 1,
+          "p50ms": 0.887,
+          "p95ms": 0.887
+        }
+      }
+    },
+    {
+      "mode": "sessions",
+      "count": 5,
+      "status": "PASS_LOCAL",
+      "perOperation": {
+        "LOGIN": {
+          "samples": 5,
+          "p50ms": 60.097,
+          "p95ms": 71.685
+        },
+        "WRITE": {
+          "samples": 5,
+          "p50ms": 0.711,
+          "p95ms": 0.805
+        },
+        "USER_READ": {
+          "samples": 5,
+          "p50ms": 0.626,
+          "p95ms": 6.426
+        }
+      }
+    },
+    {
+      "mode": "sessions",
+      "count": 10,
+      "status": "PASS_LOCAL",
+      "perOperation": {
+        "LOGIN": {
+          "samples": 10,
+          "p50ms": 59.466,
+          "p95ms": 61.731
+        },
+        "WRITE": {
+          "samples": 10,
+          "p50ms": 0.947,
+          "p95ms": 2.328
+        },
+        "USER_READ": {
+          "samples": 10,
+          "p50ms": 1.201,
+          "p95ms": 11.285
+        }
+      }
+    },
+    {
+      "mode": "sessions",
+      "count": 25,
+      "status": "PASS_LOCAL",
+      "perOperation": {
+        "LOGIN": {
+          "samples": 25,
+          "p50ms": 61.786,
+          "p95ms": 62.605
+        },
+        "WRITE": {
+          "samples": 25,
+          "p50ms": 1.021,
+          "p95ms": 1.387
+        },
+        "USER_READ": {
+          "samples": 25,
+          "p50ms": 1.072,
+          "p95ms": 2.567
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "provider": "LOCAL_DATA_DUMMY",
+  "limits": {
+    "timeoutMs": 30000,
+    "maxOperationMs": 3000,
+    "peakRssMiB": 400,
+    "heapMiB": 512
+  },
+  "records": [
+    {
+      "mode": "volume",
+      "count": 1000,
+      "status": "PASS_LOCAL",
+      "samples": [
+        {
+          "label": "EXECUTIVE",
+          "ms": 13.294
+        },
+        {
+          "label": "ALAT_DASHBOARD",
+          "ms": 12.578
+        },
+        {
+          "label": "ALAT_DATA",
+          "ms": 18.158
+        },
+        {
+          "label": "LAST_PAGE",
+          "ms": 16.258
+        },
+        {
+          "label": "ALAT_REKAP",
+          "ms": 19.634
+        },
+        {
+          "label": "BBM_DASHBOARD",
+          "ms": 10.867
+        },
+        {
+          "label": "BBM_REKAP",
+          "ms": 11.887
+        },
+        {
+          "label": "EXECUTIVE",
+          "ms": 10.238
+        },
+        {
+          "label": "ALAT_DASHBOARD",
+          "ms": 11.905
+        },
+        {
+          "label": "ALAT_DATA",
+          "ms": 16.016
+        },
+        {
+          "label": "LAST_PAGE",
+          "ms": 14.57
+        },
+        {
+          "label": "ALAT_REKAP",
+          "ms": 18.975
+        },
+        {
+          "label": "BBM_DASHBOARD",
+          "ms": 10.847
+        },
+        {
+          "label": "BBM_REKAP",
+          "ms": 11.594
+        },
+        {
+          "label": "EXECUTIVE",
+          "ms": 10.321
+        },
+        {
+          "label": "ALAT_DASHBOARD",
+          "ms": 11.971
+        },
+        {
+          "label": "ALAT_DATA",
+          "ms": 16.921
+        },
+        {
+          "label": "LAST_PAGE",
+          "ms": 14.26
+        },
+        {
+          "label": "ALAT_REKAP",
+          "ms": 18.507
+        },
+        {
+          "label": "BBM_DASHBOARD",
+          "ms": 11.032
+        },
+        {
+          "label": "BBM_REKAP",
+          "ms": 12.036
+        }
+      ],
+      "p50ms": 12.578,
+      "p95ms": 18.975,
+      "maxMs": 19.634,
+      "peakRssMiB": 147.69,
+      "reads": 42,
+      "readRows": 65688,
+      "batches": 0,
+      "totalLockHeldMs": 291.242,
+      "lockWaitMeasured": false,
+      "googleQuotasMeasured": false,
+      "checks": [
+        {
+          "expectedRows": 1000,
+          "expectedLiter": 2500,
+          "actualMatches": true,
+          "sourceConstructedDirectly": true
+        }
+      ],
+      "pendingCommit": false,
+      "provider": "IN_MEMORY_SYNTHETIC_SHEETS_REAL_SERVICES",
+      "elapsedMs": 934,
+      "passedGate": true
+    },
+    {
+      "mode": "volume",
+      "count": 10000,
+      "status": "PASS_LOCAL",
+      "samples": [
+        {
+          "label": "EXECUTIVE",
+          "ms": 131.3
+        },
+        {
+          "label": "ALAT_DASHBOARD",
+          "ms": 136.092
+        },
+        {
+          "label": "ALAT_DATA",
+          "ms": 160.759
+        },
+        {
+          "label": "LAST_PAGE",
+          "ms": 166.993
+        },
+        {
+          "label": "ALAT_REKAP",
+          "ms": 184.142
+        },
+        {
+          "label": "BBM_DASHBOARD",
+          "ms": 113.282
+        },
+        {
+          "label": "BBM_REKAP",
+          "ms": 160.735
+        },
+        {
+          "label": "EXECUTIVE",
+          "ms": 112.812
+        },
+        {
+          "label": "ALAT_DASHBOARD",
+          "ms": 133.85
+        },
+        {
+          "label": "ALAT_DATA",
+          "ms": 160.087
+        },
+        {
+          "label": "LAST_PAGE",
+          "ms": 157.504
+        },
+        {
+          "label": "ALAT_REKAP",
+          "ms": 189.64
+        },
+        {
+          "label": "BBM_DASHBOARD",
+          "ms": 108.976
+        },
+        {
+          "label": "BBM_REKAP",
+          "ms": 133.971
+        },
+        {
+          "label": "EXECUTIVE",
+          "ms": 109.693
+        },
+        {
+          "label": "ALAT_DASHBOARD",
+          "ms": 132.715
+        },
+        {
+          "label": "ALAT_DATA",
+          "ms": 159.217
+        },
+        {
+          "label": "LAST_PAGE",
+          "ms": 161.551
+        },
+        {
+          "label": "ALAT_REKAP",
+          "ms": 183.566
+        },
+        {
+          "label": "BBM_DASHBOARD",
+          "ms": 110.77
+        },
+        {
+          "label": "BBM_REKAP",
+          "ms": 130.612
+        }
+      ],
+      "p50ms": 136.092,
+      "p95ms": 184.142,
+      "maxMs": 189.64,
+      "peakRssMiB": 272.89,
+      "reads": 42,
+      "readRows": 632688,
+      "batches": 0,
+      "totalLockHeldMs": 3037.385,
+      "lockWaitMeasured": false,
+      "googleQuotasMeasured": false,
+      "checks": [
+        {
+          "expectedRows": 10000,
+          "expectedLiter": 25000,
+          "actualMatches": true,
+          "sourceConstructedDirectly": true
+        }
+      ],
+      "pendingCommit": false,
+      "provider": "IN_MEMORY_SYNTHETIC_SHEETS_REAL_SERVICES",
+      "elapsedMs": 3665,
+      "passedGate": true
+    },
+    {
+      "count": 100000,
+      "status": "STOP_TIMEOUT",
+      "signal": "SIGTERM",
+      "stderr": "",
+      "elapsedMs": 30015,
+      "passedGate": false
+    }
+  ],
+  "notRun": [],
+  "googleTested": false,
+  "simultaneousUsersTested": false
+}

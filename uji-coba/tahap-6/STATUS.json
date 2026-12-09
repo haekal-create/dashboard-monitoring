@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-10",
+  "stage": 6,
+  "authorization": "OWNER_REQUEST_AFTER_STAGE5_CLOSURE",
+  "implementation": "LOCAL_INTEGRATED",
+  "localRegression": {
+    "passed": 73,
+    "failed": 0,
+    "stage6TestsIncluded": 22,
+    "provider": "IN_MEMORY_SHEETS_REAL_APP_SERVICE"
+  },
+  "browser": {
+    "groupsPassed": 9,
+    "pageErrors": 0,
+    "provider": "LOCAL_IN_MEMORY_SHEETS_REAL_APP_SERVICE",
+    "googleTested": false
+  },
+  "buildSourceMatches": true,
+  "bootstrapAndDummyAdapterAbsent": true,
+  "appSHA256": "510665903c8b373c4c632189873add11057ba1bd973a7aa445f953922da9e38b",
+  "htmlSHA256": "45bcc0fae9edd2bd3c11ee6e3b14bd72abd8205c738c0649c9825da67a112786",
+  "google": {
+    "status": "BLOCKED_BROWSER_ACCESS_HOST_UNAVAILABLE",
+    "sourceInstalled": false,
+    "newSessions": 0,
+    "newResources": 0,
+    "mutationsThisRun": 0,
+    "latestSourceVerified": false,
+    "pendingCommit": null,
+    "privateAccessVerifiedThisRun": false,
+    "targetAndActionApprovalRequiredBeforeInstall": true
+  },
+  "stage6Closed": false,
+  "stage7Started": false,
+  "historicalLogoutCause": "BELUM_TERBUKTI"
+}

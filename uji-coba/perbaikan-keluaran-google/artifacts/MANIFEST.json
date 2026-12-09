@@ -1,0 +1,152 @@
+{
+  "googlePdfTested": false,
+  "results": [
+    {
+      "file": "EXECUTIVE.xlsx",
+      "bytes": 4549,
+      "rows": 0,
+      "sha256": "31991b2a8644f90b636eee274a2fa82a285803d17ff70aff4da6836dbd210b12",
+      "provider": "APP_RENDERER"
+    },
+    {
+      "file": "EXECUTIVE.pdf",
+      "bytes": 118132,
+      "rows": 0,
+      "sha256": "0eea4b386df638b8af43f2255c6717c3f280426eef560f89aa96a7e9f152bf6c",
+      "provider": "LOCAL_CHROMIUM_PRINT_ENGINE"
+    },
+    {
+      "file": "EXECUTIVE.html",
+      "bytes": 136347,
+      "rows": 0,
+      "sha256": "d099c3a2df47c80d4f4ae374329f3412f842c58db2197abec9623cc895d57de5",
+      "provider": "APP_RENDERER"
+    },
+    {
+      "file": "ALAT_DASHBOARD.xlsx",
+      "bytes": 5788,
+      "rows": 23,
+      "sha256": "e21d07706c491c603d4ff166ad49f18fc8eb9d745c8ccc822d8dfccc6c1f7328",
+      "provider": "APP_RENDERER"
+    },
+    {
+      "file": "ALAT_DASHBOARD.pdf",
+      "bytes": 128303,
+      "rows": 23,
+      "sha256": "29f9c11ca9624af9e34958abafebb72fcda4fc02b57503abd8f9cee9382a7d34",
+      "provider": "LOCAL_CHROMIUM_PRINT_ENGINE"
+    },
+    {
+      "file": "ALAT_DASHBOARD.html",
+      "bytes": 149941,
+      "rows": 23,
+      "sha256": "84429070fa9d434ad8ab0900465f1c107dfd69443c49e488343fd48818c0d307",
+      "provider": "APP_RENDERER"
+    },
+    {
+      "file": "ALAT_DATA.xlsx",
+      "bytes": 3291,
+      "rows": 6,
+      "sha256": "bbe36770f1f8bb4831f8c91612487473d5904e11a9349f0faaa531f2f94e40c8",
+      "provider": "APP_RENDERER"
+    },
+    {
+      "file": "ALAT_DATA.pdf",
+      "bytes": 112015,
+      "rows": 6,
+      "sha256": "7e40df41e29921ebdbfd81370f833679e53e28338257e399c6ab513f1d9aef03",
+      "provider": "LOCAL_CHROMIUM_PRINT_ENGINE"
+    },
+    {
+      "file": "ALAT_DATA.html",
+      "bytes": 133523,
+      "rows": 6,
+      "sha256": "02f725d341a745e29c63e4d634b5379128697a398222f1df5c7c6eb9bbe38f1d",
+      "provider": "APP_RENDERER"
+    },
+    {
+      "file": "ALAT_REKAP.xlsx",
+      "bytes": 3647,
+      "rows": 5,
+      "sha256": "abc4696c487c32a151c9392c243bfbf0cf2bbd0db47c2262ddacdb3d90e2dc6b",
+      "provider": "APP_RENDERER"
+    },
+    {
+      "file": "ALAT_REKAP.pdf",
+      "bytes": 148919,
+      "rows": 5,
+      "sha256": "7509b501305f9b69f91222da8cc8aa0a34e32886144043692af345cf7f18a3d0",
+      "provider": "LOCAL_CHROMIUM_PRINT_ENGINE"
+    },
+    {
+      "file": "ALAT_REKAP.html",
+      "bytes": 147420,
+      "rows": 5,
+      "sha256": "bbc662ac9aa2287755a682815cd91ecd5baafe27b5a9be3a8ebe4bce7f271bc4",
+      "provider": "APP_RENDERER"
+    },
+    {
+      "file": "BBM_DASHBOARD.xlsx",
+      "bytes": 4922,
+      "rows": 0,
+      "sha256": "43d95dc8df6f2849fb39063849724d7022de0a2cd1181084192a3ae885e55716",
+      "provider": "APP_RENDERER"
+    },
+    {
+      "file": "BBM_DASHBOARD.pdf",
+      "bytes": 124289,
+      "rows": 0,
+      "sha256": "053a680e9b900a44472f59a1e97e7a95ee78f6bafdb02180886533caa26f79ba",
+      "provider": "LOCAL_CHROMIUM_PRINT_ENGINE"
+    },
+    {
+      "file": "BBM_DASHBOARD.html",
+      "bytes": 142979,
+      "rows": 0,
+      "sha256": "bd397803db7a74f9a63b6ab71ff16f6a39d6823ab7f9f95a52a14efa75594ff4",
+      "provider": "APP_RENDERER"
+    },
+    {
+      "file": "BBM_REKAP.xlsx",
+      "bytes": 2941,
+      "rows": 4,
+      "sha256": "84c66e73bd2b183bf74a357190296eb28faee00f5a3257d00b49086054398dc9",
+      "provider": "APP_RENDERER"
+    },
+    {
+      "file": "BBM_REKAP.pdf",
+      "bytes": 110186,
+      "rows": 4,
+      "sha256": "f497d79037a4e7e0ee5a4f99f8afd3ba8809e09e3228b27b9be0a2fa280bc998",
+      "provider": "LOCAL_CHROMIUM_PRINT_ENGINE"
+    },
+    {
+      "file": "BBM_REKAP.html",
+      "bytes": 132490,
+      "rows": 4,
+      "sha256": "7c60fbf49c878062ee77c5f39d9e005428ff016ecc1657a516c953841371e8e8",
+      "provider": "APP_RENDERER"
+    },
+    {
+      "file": "ALAT_REKAP_LONG.xlsx",
+      "bytes": 3766,
+      "rows": 5,
+      "sha256": "53fd29ff91b31c16bec7d99c13b5fa800bf7aa1cbcabdab5b6d26e520c9740fa",
+      "provider": "APP_RENDERER"
+    },
+    {
+      "file": "ALAT_REKAP_LONG.pdf",
+      "bytes": 166458,
+      "rows": 5,
+      "sha256": "86ec24d5caead6c7ac779de45edbdc3417c6b1aaf4bd73f4edc359c0406e6a86",
+      "provider": "LOCAL_CHROMIUM_PRINT_ENGINE"
+    },
+    {
+      "file": "ALAT_REKAP_LONG.html",
+      "bytes": 158940,
+      "rows": 5,
+      "sha256": "c011d2a798c7a04760700ce911564281a49b8c14296de68a5c7d2f9b84d7bb5d",
+      "provider": "APP_RENDERER"
+    }
+  ]
+}

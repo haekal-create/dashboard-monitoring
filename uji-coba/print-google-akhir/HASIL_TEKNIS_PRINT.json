@@ -1,0 +1,1432 @@
+{
+  "date": "2026-11-16",
+  "kind": "TECHNICAL_PRINT_BROWSER_NOT_PARTICIPANT_UAT",
+  "role": "Admin/Viewer (per sampel)",
+  "environment": "T5 /dev TEST_DUMMY",
+  "currentSourceReadbackVerified": true,
+  "pendingCommit": null,
+  "physicalPrint": false,
+  "participantSessions": 0,
+  "samples": [
+    {
+      "view": "EXECUTIVE",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "filter": "2026, November, 2026-11-16, semua wilayah",
+        "dataTimeWIB": "2026-11-16 11:45:53",
+        "liter": 50,
+        "assetsMesin": 3,
+        "reportsBaik": 1
+      },
+      "dialogOpened": true,
+      "automaticDialogOpened": false,
+      "manualBrowserPrintUsed": true,
+      "pages": 5,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "backgroundGraphics": false,
+      "headersFooters": true,
+      "margins": "Default",
+      "pagesPerSheet": 1,
+      "paperAndScale": "Tidak ditampilkan oleh kontrol dialog; tidak diubah",
+      "outputOrigin": "Save as PDF dari Print browser, bukan endpoint PDF Google",
+      "pdf": "EXECUTIVE_ADMIN_PRINT_20261116.pdf",
+      "sha256": "c8f4cff90ce49dad500ffdc0e7765a2c4879df4ade127a34f0ca9be709eb7d00",
+      "visualEvidence": [
+        "bukti-teknis/executive-admin-1.png",
+        "bukti-teknis/executive-admin-2.png",
+        "bukti-teknis/executive-admin-3.png",
+        "bukti-teknis/executive-admin-4.png",
+        "bukti-teknis/executive-admin-5.png"
+      ],
+      "observations": [
+        "Angka/konteks sesuai baseline",
+        "Batang nonnol terlihat; nol tidak menjadi batang positif",
+        "Tabel/teks pada seluruh halaman terbaca tanpa potongan",
+        "Tidak ada navigasi/tombol aplikasi",
+        "Header/footer browser menambahkan URL blob dan nomor halaman; ruang kosong antarbagian tetap ada"
+      ],
+      "role": "Admin"
+    },
+    {
+      "view": "ALAT_DASHBOARD",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "filter": "2026, November, tanggal kosong, semua wilayah/Jenis/Rincian",
+        "dataTimeWIB": "2026-11-16 11:47:37",
+        "rincianCount": 25,
+        "assetsGenset": 2,
+        "assetsAdditionalRincian": 1,
+        "reportsBaikGenset": 2
+      },
+      "dialogOpened": true,
+      "automaticDialogOpened": false,
+      "manualBrowserPrintUsed": true,
+      "pages": 10,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "backgroundGraphics": false,
+      "headersFooters": true,
+      "margins": "Default",
+      "pagesPerSheet": 1,
+      "paperAndScale": "Tidak ditampilkan oleh kontrol dialog; tidak diubah",
+      "outputOrigin": "Save as PDF dari Print browser, bukan endpoint PDF Google",
+      "pdf": "ALAT_DASHBOARD_ADMIN_PRINT_20261116.pdf",
+      "sha256": "069da9b450cb9dd787315ad8f81d3cc29c9a6c46d7afc139475a51e78ec16806",
+      "visualEvidence": [
+        "bukti-teknis/alat-dashboard-admin-1.png",
+        "bukti-teknis/alat-dashboard-admin-2.png",
+        "bukti-teknis/alat-dashboard-admin-3.png",
+        "bukti-teknis/alat-dashboard-admin-4.png",
+        "bukti-teknis/alat-dashboard-admin-5.png",
+        "bukti-teknis/alat-dashboard-admin-6.png",
+        "bukti-teknis/alat-dashboard-admin-7.png",
+        "bukti-teknis/alat-dashboard-admin-8.png",
+        "bukti-teknis/alat-dashboard-admin-9.png",
+        "bukti-teknis/alat-dashboard-admin-10.png"
+      ],
+      "observations": [
+        "Angka/konteks sesuai baseline",
+        "Batang nonnol terlihat; nol tidak menjadi batang positif",
+        "Tabel/teks pada seluruh halaman terbaca tanpa potongan",
+        "Tidak ada navigasi/tombol aplikasi",
+        "Header/footer browser menambahkan URL blob dan nomor halaman; ruang kosong antarbagian tetap ada"
+      ],
+      "role": "Admin"
+    },
+    {
+      "view": "ALAT_DATA",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "filter": "2026, November, semua wilayah/Jenis/Rincian/Kondisi/status, tanggal kosong",
+        "dataTimeWIB": "2026-11-16 11:49:26",
+        "reports": 2,
+        "progres": 0,
+        "selesai": 2,
+        "literRows": [
+          50,
+          55
+        ],
+        "dates": [
+          "2026-11-16",
+          "2026-11-12"
+        ]
+      },
+      "dialogOpened": true,
+      "automaticDialogOpened": false,
+      "manualBrowserPrintUsed": true,
+      "pages": 1,
+      "pagesVisuallyInspected": [
+        1
+      ],
+      "backgroundGraphics": false,
+      "headersFooters": true,
+      "margins": "Default",
+      "pagesPerSheet": 1,
+      "paperAndScale": "Tidak ditampilkan oleh kontrol dialog; tidak diubah",
+      "outputOrigin": "Save as PDF dari Print browser, bukan endpoint PDF Google",
+      "pdf": "ALAT_DATA_ADMIN_PRINT_20261116.pdf",
+      "sha256": "89ca62c5465ead913b7383be7428a5676e2393ab029c2e0437b3ace0b6c33d6e",
+      "visualEvidence": [
+        "bukti-teknis/alat-data-admin-1.png"
+      ],
+      "observations": [
+        "10 kolom informasi tanpa Detail",
+        "Dua laporan sesuai layar: meter 10,00/11,00 JAM; 50,00/55,00 Liter; kedua status Selesai",
+        "Judul/filter/waktu/satuan dan teks terbaca, tanpa navigasi aplikasi",
+        "Belum membuktikan hasil Progres atau pagination"
+      ],
+      "role": "Admin"
+    },
+    {
+      "view": "ALAT_REKAP",
+      "result": "CONTENT_PASS_WITH_MINOR_LAYOUT_OBSERVATION_SAMPLE_ONLY",
+      "baseline": {
+        "dataTimeWIB": "2026-11-16 15:01:56",
+        "filter": "November 2026; tanggal kosong; semua wilayah/Jenis/Rincian",
+        "businessOutputColumns": 23,
+        "records": 2,
+        "dates": [
+          "2026-11-12",
+          "2026-11-16"
+        ],
+        "liter": [
+          55,
+          50
+        ],
+        "meter": [
+          11,
+          10
+        ],
+        "factor": [
+          5,
+          5
+        ],
+        "year": [
+          2018,
+          2015
+        ],
+        "condition": "Baik"
+      },
+      "dialogOpened": "Pemilik melaporkan pratinjau; kontrol otomatis membaca halaman HTML, bukan dialog",
+      "ownerSavedPrintPDF": true,
+      "pdf": "ALAT_REKAP_ADMIN_PRINT_20261116.pdf",
+      "originalPDF": "45961ae9-ea63-4be4-b057-46da30d32e85.pdf",
+      "sha256": "080410d566eef3c6c6a62240ec6eda20cfc477b6518e9988f3d50ff9e02e459f",
+      "pages": 6,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "paper": "A3 landscape, metadata PDF",
+      "visualEvidence": [
+        "bukti-teknis/alat-rekap-admin-1.png",
+        "bukti-teknis/alat-rekap-admin-2.png",
+        "bukti-teknis/alat-rekap-admin-3.png",
+        "bukti-teknis/alat-rekap-admin-4.png",
+        "bukti-teknis/alat-rekap-admin-5.png",
+        "bukti-teknis/alat-rekap-admin-6.png"
+      ],
+      "observations": [
+        "Enam halaman PDF Print browser diperiksa visual; setiap laporan memiliki tiga blok dengan identitas diulang.",
+        "23 kolom lengkap; Keterangan Rusak sesudah Kondisi; 55,00 dan 50,00 Liter sesuai baseline; field kosong tetap kosong.",
+        "Beberapa header membungkus di tengah kata (Pembantu/Operasi); isi tidak terpotong, perapian minor dicatat.",
+        "Teks panjang/Kondisi rusak/tahun kosong/nol awal belum dibuktikan pada fixture ini."
+      ],
+      "role": "Admin"
+    },
+    {
+      "view": "BBM_DASHBOARD",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "dataTimeWIB": "2026-11-16 15:11:19",
+        "filter": "November 2026; tanggal kosong; semua wilayah/Jenis",
+        "totalLiter": 105,
+        "contributingReports": 2,
+        "jenis": "MESIN",
+        "rincian": "GENSET",
+        "rincianCount": 25,
+        "trendShownOnScreen": false
+      },
+      "pdf": "BBM_DASHBOARD_ADMIN_PRINT_20261116.pdf",
+      "sha256": "ac905a8a1f90a5a8136d5fb310edcb5cee9c0cbb2bd561650db4241a8704ab6f",
+      "dialogOpened": true,
+      "manualBrowserPrintUsed": true,
+      "automaticDialogOpened": false,
+      "pages": 9,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "backgroundGraphics": false,
+      "headersFooters": true,
+      "margins": "Default",
+      "pagesPerSheet": 1,
+      "visualEvidence": [
+        "bukti-teknis/bbm-dashboard-admin-1.png",
+        "bukti-teknis/bbm-dashboard-admin-2.png",
+        "bukti-teknis/bbm-dashboard-admin-3.png",
+        "bukti-teknis/bbm-dashboard-admin-4.png",
+        "bukti-teknis/bbm-dashboard-admin-5.png",
+        "bukti-teknis/bbm-dashboard-admin-6.png",
+        "bukti-teknis/bbm-dashboard-admin-7.png",
+        "bukti-teknis/bbm-dashboard-admin-8.png",
+        "bukti-teknis/bbm-dashboard-admin-9.png"
+      ],
+      "observations": [
+        "Total105,00 dan kontribusi2 sesuai baseline; Jenis MESIN dan Rincian GENSET105,00; kategori lain0,00",
+        "Kedua grafik komposisi horizontal terlihat tanpa latar; seluruh25Rincian hadir",
+        "Tidak ada tren pada layar sampel maupun hasil; belum menguji periode lain yang menampilkan tren",
+        "Judul/filter/waktu/estimasi/satuan terbaca; tidak ada navigasi/tombol aplikasi; isi sampel tidak terpotong",
+        "Ada ruang kosong antarbagian; header/footer browser mencetak URL blob dan nomor halaman"
+      ],
+      "outputOrigin": "Print browser, bukan endpoint PDF Google",
+      "role": "Admin"
+    },
+    {
+      "view": "BBM_REKAP",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "dataTimeWIB": "2026-11-16 15:16:08",
+        "filter": "November 2026; tanggal kosong; semua wilayah/Jenis",
+        "totalLiter": 105,
+        "groups": 2,
+        "dates": [
+          "2026-11-12",
+          "2026-11-16"
+        ],
+        "literRows": [
+          55,
+          50
+        ],
+        "columns": 6
+      },
+      "pdf": "BBM_REKAP_ADMIN_PRINT_20261116.pdf",
+      "sha256": "170694e4912773f8e4ea257254e917fe776eb9aa1cd7c64fd41dca24da4ae17b",
+      "dialogOpened": true,
+      "manualBrowserPrintUsed": true,
+      "automaticDialogOpened": false,
+      "pages": 1,
+      "pagesVisuallyInspected": [
+        1
+      ],
+      "backgroundGraphics": false,
+      "headersFooters": true,
+      "margins": "Default",
+      "pagesPerSheet": 1,
+      "visualEvidence": [
+        "bukti-teknis/bbm-rekap-admin-1.png"
+      ],
+      "observations": [
+        "Enam kolom sesuai urutan; tanpa No/ID/CRO/Regional",
+        "Dua kelompok55,00+50,00=105,00Liter sesuai baseline; keluaran tidak menampilkan ringkasan total tersendiri",
+        "Judul/filter/waktu/sumber Selesai/estimasi/satuan dan angka terbaca; tabel tidak terpotong; tanpa navigasi aplikasi",
+        "Kelompok nol, banyak halaman serta agregasi beberapa laporan dalam kelompok sama belum diuji pada sampel ini"
+      ],
+      "outputOrigin": "Save as PDF dari Print browser, bukan endpoint PDF Google",
+      "role": "Admin"
+    },
+    {
+      "role": "Viewer",
+      "view": "EXECUTIVE",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "dataTimeWIB": "2026-11-16 15:19:08",
+        "filter": "November2026, tanggal16November, semua wilayah",
+        "liter": 50,
+        "assetsMesin": 3,
+        "reportsBaik": 1
+      },
+      "pdf": "EXECUTIVE_VIEWER_PRINT_20261116.pdf",
+      "sha256": "280975a779e757777a014d7ae3af66c483b1ccc45d556a0c67dcf3ff38a75e07",
+      "dialogOpened": true,
+      "manualBrowserPrintUsed": true,
+      "automaticDialogOpened": false,
+      "pages": 5,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "backgroundGraphics": false,
+      "headersFooters": true,
+      "margins": "Default",
+      "pagesPerSheet": 1,
+      "visualEvidence": [
+        "bukti-teknis/executive-viewer-1.png",
+        "bukti-teknis/executive-viewer-2.png",
+        "bukti-teknis/executive-viewer-3.png",
+        "bukti-teknis/executive-viewer-4.png",
+        "bukti-teknis/executive-viewer-5.png"
+      ],
+      "observations": [
+        "Angka/konteks sesuai layar dan sampel Admin pada tanggal sama",
+        "Dua batang nonnol terlihat; kategori nol tidak menjadi batang positif",
+        "Judul/filter/waktu/estimasi/satuan terbaca; tanpa kontrol aplikasi; isi tidak terpotong",
+        "Sesi layar Viewer hanya memperlihatkan enam menu monitoring, tanpa Master/Log/Pengaturan"
+      ],
+      "outputOrigin": "Print browser, bukan endpoint PDF Google"
+    },
+    {
+      "role": "Viewer",
+      "view": "ALAT_DASHBOARD",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "dataTimeWIB": "2026-11-16 15:20:59",
+        "filter": "November2026; tanggal kosong; semua wilayah/Jenis/Rincian",
+        "rincianCount": 25,
+        "assetsGenset": 2,
+        "assetsAdditionalRincian": 1,
+        "reportsBaikGenset": 2
+      },
+      "pdf": "ALAT_DASHBOARD_VIEWER_PRINT_20261116.pdf",
+      "sha256": "f1166a84c704a64d0b9131f1451426ca17f3881a45b95a6b87a4b25968797be5",
+      "dialogOpened": true,
+      "manualBrowserPrintUsed": true,
+      "automaticDialogOpened": false,
+      "pages": 10,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "backgroundGraphics": false,
+      "headersFooters": true,
+      "margins": "Default",
+      "pagesPerSheet": 1,
+      "visualEvidence": [
+        "bukti-teknis/alat-dashboard-viewer-1.png",
+        "bukti-teknis/alat-dashboard-viewer-2.png",
+        "bukti-teknis/alat-dashboard-viewer-3.png",
+        "bukti-teknis/alat-dashboard-viewer-4.png",
+        "bukti-teknis/alat-dashboard-viewer-5.png",
+        "bukti-teknis/alat-dashboard-viewer-6.png",
+        "bukti-teknis/alat-dashboard-viewer-7.png",
+        "bukti-teknis/alat-dashboard-viewer-8.png",
+        "bukti-teknis/alat-dashboard-viewer-9.png",
+        "bukti-teknis/alat-dashboard-viewer-10.png"
+      ],
+      "observations": [
+        "Seluruh25Rincian, asetGENSET2/tambahan1, matriksBaik2, subtotalMESIN2 sesuai layar",
+        "Grafik bertumpuk nonnol terlihat tanpa cetak latar; kategori nol tetap berlabel",
+        "Judul/filter/waktu/estimasi/satuan terbaca pada seluruh halaman, tanpa navigasi aplikasi; isi sampel tidak terpotong"
+      ],
+      "outputOrigin": "Print browser, bukan endpoint PDF Google"
+    },
+    {
+      "role": "Viewer",
+      "view": "ALAT_DATA",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "dataTimeWIB": "2026-11-16 15:25:11",
+        "filter": "November2026; tanggal kosong; semua wilayah/Jenis/Rincian/Kondisi/status",
+        "reports": 2,
+        "progres": 0,
+        "selesai": 2,
+        "dates": [
+          "2026-11-16",
+          "2026-11-12"
+        ],
+        "meterRows": [
+          10,
+          11
+        ],
+        "literRows": [
+          50,
+          55
+        ]
+      },
+      "pdf": "ALAT_DATA_VIEWER_PRINT_20261116.pdf",
+      "sha256": "2604345ee50dda586c398fd4fc49de0383950a94b677df71cb3900101fa4b51d",
+      "dialogOpened": true,
+      "manualBrowserPrintUsed": true,
+      "automaticDialogOpened": false,
+      "pages": 1,
+      "pagesVisuallyInspected": [
+        1
+      ],
+      "paper": "A3 landscape, metadata PDF",
+      "backgroundGraphics": false,
+      "headersFooters": true,
+      "margins": "Default",
+      "pagesPerSheet": 1,
+      "visualEvidence": [
+        "bukti-teknis/alat-data-viewer-1.png"
+      ],
+      "observations": [
+        "Sepuluh kolom informasi tanpa Detail; dua laporan Selesai sesuai layar",
+        "Tanggal16/12 November, meter10,00/11,00 JAM dan 50,00/55,00 Liter sesuai baseline",
+        "Judul/filter/waktu/satuan/tabel terbaca; tidak terpotong; tanpa navigasi aplikasi",
+        "Belum membuktikan Progres atau pagination"
+      ],
+      "outputOrigin": "Save as PDF dari Print browser, bukan endpoint PDF Google"
+    },
+    {
+      "view": "ALAT_REKAP",
+      "result": "CONTENT_PASS_WITH_MINOR_LAYOUT_OBSERVATION_SAMPLE_ONLY",
+      "baseline": {
+        "dataTimeWIB": "2026-11-17 07:41:11",
+        "filter": "November 2026; tanggal kosong; semua wilayah/Jenis/Rincian",
+        "businessOutputColumns": 23,
+        "records": 2,
+        "dates": [
+          "2026-11-12",
+          "2026-11-16"
+        ],
+        "liter": [
+          55,
+          50
+        ],
+        "meter": [
+          11,
+          10
+        ],
+        "factor": [
+          5,
+          5
+        ],
+        "year": [
+          2018,
+          2015
+        ],
+        "condition": "Baik"
+      },
+      "dialogOpened": true,
+      "pdf": "ALAT_REKAP_VIEWER_PRINT_20261117.pdf",
+      "sha256": "f021e9b3165ec6adc33c6a814e43ea69a6e34664e822eaec6354f0ab66d4a61a",
+      "pages": 6,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "paper": "A3 landscape, metadata PDF",
+      "visualEvidence": [
+        "bukti-teknis/alat-rekap-viewer-1.png",
+        "bukti-teknis/alat-rekap-viewer-2.png",
+        "bukti-teknis/alat-rekap-viewer-3.png",
+        "bukti-teknis/alat-rekap-viewer-4.png",
+        "bukti-teknis/alat-rekap-viewer-5.png",
+        "bukti-teknis/alat-rekap-viewer-6.png"
+      ],
+      "observations": [
+        "Enam halaman Print browser diperiksa visual; setiap laporan tiga blok, identitas diulang.",
+        "23 kolom lengkap; Keterangan Rusak sesudah Kondisi; 55,00 dan 50,00 Liter sesuai baseline; field kosong tetap kosong.",
+        "Beberapa header membungkus di tengah kata (Pembantu/Operasi); isi tidak terpotong, perapian minor dicatat.",
+        "Teks panjang/Kondisi rusak/tahun kosong/nol awal belum dibuktikan pada fixture ini."
+      ],
+      "role": "Viewer",
+      "manualBrowserPrintUsed": true,
+      "automaticDialogOpened": false,
+      "backgroundGraphics": false,
+      "headersFooters": true,
+      "margins": "Default",
+      "pagesPerSheet": 1
+    },
+    {
+      "view": "BBM_DASHBOARD",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "dataTimeWIB": "2026-11-17 07:43:47",
+        "filter": "November 2026; tanggal kosong; semua wilayah/Jenis",
+        "totalLiter": 105,
+        "contributingReports": 2,
+        "jenis": "MESIN",
+        "rincian": "GENSET",
+        "rincianCount": 25,
+        "trendShownOnScreen": false
+      },
+      "pdf": "BBM_DASHBOARD_VIEWER_PRINT_20261117.pdf",
+      "sha256": "19e507f2a00d560141dafe4c514f7e0ccda481a54a0b27a4ac3d564d8ee05789",
+      "dialogOpened": true,
+      "manualBrowserPrintUsed": true,
+      "automaticDialogOpened": false,
+      "pages": 9,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "backgroundGraphics": false,
+      "headersFooters": true,
+      "margins": "Default",
+      "pagesPerSheet": 1,
+      "visualEvidence": [
+        "bukti-teknis/bbm-dashboard-viewer-1.png",
+        "bukti-teknis/bbm-dashboard-viewer-2.png",
+        "bukti-teknis/bbm-dashboard-viewer-3.png",
+        "bukti-teknis/bbm-dashboard-viewer-4.png",
+        "bukti-teknis/bbm-dashboard-viewer-5.png",
+        "bukti-teknis/bbm-dashboard-viewer-6.png",
+        "bukti-teknis/bbm-dashboard-viewer-7.png",
+        "bukti-teknis/bbm-dashboard-viewer-8.png",
+        "bukti-teknis/bbm-dashboard-viewer-9.png"
+      ],
+      "observations": [
+        "Total105,00 dan kontribusi2 sesuai baseline; Jenis MESIN dan Rincian GENSET105,00; kategori lain0,00",
+        "Kedua grafik komposisi horizontal terlihat tanpa latar; seluruh25Rincian hadir",
+        "Tidak ada tren pada layar sampel maupun hasil; belum menguji periode lain yang menampilkan tren",
+        "Judul/filter/waktu/estimasi/satuan terbaca; tidak ada navigasi/tombol aplikasi; isi sampel tidak terpotong",
+        "Ada ruang kosong antarbagian; header/footer browser mencetak URL blob dan nomor halaman"
+      ],
+      "outputOrigin": "Print browser, bukan endpoint PDF Google",
+      "role": "Viewer"
+    },
+    {
+      "view": "BBM_REKAP",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "dataTimeWIB": "2026-11-17 07:46:40",
+        "filter": "November 2026; tanggal kosong; semua wilayah/Jenis",
+        "totalLiter": 105,
+        "groups": 2,
+        "dates": [
+          "2026-11-12",
+          "2026-11-16"
+        ],
+        "literRows": [
+          55,
+          50
+        ],
+        "columns": 6
+      },
+      "pdf": "BBM_REKAP_VIEWER_PRINT_20261117.pdf",
+      "sha256": "672020a9554a62113f7785ad1277bd8b27dec8ba4f51f156c434ea6d049e00dc",
+      "dialogOpened": true,
+      "manualBrowserPrintUsed": true,
+      "automaticDialogOpened": false,
+      "pages": 1,
+      "pagesVisuallyInspected": [
+        1
+      ],
+      "backgroundGraphics": false,
+      "headersFooters": true,
+      "margins": "Default",
+      "pagesPerSheet": 1,
+      "visualEvidence": [
+        "bukti-teknis/bbm-rekap-viewer-1.png"
+      ],
+      "observations": [
+        "Enam kolom sesuai urutan; tanpa No/ID/CRO/Regional",
+        "Dua kelompok55,00+50,00=105,00Liter sesuai baseline; keluaran tidak menampilkan ringkasan total tersendiri",
+        "Judul/filter/waktu/sumber Selesai/estimasi/satuan dan angka terbaca; tabel tidak terpotong; tanpa navigasi aplikasi",
+        "Kelompok nol, banyak halaman serta agregasi beberapa laporan dalam kelompok sama belum diuji pada sampel ini"
+      ],
+      "outputOrigin": "Save as PDF dari Print browser, bukan endpoint PDF Google",
+      "role": "Viewer"
+    }
+  ],
+  "remaining": [
+    "Executive hasil kosong Admin; Viewer hasil nol sudah diperiksa",
+    "Data Semua/Progres/Selesai dan pagination; Rekap teks panjang",
+    "BBM seluruh konteks periode",
+    "Audit Print/batal/retry",
+    "Baca balik sumber Google saat ini",
+    "Sesi/penerimaan peserta"
+  ],
+  "accessAtEnd": "Log Admin terbaca; detail Executive rows0/stageHALAMAN_CETAK_DISIAPKAN diperiksa",
+  "sessionAtEnd": "Sesi Admin pemilik dipertahankan",
+  "adminBaseSamplesInspected": 6,
+  "adminPrintedPagesInspected": 32,
+  "fullPrintCoveragePassed": false,
+  "lastUpdated": "2026-11-17",
+  "viewerBaseSamplesInspected": 6,
+  "viewerPrintedPagesInspected": 32,
+  "baseRolePageSamplesInspected": 12,
+  "printedPagesInspected": 157,
+  "additionalRuns": [
+    {
+      "id": "VIEWER_EXECUTIVE_EMPTY_ATTEMPT_20261117",
+      "role": "Viewer",
+      "view": "EXECUTIVE",
+      "result": "BLOCKED_LOADING_NOT_EMPTY_RESULT",
+      "filter": "2026, November, tanggal 2026-11-17, semua wilayah",
+      "observations": [
+        "Navigasi Executive berhasil; halaman menampilkan Memuat data/Memeriksa sumber dan sesi",
+        "Tombol Excel/PDF/Print nonaktif",
+        "Menunggu, membaca ulang, mencoba Muat Ulang dan shortcut reload belum menghasilkan baseline selesai",
+        "Klik AX Muat Ulang sempat elementHasNoFrame; klik koordinat berdasarkan screenshot memberi fokus ke Muat Ulang",
+        "Tidak ada permintaan Print baru atau pratinjau pada subrun ini; penyebab belum teridentifikasi"
+      ],
+      "pdf": null,
+      "pagesVisuallyInspected": []
+    },
+    {
+      "id": "VIEWER_EXECUTIVE_ZERO_20261117",
+      "role": "Viewer",
+      "view": "EXECUTIVE",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "dataTimeWIB": "2026-11-17 07:59:38",
+        "filter": "November2026, tanggal17November, semua wilayah",
+        "liter": 0,
+        "assetsMesin": 3,
+        "reportsAllConditions": 0
+      },
+      "pdf": "EXECUTIVE_VIEWER_ZERO_PRINT_20261117.pdf",
+      "sha256": "cca50ee6a60a9f3aefe9203d63bce50f8340327cd78dc5707b5c667244c63909",
+      "pages": 5,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "visualEvidence": [
+        "bukti-teknis/executive-viewer-zero-1.png",
+        "bukti-teknis/executive-viewer-zero-2.png",
+        "bukti-teknis/executive-viewer-zero-3.png",
+        "bukti-teknis/executive-viewer-zero-4.png",
+        "bukti-teknis/executive-viewer-zero-5.png"
+      ],
+      "backgroundGraphics": false,
+      "headersFooters": true,
+      "manualBrowserPrintUsed": true,
+      "automaticDialogOpened": false,
+      "browserDialogCancelObserved": true,
+      "sameOutputBrowserDialogReopened": true,
+      "applicationPrintRetryObserved": false,
+      "auditVerified": false,
+      "observations": [
+        "Kelima halaman cocok layar; laporan nol tidak menghapus stok3aset",
+        "Grafik aset3 terlihat, seluruh kondisi laporan0 tanpa batang positif",
+        "Judul/filter/waktu/satuan terbaca tanpa potongan",
+        "Cancel dialog kembali ke HTML, File Print ulang membuka5halaman yang sama; ini bukan permintaan ulang melalui aplikasi",
+        "Save timeout tetapi PDF tersimpan utuh"
+      ],
+      "outputOrigin": "Print browser, bukan endpoint PDF Google"
+    },
+    {
+      "id": "VIEWER_DATA_STATUS_ATTEMPT_20261117",
+      "role": "Viewer",
+      "view": "ALAT_DATA",
+      "result": "BLOCKED_UI_CONTROL",
+      "baseline": {
+        "dataTimeWIB": "2026-11-17 08:02:46",
+        "filter": "November2026, tanggal kosong, semua wilayah/status",
+        "reports": 2,
+        "progres": 0,
+        "selesai": 2,
+        "literRows": [
+          50,
+          55
+        ]
+      },
+      "observations": [
+        "Halaman Data Viewer selesai dimuat; filter Status Penginput tetap Semua",
+        "Percobaan klik AX/keyboard belum mengubah pilihan; satu aksi melaporkan user changed app, state dibaca ulang",
+        "Klik koordinat berdasarkan screenshot gagal noWindowsAvailable; screenshot berikutnya tidak memberi tampilan utuh",
+        "Tidak ada Print baru; Progres/Selesai belum teruji pada subrun ini"
+      ],
+      "pdf": null,
+      "pagesVisuallyInspected": []
+    },
+    {
+      "id": "VIEWER_DATA_PROGRES_EMPTY_20261117",
+      "role": "Viewer",
+      "view": "ALAT_DATA",
+      "result": "PASS_OBSERVED_EMPTY_SAMPLE_ONLY",
+      "baseline": {
+        "dataTimeWIB": "2026-11-17 08:04:38",
+        "filter": "November2026, tanggal kosong, semua wilayah/Jenis/Rincian/Kondisi/StatusOperasional, StatusPenginput=Progres",
+        "reports": 0,
+        "progres": 0,
+        "selesai": 0,
+        "sourceReadSucceededOnScreen": true
+      },
+      "pdf": "ALAT_DATA_VIEWER_PROGRES_EMPTY_PRINT_20261117.pdf",
+      "sha256": "321945ccbb1e69bfa22aa67f5e58b95ec292175a6f7d7244a797119be8c0a437",
+      "pages": 1,
+      "pagesVisuallyInspected": [
+        1
+      ],
+      "visualEvidence": [
+        "bukti-teknis/alat-data-viewer-progres-empty-1.png"
+      ],
+      "manualBrowserPrintUsed": true,
+      "automaticDialogOpened": false,
+      "backgroundGraphics": false,
+      "headersFooters": true,
+      "observations": [
+        "Judul/filter Progres/waktu/satuan dan10header kolom terbaca tanpa potongan",
+        "Tidak ada baris laporan sesuai baseline0; PDF menampilkan header tabel saja tanpa pesan kosong tersendiri",
+        "Tidak membuktikan pencetakan isi laporan Progres atau pagination"
+      ],
+      "outputOrigin": "Save as PDF dari Print browser, bukan endpoint PDF Google"
+    },
+    {
+      "id": "VIEWER_DATA_SELESAI_20261117",
+      "role": "Viewer",
+      "view": "ALAT_DATA",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "dataTimeWIB": "2026-11-17 08:08:42",
+        "filter": "November2026, tanggal kosong, semua wilayah/Jenis/Rincian/Kondisi/StatusOperasional, StatusPenginput=Selesai",
+        "reports": 2,
+        "progres": 0,
+        "selesai": 2,
+        "dates": [
+          "2026-11-16",
+          "2026-11-12"
+        ],
+        "literRows": [
+          50,
+          55
+        ],
+        "meterRows": [
+          10,
+          11
+        ]
+      },
+      "pdf": "ALAT_DATA_VIEWER_SELESAI_PRINT_20261117.pdf",
+      "sha256": "57e2a13838a9e60914c697453c3242e655f0f265f1861d1e6c251aaa98069a70",
+      "pages": 1,
+      "pagesVisuallyInspected": [
+        1
+      ],
+      "visualEvidence": [
+        "bukti-teknis/alat-data-viewer-selesai-1.png"
+      ],
+      "manualBrowserPrintUsed": true,
+      "automaticDialogOpened": false,
+      "backgroundGraphics": false,
+      "observations": [
+        "Sepuluh kolom tanpa Detail; kedua laporan Selesai sesuai layar",
+        "FilterSelesai/waktu/tanggal/meter/satuan/estimasi50,00 dan55,00Liter terbaca tanpa potongan",
+        "Tidak membuktikan pagination atau laporan Progres berisi"
+      ],
+      "outputOrigin": "Save as PDF dari Print browser, bukan endpoint PDF Google"
+    },
+    {
+      "id": "VIEWER_BBM_DATE_20261117",
+      "role": "Viewer",
+      "view": "BBM_DASHBOARD",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "dataTimeWIB": "2026-11-17 10:37:57",
+        "filter": "2026 November tanggal2026-11-16 semua wilayah/Jenis",
+        "totalLiter": 50,
+        "contributingReports": 1,
+        "rincianCount": 25,
+        "trendShownOnScreen": false
+      },
+      "pdf": "BBM_VIEWER_DATE_PRINT_20261117.pdf",
+      "sha256": "cd88fd49b2414042a291e903cd4636d67334cfc9dd2c2c676c52103c6aa2b7b9",
+      "pages": 9,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "visualEvidence": [
+        "bukti-teknis/bbm-viewer-date-1.png",
+        "bukti-teknis/bbm-viewer-date-2.png",
+        "bukti-teknis/bbm-viewer-date-3.png",
+        "bukti-teknis/bbm-viewer-date-4.png",
+        "bukti-teknis/bbm-viewer-date-5.png",
+        "bukti-teknis/bbm-viewer-date-6.png",
+        "bukti-teknis/bbm-viewer-date-7.png",
+        "bukti-teknis/bbm-viewer-date-8.png",
+        "bukti-teknis/bbm-viewer-date-9.png"
+      ],
+      "manualBrowserPrintUsed": true,
+      "observations": [
+        "Semua9halaman diperiksa visual; total50Liter/1laporan sesuai layar",
+        "MESIN/GENSET50,00, kategori lain0; seluruh25Rincian hadir",
+        "Grafik dan konteks tanggal/waktu/satuan terbaca tanpa potongan; tren tidak tampil pada layar maupun cetak"
+      ]
+    },
+    {
+      "id": "VIEWER_BBM_Q4_20261117",
+      "role": "Viewer",
+      "view": "BBM_DASHBOARD",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "dataTimeWIB": "2026-11-17 13:08:33",
+        "filter": "2026, BulanSemua, Kuartal4, tanggal kosong, semua wilayah/Jenis",
+        "totalLiter": 105,
+        "contributingReports": 2,
+        "trend": {
+          "2026-10": 0,
+          "2026-11": 105,
+          "2026-12": 0
+        }
+      },
+      "pdf": "BBM_VIEWER_Q4_PRINT_20261117.pdf",
+      "sha256": "cffcb82a6269a6e042815da4f7380b4e3dbf51444c649a6a0c05af9c197a674e",
+      "pages": 11,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "visualEvidence": [
+        "bukti-teknis/bbm-viewer-q4-1.png",
+        "bukti-teknis/bbm-viewer-q4-2.png",
+        "bukti-teknis/bbm-viewer-q4-3.png",
+        "bukti-teknis/bbm-viewer-q4-4.png",
+        "bukti-teknis/bbm-viewer-q4-5.png",
+        "bukti-teknis/bbm-viewer-q4-6.png",
+        "bukti-teknis/bbm-viewer-q4-7.png",
+        "bukti-teknis/bbm-viewer-q4-8.png",
+        "bukti-teknis/bbm-viewer-q4-9.png",
+        "bukti-teknis/bbm-viewer-q4-10.png",
+        "bukti-teknis/bbm-viewer-q4-11.png"
+      ],
+      "manualBrowserPrintUsed": true,
+      "observations": [
+        "Seluruh11halaman diperiksa visual; angka dan konteks cocok layar",
+        "Grafik komposisi/25Rincian terbaca; tren garis0-105-0 dan tabel3bulan hadir",
+        "Tidak ada isi terpotong; ruang kosong antarbagian besar"
+      ]
+    },
+    {
+      "id": "VIEWER_BBM_YEAR_20261117",
+      "role": "Viewer",
+      "view": "BBM_DASHBOARD",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "dataTimeWIB": "2026-11-17 13:11:11",
+        "filter": "2026, BulanSemua, KuartalSemua, tanggal kosong, semua wilayah/Jenis",
+        "totalLiter": 105,
+        "contributingReports": 2,
+        "trend": {
+          "2026-01": 0,
+          "2026-02": 0,
+          "2026-03": 0,
+          "2026-04": 0,
+          "2026-05": 0,
+          "2026-06": 0,
+          "2026-07": 0,
+          "2026-08": 0,
+          "2026-09": 0,
+          "2026-10": 0,
+          "2026-11": 105,
+          "2026-12": 0
+        }
+      },
+      "pdf": "BBM_VIEWER_YEAR_PRINT_20261117.pdf",
+      "sha256": "79d5a0015c240c8225b290a80525616add3f9db2d46a4aff497cdd0b81333e35",
+      "pages": 11,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "visualEvidence": [
+        "bukti-teknis/bbm-viewer-year-1.png",
+        "bukti-teknis/bbm-viewer-year-2.png",
+        "bukti-teknis/bbm-viewer-year-3.png",
+        "bukti-teknis/bbm-viewer-year-4.png",
+        "bukti-teknis/bbm-viewer-year-5.png",
+        "bukti-teknis/bbm-viewer-year-6.png",
+        "bukti-teknis/bbm-viewer-year-7.png",
+        "bukti-teknis/bbm-viewer-year-8.png",
+        "bukti-teknis/bbm-viewer-year-9.png",
+        "bukti-teknis/bbm-viewer-year-10.png",
+        "bukti-teknis/bbm-viewer-year-11.png"
+      ],
+      "manualBrowserPrintUsed": true,
+      "observations": [
+        "Seluruh11halaman diperiksa visual; total dan konteks sesuai layar",
+        "Tren12bulan dan tabel lengkap:November105,bulan lain0; grafik tidak terpotong",
+        "Komposisi25Rincian lengkap dan terbaca"
+      ]
+    },
+    {
+      "id": "VIEWER_BBM_ZERO_20261117",
+      "role": "Viewer",
+      "view": "BBM_DASHBOARD",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "dataTimeWIB": "2026-11-17 13:13:17",
+        "filter": "2026 Oktober KuartalSemua tanggal kosong semua wilayah/Jenis",
+        "totalLiter": 0,
+        "contributingReports": 0,
+        "rincianCount": 25
+      },
+      "pdf": "BBM_VIEWER_ZERO_PRINT_20261117.pdf",
+      "sha256": "3ce9a3aa367bd39ef5480246f8a240bd5c215ff83d551f2f23991c0ce7cf6cf5",
+      "pages": 9,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "visualEvidence": [
+        "bukti-teknis/bbm-viewer-zero-1.png",
+        "bukti-teknis/bbm-viewer-zero-2.png",
+        "bukti-teknis/bbm-viewer-zero-3.png",
+        "bukti-teknis/bbm-viewer-zero-4.png",
+        "bukti-teknis/bbm-viewer-zero-5.png",
+        "bukti-teknis/bbm-viewer-zero-6.png",
+        "bukti-teknis/bbm-viewer-zero-7.png",
+        "bukti-teknis/bbm-viewer-zero-8.png",
+        "bukti-teknis/bbm-viewer-zero-9.png"
+      ],
+      "manualBrowserPrintUsed": true,
+      "observations": [
+        "Seluruh9halaman diperiksa visual; total0Liter/0kontribusi sesuai layar",
+        "Seluruh25Rincian dan5Jenis bernilai0; tidak ada batang positif",
+        "Judul/filter/waktu/satuan terbaca tanpa potongan"
+      ]
+    },
+    {
+      "id": "ADMIN_DATA_PROGRES_NONEMPTY_20261120",
+      "role": "Admin",
+      "view": "ALAT_DATA",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "filter": "2026, November, tanggal kosong, semua wilayah, Jenis MESIN, Rincian GENSET, semua Kondisi dan Status Operasional, Status Penginput Progres",
+        "dataTimeWIB": "2026-11-20 09:57:49",
+        "reports": 3,
+        "progres": 3,
+        "selesai": 0,
+        "fixtureReports": 2
+      },
+      "pdf": "ALAT_DATA_ADMIN_PROGRES_PRINT_20261120.pdf",
+      "sha256": "6e8e5841c216320d53795c65a63f042f23cb20c03b6744526b5b6077edcaf231",
+      "pages": 1,
+      "pagesVisuallyInspected": [
+        1
+      ],
+      "visualEvidence": [
+        "bukti-teknis/ALAT_DATA_ADMIN_PROGRES_PRINT_20261120-1.png"
+      ],
+      "paper": "A3 landscape",
+      "headersFooters": true,
+      "backgroundGraphics": false,
+      "manualBrowserPrintUsed": true,
+      "observations": [
+        "Tiga baris Progres dan sepuluh kolom terbaca tanpa Detail. Dua laporan fixture tanggal 17 November masing-masing 1,00 JAM dan 5,00 Liter."
+      ],
+      "outputOrigin": "Print browser"
+    },
+    {
+      "id": "ADMIN_DATA_ALL_PAGINATION_20261120",
+      "role": "Admin",
+      "view": "ALAT_DATA",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "filter": "2026, November, tanggal kosong, semua wilayah, Jenis MESIN, Rincian GENSET, semua Kondisi dan Status Operasional, Status Penginput Semua",
+        "dataTimeWIB": "2026-11-20 09:58:56",
+        "reports": 26,
+        "progres": 3,
+        "selesai": 23,
+        "fixtureReports": 20,
+        "screenPages": 2,
+        "printRequestedFromScreenPage": 2,
+        "lastRowLiter": 55
+      },
+      "pdf": "ALAT_DATA_ADMIN_SEMUA_PRINT_20261120.pdf",
+      "sha256": "a02cfe8c0f37df6d5dd83e05fcbc620c655639f8179c0a6c684486cc83bf5fb6",
+      "pages": 4,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "visualEvidence": [
+        "bukti-teknis/ALAT_DATA_ADMIN_SEMUA_PRINT_20261120-1.png",
+        "bukti-teknis/ALAT_DATA_ADMIN_SEMUA_PRINT_20261120-2.png",
+        "bukti-teknis/ALAT_DATA_ADMIN_SEMUA_PRINT_20261120-3.png",
+        "bukti-teknis/ALAT_DATA_ADMIN_SEMUA_PRINT_20261120-4.png"
+      ],
+      "paper": "A3 landscape",
+      "headersFooters": true,
+      "backgroundGraphics": false,
+      "manualBrowserPrintUsed": true,
+      "observations": [
+        "Cetakan memuat 26 baris, termasuk baris ke-26 dari layar. Seluruh 10 kolom terbaca, dengan header tabel diulang. Halaman kedua hanya memuat satu baris lanjutan sehingga ruang kosong besar."
+      ],
+      "outputOrigin": "Print browser"
+    },
+    {
+      "id": "ADMIN_BBM_REKAP_YEAR_PAGINATION_20261120",
+      "role": "Admin",
+      "view": "BBM_REKAP",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "filter": "2026, semua bulan/kuartal/wilayah/Jenis, tanggal kosong",
+        "dataTimeWIB": "2026-11-20 10:00:19",
+        "groups": 30,
+        "totalLiter": 346,
+        "screenPages": 2,
+        "printRequestedFromScreenPage": 2,
+        "zeroDates": [
+          "2026-10-23",
+          "2026-10-24"
+        ],
+        "fixtureNovember17Liter": 10
+      },
+      "pdf": "BBM_REKAP_ADMIN_YEAR_PRINT_20261120.pdf",
+      "sha256": "a687e49f1a6f23dfaf08809200607928cff1ca24e06bdb6d88a149a6477874b8",
+      "pages": 3,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3
+      ],
+      "visualEvidence": [
+        "bukti-teknis/BBM_REKAP_ADMIN_YEAR_PRINT_20261120-1.png",
+        "bukti-teknis/BBM_REKAP_ADMIN_YEAR_PRINT_20261120-2.png",
+        "bukti-teknis/BBM_REKAP_ADMIN_YEAR_PRINT_20261120-3.png"
+      ],
+      "paper": "A3 landscape",
+      "headersFooters": true,
+      "backgroundGraphics": false,
+      "manualBrowserPrintUsed": true,
+      "observations": [
+        "Enam kolom dan 30 kelompok cocok dengan layar. Penjumlahan baris cetak menghasilkan 346,00 Liter. Dua kelompok nol tetap tampil. GENSET fixture tanggal 17 November digabung menjadi 10,00 Liter dari dua laporan Selesai."
+      ],
+      "outputOrigin": "Print browser"
+    },
+    {
+      "id": "ADMIN_ALAT_REKAP_LONG_20261120",
+      "role": "Admin",
+      "view": "ALAT_REKAP",
+      "result": "OBSERVED_LAYOUT_FINDING",
+      "baseline": {
+        "filter": "2026, November, tanggal 2026-11-17, semua wilayah/Jenis/Rincian",
+        "dataTimeWIB": "2026-11-20 10:04:29",
+        "reports": 4,
+        "sourceStatus": "Selesai",
+        "columns": 23
+      },
+      "pdf": "ALAT_REKAP_ADMIN_LONG_PRINT_20261120.pdf",
+      "sha256": "855ea85e1affb20414963d7ecdcfb2b3097093e203faee4c33947b6601f60e08",
+      "pages": 15,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "visualEvidence": [
+        "bukti-teknis/ALAT_REKAP_ADMIN_LONG_PRINT_20261120-01.png",
+        "bukti-teknis/ALAT_REKAP_ADMIN_LONG_PRINT_20261120-02.png",
+        "bukti-teknis/ALAT_REKAP_ADMIN_LONG_PRINT_20261120-03.png",
+        "bukti-teknis/ALAT_REKAP_ADMIN_LONG_PRINT_20261120-04.png",
+        "bukti-teknis/ALAT_REKAP_ADMIN_LONG_PRINT_20261120-05.png",
+        "bukti-teknis/ALAT_REKAP_ADMIN_LONG_PRINT_20261120-06.png",
+        "bukti-teknis/ALAT_REKAP_ADMIN_LONG_PRINT_20261120-07.png",
+        "bukti-teknis/ALAT_REKAP_ADMIN_LONG_PRINT_20261120-08.png",
+        "bukti-teknis/ALAT_REKAP_ADMIN_LONG_PRINT_20261120-09.png",
+        "bukti-teknis/ALAT_REKAP_ADMIN_LONG_PRINT_20261120-10.png",
+        "bukti-teknis/ALAT_REKAP_ADMIN_LONG_PRINT_20261120-11.png",
+        "bukti-teknis/ALAT_REKAP_ADMIN_LONG_PRINT_20261120-12.png",
+        "bukti-teknis/ALAT_REKAP_ADMIN_LONG_PRINT_20261120-13.png",
+        "bukti-teknis/ALAT_REKAP_ADMIN_LONG_PRINT_20261120-14.png",
+        "bukti-teknis/ALAT_REKAP_ADMIN_LONG_PRINT_20261120-15.png"
+      ],
+      "paper": "A3 landscape",
+      "headersFooters": true,
+      "backgroundGraphics": false,
+      "manualBrowserPrintUsed": true,
+      "observations": [
+        "Seluruh 15 halaman diperiksa. Tahun Perolehan kosong dan kedua identitas bernol awal terbaca di halaman 7 dan 13.",
+        "Keterangan Rusak pada halaman 8–9 dan Uraian Kegiatan pada halaman 10–12 cocok dengan fixture setelah spasi pemenggalan baris diabaikan.",
+        "Uraian Pekerjaan utuh, tetapi salinan identik tercetak di setiap bagian halaman 10–12 saat Uraian Kegiatan dibagi. Header Pembantu Operator dan Operasi/Tidak Operasi/Standby membungkus di tengah kata."
+      ],
+      "outputOrigin": "Print browser",
+      "finding": "T10-PRINT-01"
+    },
+    {
+      "id": "VIEWER_DATA_ALL_PAGINATION_20261120",
+      "role": "Viewer",
+      "view": "ALAT_DATA",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "filter": "2026, November, tanggal kosong, semua wilayah/Jenis/Rincian/Kondisi/Status Operasional, Status Penginput Semua",
+        "dataTimeWIB": "2026-11-20 10:15:46",
+        "reports": 26,
+        "progres": 3,
+        "selesai": 23,
+        "fixtureReports": 20,
+        "screenPages": 2,
+        "printRequestedFromScreenPage": 2,
+        "lastRowLiter": 55
+      },
+      "pdf": "ALAT_DATA_VIEWER_SEMUA_PRINT_20261120.pdf",
+      "sha256": "007296f9d5810d20d122d1257b938a41122632789320b0ebaa11651c649eaf32",
+      "pages": 4,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "visualEvidence": [
+        "bukti-teknis/ALAT_DATA_VIEWER_SEMUA_PRINT_20261120-1.png",
+        "bukti-teknis/ALAT_DATA_VIEWER_SEMUA_PRINT_20261120-2.png",
+        "bukti-teknis/ALAT_DATA_VIEWER_SEMUA_PRINT_20261120-3.png",
+        "bukti-teknis/ALAT_DATA_VIEWER_SEMUA_PRINT_20261120-4.png"
+      ],
+      "paper": "A3 landscape",
+      "headersFooters": true,
+      "backgroundGraphics": false,
+      "manualBrowserPrintUsed": true,
+      "observations": [
+        "Seluruh 26 baris dan 10 kolom tercetak, termasuk baris ke-26 dengan 55,00 Liter. Halaman kedua cetakan hanya berisi satu baris lanjutan."
+      ],
+      "outputOrigin": "Print browser"
+    },
+    {
+      "id": "VIEWER_DATA_PROGRES_NONEMPTY_20261120",
+      "role": "Viewer",
+      "view": "ALAT_DATA",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "filter": "2026, November, tanggal kosong, semua wilayah/Jenis/Rincian/Kondisi/Status Operasional, Status Penginput Progres",
+        "dataTimeWIB": "2026-11-20 10:16:59",
+        "reports": 3,
+        "progres": 3,
+        "selesai": 0,
+        "fixtureReports": 2
+      },
+      "pdf": "ALAT_DATA_VIEWER_PROGRES_PRINT_20261120.pdf",
+      "sha256": "ba6f62faf58b23199edebc8fb73723836333188458c3ca81cd8765183919d8d9",
+      "pages": 1,
+      "pagesVisuallyInspected": [
+        1
+      ],
+      "visualEvidence": [
+        "bukti-teknis/ALAT_DATA_VIEWER_PROGRES_PRINT_20261120-1.png"
+      ],
+      "paper": "A3 landscape",
+      "headersFooters": true,
+      "backgroundGraphics": false,
+      "manualBrowserPrintUsed": true,
+      "observations": [
+        "Satu halaman berisi tiga laporan Progres. Dua laporan fixture tanggal 17 November masing-masing 1,00 JAM dan 5,00 Liter."
+      ],
+      "outputOrigin": "Print browser"
+    },
+    {
+      "id": "VIEWER_BBM_REKAP_YEAR_PAGINATION_20261120",
+      "role": "Viewer",
+      "view": "BBM_REKAP",
+      "result": "PASS_OBSERVED_SAMPLE_ONLY",
+      "baseline": {
+        "filter": "2026, semua bulan/kuartal/wilayah/Jenis, tanggal kosong",
+        "dataTimeWIB": "2026-11-20 10:17:45",
+        "groups": 30,
+        "totalLiter": 346,
+        "screenPages": 2,
+        "printRequestedFromScreenPage": 2,
+        "zeroDates": [
+          "2026-10-23",
+          "2026-10-24"
+        ],
+        "fixtureNovember17Liter": 10
+      },
+      "pdf": "BBM_REKAP_VIEWER_YEAR_PRINT_20261120.pdf",
+      "sha256": "4315fac62c113eee0b830103dfc1ece2b18e006dfa0ba0745fc22a116366d01c",
+      "pages": 3,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3
+      ],
+      "visualEvidence": [
+        "bukti-teknis/BBM_REKAP_VIEWER_YEAR_PRINT_20261120-1.png",
+        "bukti-teknis/BBM_REKAP_VIEWER_YEAR_PRINT_20261120-2.png",
+        "bukti-teknis/BBM_REKAP_VIEWER_YEAR_PRINT_20261120-3.png"
+      ],
+      "paper": "A3 landscape",
+      "headersFooters": true,
+      "backgroundGraphics": false,
+      "manualBrowserPrintUsed": true,
+      "observations": [
+        "Tiga halaman memuat enam kolom dan semua 30 kelompok. Penjumlahan baris dari cetakan menghasilkan 346,00 Liter. Dua kelompok nol tampil. Aset fixture pada 17 November tampil satu kelompok 10,00 Liter."
+      ],
+      "outputOrigin": "Print browser"
+    },
+    {
+      "id": "VIEWER_ALAT_REKAP_LONG_20261120",
+      "role": "Viewer",
+      "view": "ALAT_REKAP",
+      "result": "OBSERVED_LAYOUT_FINDING",
+      "baseline": {
+        "filter": "2026, November, tanggal 2026-11-17, semua wilayah/Jenis/Rincian",
+        "dataTimeWIB": "2026-11-20 10:19:07",
+        "reports": 4,
+        "sourceStatus": "Selesai",
+        "columns": 23
+      },
+      "pdf": "ALAT_REKAP_VIEWER_LONG_PRINT_20261120.pdf",
+      "sha256": "9a418e52661f90083283c72c52509a8b80abaf7b37ce466f6dd0ee04ffabb76a",
+      "pages": 15,
+      "pagesVisuallyInspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "visualEvidence": [
+        "bukti-teknis/ALAT_REKAP_VIEWER_LONG_PRINT_20261120-01.png",
+        "bukti-teknis/ALAT_REKAP_VIEWER_LONG_PRINT_20261120-02.png",
+        "bukti-teknis/ALAT_REKAP_VIEWER_LONG_PRINT_20261120-03.png",
+        "bukti-teknis/ALAT_REKAP_VIEWER_LONG_PRINT_20261120-04.png",
+        "bukti-teknis/ALAT_REKAP_VIEWER_LONG_PRINT_20261120-05.png",
+        "bukti-teknis/ALAT_REKAP_VIEWER_LONG_PRINT_20261120-06.png",
+        "bukti-teknis/ALAT_REKAP_VIEWER_LONG_PRINT_20261120-07.png",
+        "bukti-teknis/ALAT_REKAP_VIEWER_LONG_PRINT_20261120-08.png",
+        "bukti-teknis/ALAT_REKAP_VIEWER_LONG_PRINT_20261120-09.png",
+        "bukti-teknis/ALAT_REKAP_VIEWER_LONG_PRINT_20261120-10.png",
+        "bukti-teknis/ALAT_REKAP_VIEWER_LONG_PRINT_20261120-11.png",
+        "bukti-teknis/ALAT_REKAP_VIEWER_LONG_PRINT_20261120-12.png",
+        "bukti-teknis/ALAT_REKAP_VIEWER_LONG_PRINT_20261120-13.png",
+        "bukti-teknis/ALAT_REKAP_VIEWER_LONG_PRINT_20261120-14.png",
+        "bukti-teknis/ALAT_REKAP_VIEWER_LONG_PRINT_20261120-15.png"
+      ],
+      "paper": "A3 landscape",
+      "headersFooters": true,
+      "backgroundGraphics": false,
+      "manualBrowserPrintUsed": true,
+      "observations": [
+        "Tahun Perolehan kosong serta nomor Mesin dan Rangka bernol awal terbaca di halaman 7 dan 13.",
+        "Teks Keterangan Rusak (halaman 8–9) dan Uraian Kegiatan (halaman 10–12) cocok dengan fixture setelah spasi pemenggalan baris diabaikan.",
+        "Uraian Pekerjaan cocok dengan fixture pada tiap halaman 10, 11, dan 12. Tiga salinan identik tercetak untuk satu laporan. Sebagian judul kolom membungkus di tengah kata."
+      ],
+      "outputOrigin": "Print browser",
+      "finding": "T10-PRINT-01"
+    }
+  ],
+  "basePrintedPagesInspected": 64,
+  "additionalSuccessfulSamples": 13,
+  "auditObservation": {
+    "date": "2026-11-17",
+    "role": "Admin",
+    "logDataTimeWIB": "13:16:07",
+    "dateFilter": "2026-11-17 sampai2026-11-17",
+    "totalEvents": 15,
+    "printEvents": 10,
+    "printTimesWIB": [
+      "13:13:41",
+      "13:11:27",
+      "13:09:03",
+      "10:38:22",
+      "08:09:00",
+      "08:04:58",
+      "08:00:33",
+      "07:46:59",
+      "07:44:22",
+      "07:41:39"
+    ],
+    "activityLabel": "Halaman cetak disiapkan",
+    "module": "PRINT",
+    "result": "Berhasil",
+    "executiveCancelReopenEvent": {
+      "timeWIB": "08:00:33",
+      "target": "EXECUTIVE",
+      "rows": 0,
+      "stage": "HALAMAN_CETAK_DISIAPKAN",
+      "fetchedAt": "2026-11-17T00:59:38.320Z"
+    },
+    "conclusion": "Satu kejadian Executive terlihat untuk permintaan yang dialognya dibatalkan lalu dibuka ulang; tidak ada kejadian tambahan untuk buka ulang dialog browser pada daftar hari ini. Label/detail menyatakan penyiapan, bukan cetak fisik.",
+    "limits": [
+      "Retry melalui tombol Print aplikasi belum diuji",
+      "Audit16November belum diperiksa",
+      "Tidak membuktikan seluruh aturan idempotensi audit"
+    ]
+  },
+  "sourceReadbackEvidence": "READBACK_FINAL.json",
+  "adminAuditObservation20261120": {
+    "role": "Admin",
+    "logDataTimeWIB": "2026-11-20 10:07:52",
+    "dateFilter": "2026-11-20",
+    "totalEvents": 26,
+    "printEventsObserved": [
+      {
+        "timeWIB": "09:57:57",
+        "sample": "ADMIN_DATA_PROGRES_NONEMPTY_20261120"
+      },
+      {
+        "timeWIB": "09:59:15",
+        "sample": "ADMIN_DATA_ALL_PAGINATION_20261120"
+      },
+      {
+        "timeWIB": "10:00:45",
+        "sample": "ADMIN_BBM_REKAP_YEAR_PAGINATION_20261120"
+      },
+      {
+        "timeWIB": "10:01:49",
+        "sample": null,
+        "note": "Dokumen Rekap Alat November tanpa tanggal disiapkan. Pratinjau tidak diperiksa."
+      },
+      {
+        "timeWIB": "10:04:49",
+        "sample": "ADMIN_ALAT_REKAP_LONG_20261120",
+        "target": "ALAT_REKAP",
+        "stage": "HALAMAN_CETAK_DISIAPKAN",
+        "rows": 4,
+        "fetchedAt": "2026-11-20T03:04:29.983Z"
+      }
+    ],
+    "activityLabel": "Halaman cetak disiapkan",
+    "module": "PRINT",
+    "result": "Berhasil",
+    "limits": [
+      "Status cetak fisik tidak dicatat.",
+      "Tidak ada kejadian tambahan yang terlihat ketika dialog Chrome untuk keluaran Rekap Alat bertanggal dibuka ulang.",
+      "Belum menguji ulang permintaan aplikasi dengan filter yang sama."
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "deployed": false,
+  "temporary": [
+    {
+      "name": "Code.gs",
+      "sha256": "2715365a6a330cc63c889a05a62167c9e33687b504f65d4f46e2f75ae8eb8b38"
+    },
+    {
+      "name": "UserApp.html",
+      "sha256": "749737047040a3bc7d7533d70ce68c567f35e0937eb1c4e53dde64b2b7f2cc52"
+    },
+    {
+      "name": "Verification.html",
+      "sha256": "4430521bcabf3395b2dedc8652c3d3b0cd7b69ac865a76ae468c8f674a02c7fb"
+    },
+    {
+      "name": "appsscript.json",
+      "sha256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2"
+    }
+  ],
+  "final": [
+    {
+      "name": "Code.gs",
+      "sha256": "04871c7663c5187385a2833376eaec0e4203cbef1b5ba3f7d505409df1260973"
+    },
+    {
+      "name": "UserApp.html",
+      "sha256": "749737047040a3bc7d7533d70ce68c567f35e0937eb1c4e53dde64b2b7f2cc52"
+    },
+    {
+      "name": "appsscript.json",
+      "sha256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2"
+    }
+  ],
+  "manifestUnchanged": true
+}

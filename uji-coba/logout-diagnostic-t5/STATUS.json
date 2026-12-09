@@ -1,0 +1,40 @@
+{
+  "dateJakarta": "2026-11-07",
+  "causeClassification": "BELUM_TERBUKTI",
+  "historicalErrorReproducedOnGoogle": false,
+  "historicalLogDetailAvailable": false,
+  "applicationBackendChanged": false,
+  "localTests": {
+    "passed": 69,
+    "failed": 0,
+    "logoutSpecificTests": 9,
+    "provider": "tiruan"
+  },
+  "google": {
+    "firstLogout": "PASS",
+    "verifiedActorAndSingleAudit": "PASS",
+    "identicalRetry": "PASS",
+    "alreadyRevokedSession": "PASS",
+    "sameAccountOtherSessionIsolation": "PASS",
+    "adminViewerIsolation": "PASS",
+    "simulatedClientResponseDiscardThenReadOnlyVerification": "PASS",
+    "sameCapabilityRetryAfterDiscard": "PASS",
+    "newTestSessionsRevoked": 4,
+    "pendingAfterCleanup": false,
+    "realNetworkFailureInjected": false,
+    "providerFailuresInjected": false
+  },
+  "finalReadback": {
+    "checkedAtUTC": "2026-11-07T11:59:00.485164+00:00",
+    "sourceMatchesTestedBaseApp": true,
+    "codeSHA256": "73da4421a8a37abf6dc4f17aaf3442ed585fd97ed85d3a4b840e0565c425c205",
+    "diagnosticAndBootstrapAbsent": true,
+    "manifestMatches": true,
+    "webapp": {
+      "executeAs": "USER_DEPLOYING",
+      "access": "MYSELF"
+    }
+  },
+  "riskDecision": "Menunggu keputusan pemilik untuk penutupan Tahap 5; bukan persetujuan Tahap 6",
+  "stage6Started": false
+}

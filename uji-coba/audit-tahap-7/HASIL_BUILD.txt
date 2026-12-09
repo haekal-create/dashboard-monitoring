@@ -1,0 +1,1 @@
+{"stage":8,"files":[{"name":"Code.gs","sha256":"7d66a88abb76ec3fef0702b5d51ac013489e364bbe55178883ac6ff5d3f471f5"},{"name":"UserApp.html","sha256":"fa2868aaf4436f1bfbaf5eaf84f4f2cc5bd1afb1910735e1077f1c2f33dac4a0"},{"name":"appsscript.json","sha256":"3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2"}]}

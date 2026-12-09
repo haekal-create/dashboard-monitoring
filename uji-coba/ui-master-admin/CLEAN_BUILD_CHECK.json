@@ -1,0 +1,13 @@
+{
+  "kind": "GIT_VISIBLE_FILES_CURRENT_WORKTREE_NOT_HEAD",
+  "cleanDirectory": "/var/folders/vf/0ff014zx5p964_sw3b3vttg00000gn/T/apn-clean-candidate-oQqfNg",
+  "copiedFiles": 67,
+  "historicalBuildsCopied": false,
+  "buildPassed": true,
+  "htmlEntryPointPassed": true,
+  "requiredFactoriesPassed": true,
+  "privateManifestPassed": true,
+  "deterministicBuild": true,
+  "masterOutcomeTestsPassed": 3,
+  "codeSHA256": "85beffdd850b66ac9e651f07db58704ea63597b6e043cf596ba743a018e0d758"
+}

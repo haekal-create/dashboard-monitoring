@@ -1,0 +1,78 @@
+{
+  "role": "Viewer",
+  "results": [
+    {
+      "endpoint": "apiReportForEdit",
+      "action": null,
+      "expected": "FORBIDDEN",
+      "actual": "FORBIDDEN",
+      "pass": true
+    },
+    {
+      "endpoint": "apiReportForDelete",
+      "action": null,
+      "expected": "FORBIDDEN",
+      "actual": "FORBIDDEN",
+      "pass": true
+    },
+    {
+      "endpoint": "apiMutateReport",
+      "action": "REPORT_CREATE",
+      "expected": "FORBIDDEN",
+      "actual": "FORBIDDEN",
+      "pass": true
+    },
+    {
+      "endpoint": "apiMutateReport",
+      "action": "REPORT_UPDATE",
+      "expected": "FORBIDDEN",
+      "actual": "FORBIDDEN",
+      "pass": true
+    },
+    {
+      "endpoint": "apiMutateReport",
+      "action": "REPORT_DELETE",
+      "expected": "FORBIDDEN",
+      "actual": "FORBIDDEN",
+      "pass": true
+    },
+    {
+      "endpoint": "apiInputReferences",
+      "action": null,
+      "expected": "FORBIDDEN",
+      "actual": "FORBIDDEN",
+      "pass": true
+    },
+    {
+      "endpoint": "apiMasterRead",
+      "action": null,
+      "expected": "FORBIDDEN",
+      "actual": "FORBIDDEN",
+      "pass": true
+    },
+    {
+      "endpoint": "apiMasterMutate",
+      "action": "ASSET_CORRECT",
+      "expected": "FORBIDDEN",
+      "actual": "FORBIDDEN",
+      "pass": true
+    },
+    {
+      "endpoint": "apiAccessSettings",
+      "action": null,
+      "expected": "FORBIDDEN",
+      "actual": "FORBIDDEN",
+      "pass": true
+    },
+    {
+      "endpoint": "apiLogLoad",
+      "action": null,
+      "expected": "FORBIDDEN",
+      "actual": "FORBIDDEN",
+      "pass": true
+    },
+    {
+      "logoutConfirmed": true
+    }
+  ]
+}

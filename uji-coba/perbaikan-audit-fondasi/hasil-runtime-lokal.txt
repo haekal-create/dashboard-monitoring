@@ -1,0 +1,12 @@
+✔ Instrument owner/environment guard precedes provider access; sanitized errors only (99.129833ms)
+✔ Diagnostic rejects arbitrary actions/fields and cannot write database (88.932042ms)
+✔ Client reset then suite exercises all four audit regressions through production services locally (813.835209ms)
+✔ Builder points to corrected bundle; final app contains no temporary diagnostic (2.243458ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1128.614792

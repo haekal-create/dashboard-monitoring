@@ -1,0 +1,11 @@
+✔ Master before callback exception reports UNKNOWN; same-request verification commits once (130.993583ms)
+✔ Master after committed callback exception reports UNKNOWN; same-request verification commits once (124.983833ms)
+✔ Definite Master validation rejection remains NOT_COMMITTED and data unchanged (122.498708ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 473.098584

@@ -1,0 +1,50 @@
+{
+  "atUTC": "2026-11-11T15:59:47.213Z",
+  "candidate": "WORKTREE_NOT_COMMITTED",
+  "googleInstalled": false,
+  "googleTested": false,
+  "build": [
+    {
+      "name": "Code.gs",
+      "sha256": "85beffdd850b66ac9e651f07db58704ea63597b6e043cf596ba743a018e0d758"
+    },
+    {
+      "name": "UserApp.html",
+      "sha256": "749737047040a3bc7d7533d70ce68c567f35e0937eb1c4e53dde64b2b7f2cc52"
+    },
+    {
+      "name": "appsscript.json",
+      "sha256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2"
+    }
+  ],
+  "sources": [
+    {
+      "path": "src/client/master-app.js",
+      "sha256": "59791790a20b76e33f45ba40dd60d9342941c6802ff28640ebda14a8c2d68a10"
+    },
+    {
+      "path": "src/client/google-adapter.js",
+      "sha256": "94f3e1fe91fb2de338ac29757374cf4f2a3f2762001aab7f37fba6122e18c6df"
+    },
+    {
+      "path": "src/client/monitoring-app.js",
+      "sha256": "760be25139abfdbca843f9bab724a61040e6dc19f45fee30db52804420b66e3d"
+    },
+    {
+      "path": "src/client/monitoring.css",
+      "sha256": "c11a7e6f19e1f488e102033eb774168a94cc906b769b2e519a5c490d4e698776"
+    },
+    {
+      "path": "tools/build-stage8.cjs",
+      "sha256": "cda574b479c9bda400285f03ebd113e6212a29b909a93063cc708ddcb77deb2f"
+    },
+    {
+      "path": "tools/build.cjs",
+      "sha256": "be7eaa98c6a2536d8f580d6a8a0c54e6146380887c222ac30be85b1db1e21c85"
+    }
+  ],
+  "browserGroups": 26,
+  "backendTests": 82,
+  "cleanBuildMatches": true,
+  "regressionBrowserGroups": 18
+}

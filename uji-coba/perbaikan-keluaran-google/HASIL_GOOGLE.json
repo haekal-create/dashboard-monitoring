@@ -1,0 +1,61 @@
+{
+  "status": "FINAL_INSTALLED_GOOGLE_RETEST_PASSED_SUBSET",
+  "roles": {
+    "Admin": {
+      "passed": 6,
+      "total": 6,
+      "logoutConfirmed": true,
+      "evidence": "ADMIN_ENDPOINTS_GOOGLE_RETEST.json"
+    },
+    "Viewer": {
+      "passed": 10,
+      "total": 10,
+      "logoutConfirmed": true,
+      "evidence": "VIEWER_ENDPOINTS_GOOGLE.json"
+    },
+    "User Kebun": {
+      "passed": 7,
+      "total": 7,
+      "logoutConfirmed": true,
+      "evidence": "USER_ENDPOINTS_GOOGLE.json"
+    }
+  },
+  "pdf": {
+    "status": "PASS_EXECUTIVE_ADMIN_SAMPLE",
+    "file": "EXECUTIVE_GOOGLE_FIXED.pdf",
+    "pages": 5,
+    "totalLiter": 55,
+    "machineAssets": 3,
+    "goodReports": 1,
+    "bothChartsVisible": true,
+    "tableBackgroundVisible": true
+  },
+  "crossKebun": {
+    "status": "PASS_K2_ISOLATION_GOOGLE",
+    "passed": 15,
+    "total": 15,
+    "monitoringCountK2": 0,
+    "rekapCountK2": 0,
+    "k1AssetReferenceCount": 0,
+    "logoutConfirmed": true,
+    "evidence": "../isolasi-kebun-google/HASIL_UJI_K2.json",
+    "postTestK1VisualReadback": "NOT_PERFORMED",
+    "mutationRiskControl": "Direct foreign-record mutations had no valid payload/confirmation and returned NOT_FOUND"
+  },
+  "print": {
+    "prepared": true,
+    "visualPreviewVerified": false,
+    "physicalPrintVerified": false,
+    "limitation": "Browser blob observation restricted; manual preview required"
+  },
+  "pendingEvidence": "STATUS_GOOGLE_FINAL_CHECK.json",
+  "diagnosticsRemoved": true,
+  "finalEvidence": "FINAL_GOOGLE.json",
+  "uatReady": false,
+  "remaining": [
+    "Manual Google Print preview",
+    "Optional Admin visual readback of K1 after the negative isolation probes",
+    "Viewer PDF retest and full page/format matrix",
+    "Capacity/concurrency and participant UAT"
+  ]
+}

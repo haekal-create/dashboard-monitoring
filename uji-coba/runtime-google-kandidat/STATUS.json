@@ -1,0 +1,208 @@
+{
+  "atUTC": "2026-11-11T16:11:49.943Z",
+  "status": "FINAL_PDF_FIXED_ROLE_NEGATIVES_PASSED_PRINT_MANUAL_PENDING",
+  "environment": "T5_TEST_DUMMY",
+  "candidateReference": "../persiapan-pasang-t5/pemasangan/HASIL_PEMASANGAN.json",
+  "initial": {
+    "portalVisible": true,
+    "loginOptionsLoaded": true,
+    "adminLoginFormPrepared": true,
+    "authenticatedSessionVerified": true
+  },
+  "cases": [
+    {
+      "id": "G-01",
+      "action": "Login Admin dan enam halaman monitoring",
+      "expected": "Memuat data/angka dari server tanpa error",
+      "status": "LULUS_SUBSET",
+      "actual": "Login Admin berhasil; enam halaman monitoring terbaca. Data/Rekap kosong pada filter yang diamati, Executive/Dashboard Alat menunjukkan 2 aset MESIN; BBM 0,00 Liter. Belum oracle laporan nonnol.",
+      "evidence": []
+    },
+    {
+      "id": "G-02",
+      "action": "Master CRO/Regional/Kebun baca",
+      "expected": "Konteks/status aman, tanpa rahasia",
+      "status": "LULUS_BACA_SUBSET",
+      "actual": "Tab Kebun menampilkan DUMMY-T5-K1, Kebun T5 DUMMY, Regional Sumut/CRO1; Wilayah Aktif, Akses Aktif. Tidak mengubah identitas/akses existing.",
+      "evidence": []
+    },
+    {
+      "id": "G-03",
+      "action": "Tambah Rincian dummy dan Ubah Warna",
+      "expected": "Satu entri, urutan sesuai Jenis, perubahan terlihat setelah muat ulang",
+      "status": "LULUS",
+      "actual": "Tambah Rincian MESIN UJI GOOGLE 20261111 berhasil, jumlah24→25, urutan kelompok MESIN benar. Ubah Warna #527A8A→#123ABC terbaca setelah muat ulang.",
+      "evidence": [
+        "master-rincian-created.png"
+      ]
+    },
+    {
+      "id": "G-04",
+      "action": "Tambah/koreksi aset dummy",
+      "expected": "Type/Berlaku Mulai tersimpan, jumlah aset sesuai tanggal",
+      "status": "LULUS_TAMBAH",
+      "actual": "Aset dummy berhasil ditambah pada DUMMY-T5-K1 dan Rincian run; terbaca1 master dan1 aset posisi11Nov. Koreksi belum diuji.",
+      "evidence": []
+    },
+    {
+      "id": "G-05",
+      "action": "Jadwal Hapus dan pembatalan",
+      "expected": "Penanda tanggal benar, batal pada ID yang sama",
+      "status": "LULUS_SUBSET",
+      "actual": "Jadwal13Nov2026 berhasil ditetapkan, penanda tampil; pembatalan berhasil, penanda hilang, 1 master/1 aset tetap. Ubah tanggal pengganti belum diuji.",
+      "evidence": [
+        "aset-jadwal.png",
+        "aset-jadwal-dibatalkan.png"
+      ]
+    },
+    {
+      "id": "G-06",
+      "action": "Login User Kebun dummy",
+      "expected": "Akses terikat Kebun dan menu User",
+      "status": "LULUS",
+      "actual": "User login pada Kebun T5 DUMMY/Regional Sumut; Kebun readonly, Type dari master baru, tanpa menu Master/ekspor.",
+      "evidence": []
+    },
+    {
+      "id": "G-07",
+      "action": "Simpan Progres/Selesai dan baca ulang",
+      "expected": "Nilai Meter 1,25 × faktor 2,40 = estimasi 3,00 Liter",
+      "status": "LULUS",
+      "actual": "Progres→Selesai pada RecordID sama,1 baris User/Admin. BBM Google menunjukkan3,00Liter dari1 laporan Selesai; Rincian baru3,00.",
+      "evidence": [
+        "user-selesai.png"
+      ]
+    },
+    {
+      "id": "G-08",
+      "action": "Edit laporan dummy buatan run ini",
+      "expected": "Meter 2,00 × faktor 2,40 = 4,80 Liter, Record ID tetap",
+      "status": "LULUS",
+      "actual": "Meter2,00×faktor2,40=4,80Liter terbaca di RekapUser dan DashboardBBM Admin. RecordID493142b3-21a7-48dc-b544-fcfe1231efce tetap,1laporan, submit hari/bulan1.",
+      "evidence": [
+        "user-rekap-480.png",
+        "admin-bbm-480.png"
+      ]
+    },
+    {
+      "id": "G-09",
+      "action": "Hak akses peran",
+      "expected": "Admin/Viewer baca laporan, User tidak memiliki ekspor/Master, isolasi Kebun",
+      "status": "LULUS_UI_SUBSET",
+      "actual": "User Kebun terkunci pada sesinya, tanpa Master/ekspor; Admin hanya Detail laporan. Viewer login terverifikasi, tanpa menu Master/Log/Pengaturan dan tanpa edit/hapus laporan; Detail baca-saja memuat 29 kolom dan ID run yang sama, Selesai, meter2,00×2,40=4,80. Penolakan endpoint langsung dan lintas Kebun belum diuji Google. Google direct negative endpoint probes now passed Admin6/Viewer10/User7 FORBIDDEN. Cross-Kebun Google remains untested.",
+      "evidence": [
+        "viewer-detail-480.png",
+        "viewer-rekap-480.png"
+      ]
+    },
+    {
+      "id": "G-10",
+      "action": "Excel/PDF/Print Admin/Viewer",
+      "expected": "Seluruh hasil filter, konteks/angka benar, file dapat dibuka",
+      "status": "LULUS_SUBSET_DENGAN_TEMUAN",
+      "actual": "Admin Executive XLSX valid; PDF5 halaman terender tetapi batang MESIN3 tidak terlihat (GOOGLE-PDF-01). Admin dan Viewer RekapBBM November berhasil mengekspor XLSX/PDF dengan satu laporan4,80Liter. XLSX Viewer ZIP/XML valid: tanggal numeric46337, nilai numeric4.8, Type run sesuai; PDF Viewer1halaman dirender dan diperiksa visual. Print Admin disiapkan, visual blob dibatasi kebijakan browser. Print Viewer, semua kombinasi halaman/format dan pembukaan XLSX native belum diuji. New Executive Admin Google PDF5pages passed: both nonzero bars and table backgrounds visible, BBM55/assets3/good1. Print prepared; manual preview remains unverified.",
+      "evidence": [
+        "EXECUTIVE_GOOGLE.xlsx",
+        "EXECUTIVE_GOOGLE.pdf",
+        "pdf-google-1.png",
+        "pdf-google-2.png",
+        "pdf-google-3.png",
+        "pdf-google-4.png",
+        "pdf-google-5.png",
+        "BBM_REKAP_GOOGLE_480.xlsx",
+        "XLSX_BBM_CHECK.json",
+        "BBM_REKAP_GOOGLE_480.pdf",
+        "pdf-bbm-480-1.png",
+        "BBM_REKAP_VIEWER_480.xlsx",
+        "BBM_REKAP_VIEWER_480.pdf",
+        "pdf-viewer-480-1.png"
+      ]
+    },
+    {
+      "id": "G-11",
+      "action": "Hapus laporan dummy buatan run ini",
+      "expected": "Laporan hilang, master tetap; bukan menghapus data existing",
+      "status": "LULUS",
+      "actual": "User menghapus hanya laporan dummy GNS-GOOGLE-20261111-01 tanggal11Nov melalui konfirmasi. Monitoring kosong; RekapBBM November0,00Liter/0kelompok; aset MESIN tetap3. Audit12Nov05:17:18 menampilkan satu Hapus laporan Berhasil.",
+      "evidence": [
+        "user-after-delete.png",
+        "admin-bbm-after-delete.png",
+        "admin-assets-after-delete.png",
+        "audit-delete.png"
+      ]
+    },
+    {
+      "id": "G-12",
+      "action": "Logout/cleanup dan audit",
+      "expected": "Sesi run dicabut, jejak aksi sesuai hasil, pending diverifikasi",
+      "status": "LULUS_LOGOUT_UI_AUDIT_SUBSET_PENDING_BELUM",
+      "actual": "Audit12Nov menunjukkan Login Viewer, Excel/PDF Viewer, Logout Viewer, login ulang Admin/User, satu Hapus laporan dan Logout User, semuanya Berhasil (8kejadian). Ditambah8kejadian11Nov yang diperiksa sebelumnya. Logout User05:18:05 teramati di audit; User dan Admin kembali ke login dengan pesan Anda telah keluar. Audit logout Admin terakhir tidak dibaca kembali; seluruh sesi server tidak dienumerasi, pending belum diverifikasi. Laporan run dihapus, Master dummy dipertahankan.",
+      "evidence": [
+        "audit-admin.png",
+        "audit-delete.png",
+        "audit-user-logout.png",
+        "admin-logout-final.png"
+      ]
+    }
+  ],
+  "googleMutationsByAgent": 19,
+  "pendingCommit": false,
+  "uatReady": false,
+  "observedAtUTC": "2026-11-11T22:19:29.352958+00:00",
+  "fixtures": {
+    "rincian": "MESIN UJI GOOGLE 20261111",
+    "kind": "MESIN",
+    "initialColor": "#527A8A",
+    "kebun": "DUMMY-T5-K1",
+    "regionalName": "Regional Sumut",
+    "color": "#123ABC",
+    "type": "GNS-GOOGLE-20261111-01",
+    "start": "2026-11-11",
+    "recordId": "493142b3-21a7-48dc-b544-fcfe1231efce",
+    "reportDeleted": true,
+    "masterRetained": true
+  },
+  "findings": [
+    {
+      "id": "GOOGLE-PDF-01",
+      "status": "CLOSED_GOOGLE_EXECUTIVE_ADMIN_SAMPLE",
+      "actual": "PDF Executive halaman4 menampilkan MESIN3 aset sebagai teks tetapi batang grafik tidak terlihat pada render. Header tabel juga kehilangan latar warna.",
+      "suspectedCause": "Background CSS pada konversi PDF; belum dibuktikan",
+      "next": "Perbaiki rendering warna/batang lalu uji ulang PDF Google sebelum menyatakan keluaran penuh lulus.",
+      "localFix": "SVG rect + print color adjustment; reproduced and passed locally. Google retest pending approval.",
+      "evidencePackage": "../perbaikan-keluaran-google/README.md",
+      "resolution": "SVG bars and exact print colors; Google PDF5pages visibly verified: assets3, good1, BBM55.00. Other formats/roles retain their own test scope."
+    }
+  ],
+  "auditEventsObserved": 16,
+  "applicationSessionsObserved": 5,
+  "print": {
+    "prepared": true,
+    "visualVerification": "BLOCKED_BROWSER_URL_POLICY_BLOB",
+    "physicalPrint": false
+  },
+  "viewer": {
+    "executiveBBMLiters": "4.80",
+    "currentMachineAssets": 3,
+    "reportCount": 1,
+    "detailBusinessFields": 29,
+    "readOnlyUI": true,
+    "logoutUIConfirmed": true,
+    "initialDateFilter": "2026-11-12",
+    "testReportDate": "2026-11-11",
+    "excelNumericValue": 4.8,
+    "pdfVisualChecked": true
+  },
+  "cleanup": {
+    "reportDeleted": true,
+    "bbmNovemberAfterDelete": "0.00",
+    "currentMachineAssetsAfterDelete": 3,
+    "viewerLogoutUIConfirmed": true,
+    "userLogoutUIConfirmed": true,
+    "adminLogoutUIConfirmed": true,
+    "allServerSessionsEnumerated": false,
+    "pendingVerified": false
+  },
+  "pendingEvidence": "../perbaikan-keluaran-google/STATUS_GOOGLE_BEFORE.json",
+  "latestEvidence": "../perbaikan-keluaran-google/HASIL_GOOGLE.json"
+}

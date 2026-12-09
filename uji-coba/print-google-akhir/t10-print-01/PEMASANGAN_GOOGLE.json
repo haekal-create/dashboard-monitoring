@@ -1,0 +1,97 @@
+{
+  "target": "T5 /dev TEST_DUMMY",
+  "finding": "T10-PRINT-01",
+  "verifiedAtWIB": "2026-11-20T10:56:22+07:00",
+  "files": [
+    {
+      "name": "Code.gs",
+      "before": "04871c7663c5187385a2833376eaec0e4203cbef1b5ba3f7d505409df1260973",
+      "expected": "28f672fef888fad2e052b6024821aaa232b2fb9205a9e35cc86877187e89a996",
+      "actual": "28f672fef888fad2e052b6024821aaa232b2fb9205a9e35cc86877187e89a996",
+      "match": true,
+      "changed": true
+    },
+    {
+      "name": "UserApp.html",
+      "before": "749737047040a3bc7d7533d70ce68c567f35e0937eb1c4e53dde64b2b7f2cc52",
+      "expected": "749737047040a3bc7d7533d70ce68c567f35e0937eb1c4e53dde64b2b7f2cc52",
+      "actual": "749737047040a3bc7d7533d70ce68c567f35e0937eb1c4e53dde64b2b7f2cc52",
+      "match": true,
+      "changed": false
+    },
+    {
+      "name": "appsscript.json",
+      "before": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2",
+      "expected": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2",
+      "actual": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2",
+      "match": true,
+      "changed": false
+    }
+  ],
+  "sourceReadbackMatched": true,
+  "newDeploymentCreated": false,
+  "pendingCommitVerified": false,
+  "runtimeRetest": "PASS_TARGETED_PRINT_ADMIN_VIEWER",
+  "printEvidence": [
+    {
+      "role": "Admin",
+      "view": "ALAT_REKAP",
+      "filter": "November 2026, semua wilayah/Jenis/Rincian, tanggal kosong",
+      "resultTimeWIB": "10:57:36",
+      "rows": 23,
+      "pagesInBrowserPDF": 72,
+      "fixturePagesVisuallyInspected": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "fixtureDate": "2026-11-17",
+      "workDescriptionOccurrences": 1,
+      "workActivityParts": 3,
+      "damageDescriptionParts": 2,
+      "allNarrativesMatchedIgnoringWrappingWhitespace": true,
+      "file": "REKAP_ADMIN_T5_SESUDAH.pdf",
+      "sha256": "b4948e37d212c97445c067d2cab33214a822b9f3fd9f37a995f970221cc46836"
+    },
+    {
+      "role": "Viewer",
+      "view": "ALAT_REKAP",
+      "filter": "November 2026, semua wilayah/Jenis/Rincian, tanggal kosong",
+      "resultTimeWIB": "11:01:15",
+      "rows": 23,
+      "pagesInBrowserPDF": 72,
+      "fixturePagesVisuallyInspected": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "fixtureDate": "2026-11-17",
+      "workDescriptionOccurrences": 1,
+      "workActivityParts": 3,
+      "damageDescriptionParts": 2,
+      "allNarrativesMatchedIgnoringWrappingWhitespace": true,
+      "file": "REKAP_VIEWER_T5_SESUDAH.pdf",
+      "sha256": "61fdc384ec19bfcddab5308cb48f67f2310fe90c34291b5aa126c2f7d2a98a35"
+    }
+  ],
+  "printAudit": {
+    "logReadTimeWIB": "11:02:13",
+    "adminNewRequestsAtWIB": [
+      "10:59:06",
+      "11:00:08"
+    ],
+    "adminRequestsUsedSameResult": true,
+    "viewerRequestAtWIB": "11:01:22",
+    "target": "ALAT_REKAP",
+    "rows": 23,
+    "label": "Halaman cetak disiapkan",
+    "stage": "HALAMAN_CETAK_DISIAPKAN",
+    "sameRequestIdReplayInGoogleTested": false
+  }
+}

@@ -1,0 +1,27 @@
+[
+  [
+    "Rekap BBM — DATA DUMMY"
+  ],
+  [
+    "CRO = Semua; Tanggal operasional = Semua; Bulan = 11; Kuartal = Semua; Tahun = 2026; Regional = Semua; Jenis Alat = Semua; Kebun = Semua"
+  ],
+  [
+    "Laporan Selesai; Waktu hasil 2026-11-11 23:34:45 WIB; Liter = Estimasi Kebutuhan BBM"
+  ],
+  [
+    "Tanggal Input",
+    "Nama Kebun",
+    "Rincian Alat",
+    "Jenis Alat",
+    "Type Unit",
+    "Total Pemakaian BBM"
+  ],
+  [
+    "46337",
+    "Kebun T5 DUMMY",
+    "MESIN UJI GOOGLE 20261111",
+    "MESIN",
+    "GNS-GOOGLE-20261111-01",
+    "4.8"
+  ]
+]

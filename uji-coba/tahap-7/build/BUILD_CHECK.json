@@ -1,0 +1,17 @@
+{
+  "stage": 7,
+  "files": [
+    {
+      "name": "Code.gs",
+      "sha256": "62df548d4c1549fd6b0ed980e35513cb8e9923a558d2c3708b14ffe0d435c771"
+    },
+    {
+      "name": "UserApp.html",
+      "sha256": "d18201cf287390d7d6932bff1b4a3585f686393e313f151426f3c8e74cb81f80"
+    },
+    {
+      "name": "appsscript.json",
+      "sha256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2"
+    }
+  ]
+}

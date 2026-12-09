@@ -1,0 +1,12 @@
+{"mode":"volume","count":100,"status":"PASS_LOCAL","p95ms":3.489,"maxMs":4.137,"peakRssMiB":79.41}
+{"mode":"volume","count":1000,"status":"PASS_LOCAL","p95ms":56.391,"maxMs":58.544,"peakRssMiB":158.16}
+{"mode":"volume","count":10000,"status":"STOP_TIMEOUT"}
+{"mode":"export","count":100,"status":"PASS_LOCAL","p95ms":52.945,"maxMs":52.945,"peakRssMiB":83.25}
+{"mode":"export","count":200,"status":"PASS_LOCAL","p95ms":34.91,"maxMs":34.91,"peakRssMiB":89.5}
+{"mode":"export","count":201,"status":"PASS_LOCAL","p95ms":35.741,"maxMs":35.741,"peakRssMiB":76.7}
+{"mode":"export","count":1000,"status":"PASS_LOCAL","p95ms":51.96,"maxMs":51.96,"peakRssMiB":94.91}
+{"mode":"export","count":1001,"status":"PASS_LOCAL","p95ms":11.201,"maxMs":11.201,"peakRssMiB":84.45}
+{"mode":"sessions","count":1,"status":"PASS_LOCAL","p95ms":56.108,"maxMs":56.108,"peakRssMiB":63.97}
+{"mode":"sessions","count":5,"status":"PASS_LOCAL","p95ms":71.685,"maxMs":71.685,"peakRssMiB":75.88}
+{"mode":"sessions","count":10,"status":"PASS_LOCAL","p95ms":60.101,"maxMs":61.731,"peakRssMiB":81.66}
+{"mode":"sessions","count":25,"status":"PASS_LOCAL","p95ms":62.417,"maxMs":62.709,"peakRssMiB":123.64}

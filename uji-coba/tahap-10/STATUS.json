@@ -1,0 +1,111 @@
+{
+  "date": "2026-11-10",
+  "stage": 10,
+  "status": "T5_TESTING_CLOSED_OPERATIONAL_GATE_OPEN",
+  "ownerRequestedPreparation": true,
+  "documentationPrepared": true,
+  "participantsConfirmed": true,
+  "rolesConfirmed": true,
+  "schedule": null,
+  "facilitator": null,
+  "candidateBuildReference": "../tahap-9/build/BUILD_CHECK.json",
+  "sessionsExecuted": 3,
+  "participantCasesExecuted": null,
+  "participantFindings": null,
+  "productFixesThisStage": 0,
+  "previousStageEvidence": {
+    "stage9RegressionPassed": 134,
+    "stage9BrowserGroupsPassed": 27,
+    "reexecutedThisStage": false,
+    "countsAreNotUATResults": true
+  },
+  "prerequisites": {
+    "stage9Closed": false,
+    "adminMasterUiAvailable": true,
+    "googleRuntimeCandidateVerified": false,
+    "capacityForOperationalUseVerified": false,
+    "adminMasterUiEvidence": "Tiga menu Master diamati di T5 pada sesi Admin 30 November; pengujian peserta dilaporkan pemilik"
+  },
+  "google": {
+    "browserControl": "HOST_UNAVAILABLE_NATIVE_CHROME_INTERMITTENT",
+    "sourceInstalledThisStage": true,
+    "mutationsThisStage": 0,
+    "newSessionsThisStage": 0,
+    "newResourcesThisStage": 0,
+    "currentSourceVerified": true,
+    "privateAccessVerifiedThisStage": false,
+    "pendingCommit": false,
+    "sourceVerificationDateWIB": "2026-11-24",
+    "sourceSHA256": "65f65b065a55d12d60987c89f3dfe990f1353891b2c1ae21662c9bf3add280a6",
+    "sourceVerificationEvidence": "../tahap-9/kandidat-efisiensi-lokal/HASIL_PEMASANGAN.json",
+    "partialRuntimeSmokeVerified": [
+      "ADMIN_EXECUTIVE",
+      "ADMIN_ALAT_DATA",
+      "VIEWER_EXECUTIVE",
+      "VIEWER_ALAT_DATA",
+      "ADMIN_VIEWER_ALAT_DATA_PAGE_2"
+    ],
+    "fullRuntimeAcceptanceVerified": false,
+    "pendingCommitEvidence": "OWNER_REPORTED_PRIVATE_SCRIPT_PROPERTIES_CHECK",
+    "pendingCommitConfirmationRecordedAtWIB": "2026-11-24T14:48:15+07:00",
+    "latestLocalReadbackComparisonDateWIB": "2026-11-30"
+  },
+  "uatReady": null,
+  "operationalReady": false,
+  "operationalDeploymentApproved": false,
+  "operationalDeploymentPerformed": false,
+  "stage10Closed": false,
+  "historicalPreparationSnapshot": {
+    "date": "2026-11-10",
+    "status": "PREPARATION_ONLY_UAT_NOT_RUN",
+    "sessionsExecuted": 0,
+    "participantCasesExecuted": 0,
+    "prerequisites": {
+      "stage9Closed": false,
+      "adminMasterUiAvailable": true,
+      "googleRuntimeCandidateVerified": false,
+      "capacityForOperationalUseVerified": false,
+      "adminMasterUiEvidence": "Menu Master diamati pada sesi Admin; pengujian peserta dilaporkan pemilik"
+    },
+    "google": {
+      "browserControl": "NATIVE_CHROME_INTERMITTENT_TIMEOUT",
+      "sourceInstalledThisStage": false,
+      "mutationsThisStage": 0,
+      "newSessionsThisStage": 0,
+      "newResourcesThisStage": 0,
+      "currentSourceVerified": false,
+      "privateAccessVerifiedThisStage": false,
+      "pendingCommit": null
+    }
+  },
+  "lastUpdated": "2026-12-08",
+  "sessionEvidenceLevel": "OWNER_REPORTED",
+  "participantCaseResultsComplete": false,
+  "reportedParticipantIssues": 0,
+  "acceptance": {
+    "decision": "DITERIMA_DAN_PENGUJIAN_T5_DITUTUP",
+    "source": "Pemilik menyampaikan persetujuan dirinya dan mentor",
+    "statement": "oke saya ingin pastikan ini dengan persetujuan mentor dan saya bahwa semua uji kita anggap selesai",
+    "record": "KONFIRMASI_SESI_PESERTA.json",
+    "technicalFollowupOpen": false,
+    "deferredEvidence": [
+      "Uji 10 dan 25 sesi",
+      "Uji volume Google dan beban campuran",
+      "Variasi keluaran dan bukti per tugas yang belum tercatat"
+    ]
+  },
+  "uatAcceptanceRecorded": true,
+  "latestLocalRegression": {
+    "dateWIB": "2026-11-30",
+    "passed": 135,
+    "failed": 0
+  },
+  "previousAcceptance": {
+    "decision": "DITERIMA_BERSYARAT",
+    "source": "Pernyataan eksplisit pemilik dalam percakapan",
+    "statement": "Saya menerima hasil UAT secara bersyarat untuk cakupan yang telah diuji, dengan pengujian teknis tersisa tetap ditindaklanjuti",
+    "record": "KONFIRMASI_SESI_PESERTA.json",
+    "technicalFollowupOpen": true
+  },
+  "testingClosed": true
+}

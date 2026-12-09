@@ -1,0 +1,63 @@
+{
+  "atUTC": "2026-11-11T16:09:32.798Z",
+  "ownerApprovedInConversation": true,
+  "projectId": "1rfa2YHWkuXAzzs-PnrzEpxmBTjpv6zJzEvCfOcVkLI1zuQAhheoFU_Gq",
+  "preflightSourceUnchanged": true,
+  "firstPush": {
+    "success": false,
+    "error": "ParseError: Unexpected token ILLEGAL line:1557 Code.gs",
+    "sourceUnchangedAfterFailure": true
+  },
+  "compatibilityFix": {
+    "files": [
+      "src/server/ReportValidation.gs",
+      "src/server/Monitoring.gs"
+    ],
+    "change": "BigInt numeric literals replaced by equivalent BigInt(integer) calls",
+    "businessRulesChanged": false,
+    "localRegressionPassed": 82,
+    "localRegressionFailed": 0
+  },
+  "installation": {
+    "pushSucceeded": true,
+    "files": [
+      {
+        "name": "Code.gs",
+        "sha256": "82c0619e39ada5db285cd869fe48da38b7eb040af464efb0d6a37459b6012935"
+      },
+      {
+        "name": "UserApp.html",
+        "sha256": "749737047040a3bc7d7533d70ce68c567f35e0937eb1c4e53dde64b2b7f2cc52"
+      },
+      {
+        "name": "appsscript.json",
+        "sha256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2"
+      }
+    ],
+    "allReadbackBytesMatch": true,
+    "manifestPrivate": true,
+    "scopesUnchanged": true,
+    "newDeployment": false,
+    "newResources": false
+  },
+  "page": {
+    "url": "https://script.google.com/macros/s/AKfycbxaTvZSTa5LH5sRaQM0G1mNvwbz2GjU9JMAYvL9JcHp/dev",
+    "title": "APN — Monitoring Kebun",
+    "loginPortalVisible": true,
+    "dummyBannerVisible": true,
+    "regionalOptionsFromServerVisible": true,
+    "legacyFoundationPageReplaced": true
+  },
+  "runtime": {
+    "login": "NOT_RUN",
+    "masterMutation": "NOT_RUN",
+    "reportStorage": "NOT_RUN",
+    "rbac": "NOT_RUN",
+    "exports": "NOT_RUN",
+    "databaseBindingPrivatelyReverified": false,
+    "pendingCommit": null,
+    "newApplicationSessions": 0,
+    "databaseWritesByAgent": 0
+  },
+  "uatReady": false
+}

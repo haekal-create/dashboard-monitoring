@@ -1,0 +1,70 @@
+{
+  "count": 200,
+  "mode": "export",
+  "status": "COMPLETED",
+  "stages": [
+    "XLSX START",
+    "XLSX END",
+    "PRINT START",
+    "PRINT END",
+    "PDF START",
+    "PDF END"
+  ],
+  "result": {
+    "mode": "export",
+    "count": 200,
+    "status": "PASS_LOCAL",
+    "samples": [
+      {
+        "label": "XLSX",
+        "ms": 34.906
+      },
+      {
+        "label": "PRINT",
+        "ms": 7.201
+      },
+      {
+        "label": "PDF",
+        "ms": 6.293
+      }
+    ],
+    "p50ms": 7.201,
+    "p95ms": 34.906,
+    "maxMs": 34.906,
+    "peakRssMiB": 87.58,
+    "reads": 27,
+    "readRows": 2402,
+    "batches": 3,
+    "totalLockHeldMs": 20.896,
+    "lockWaitMeasured": false,
+    "googleQuotasMeasured": false,
+    "checks": [
+      {
+        "format": "XLSX",
+        "rows": 200,
+        "bytes": 10167,
+        "chunks": 1,
+        "checksumVerified": true,
+        "pdfProvider": null
+      },
+      {
+        "format": "PRINT",
+        "rows": 200,
+        "bytes": 186884,
+        "chunks": 6,
+        "checksumVerified": true,
+        "pdfProvider": null
+      },
+      {
+        "format": "PDF",
+        "rows": 200,
+        "bytes": 186900,
+        "chunks": 6,
+        "checksumVerified": true,
+        "pdfProvider": "STUB_CONTRACT_ONLY_NOT_VALID_PDF"
+      }
+    ],
+    "pendingCommit": false,
+    "provider": "IN_MEMORY_SYNTHETIC_SHEETS_REAL_SERVICES"
+  }
+}

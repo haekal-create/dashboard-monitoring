@@ -35,6 +35,9 @@ function Masters_(p, repo, c, auth) {
         reports.forEach(r => { const rel = U_.one(rels, 'RECORD_ID', r['RECORD ID']), a = U_.one(db.MASTER_ALAT_KEBUN, 'ID_MASTER_ALAT', rel.ID_MASTER_ALAT); U_.one(metas, 'RECORD_ID', r['RECORD ID']); U_.assert(a.KODE_KEBUN === r['KODE KEBUN'] && a.RINCIAN === r.RINCIAN && Number.isInteger(r.TANGGAL), 'INTEGRITY_ERROR'); });
         return reports.filter(r => U_.one(rels, 'RECORD_ID', r['RECORD ID']).ID_MASTER_ALAT === asset.ID_MASTER_ALAT);
     }
+    function assetAudit(row) {
+        return { id: row.ID_MASTER_ALAT, kebun: row.KODE_KEBUN, rincian: row.RINCIAN, type: row.TYPE_UNIT, start: U_.date(row.BERLAKU_MULAI), end: row.TANGGAL_PENGHAPUSAN === null ? null : U_.date(row.TANGGAL_PENGHAPUSAN) };
+    }
     function apply(db, e, ctx, prepared) {
         validate(e);
         const v = e.payload, act = e.action;
@@ -154,6 +157,7 @@ function Masters_(p, repo, c, auth) {
                 row = existing(db, table, key, e.targetId, e);
                 U_.assert(row.TANGGAL_PENGHAPUSAN === null || today < row.TANGGAL_PENGHAPUSAN, 'ASSET_DELETE_EFFECTIVE');
             }
+            const before = act === 'ASSET_CREATE' ? null : assetAudit(row);
             if (act === 'ASSET_CREATE' || act === 'ASSET_CORRECT') {
                 U_.text(v.type, 100, 'type');
                 type = v.type.trim();
@@ -180,6 +184,7 @@ function Masters_(p, repo, c, auth) {
                     row.TANGGAL_PENGHAPUSAN = end;
                 }
             }
+            detail = { before, after: assetAudit(row) };
             stamp(row, ctx, act === 'ASSET_CREATE');
             if (act === 'ASSET_CREATE')
                 db.add(table, row);
@@ -188,7 +193,7 @@ function Masters_(p, repo, c, auth) {
         }
         else
             U_.fail('ACTION_NOT_ALLOWED');
-        return { result: Object.assign({ targetId: row[key], version: row.VERSION }, result), detail, domains: [act.startsWith('ASSET') ? 'ASET' : act.startsWith('RINCIAN') ? 'RINCIAN' : 'WILAYAH'] };
+        return { result: Object.assign({ targetId: row[key], version: row.VERSION }, result), detail, targetKebun: row.KODE_KEBUN || null, domains: [act.startsWith('ASSET') ? 'ASET' : act.startsWith('RINCIAN') ? 'RINCIAN' : 'WILAYAH'] };
     }
     return { names, spec, credentialActions, validate, apply };
 }

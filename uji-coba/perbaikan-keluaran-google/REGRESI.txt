@@ -1,0 +1,46 @@
+✔ atomic 29/2 schema, server Liter/identity, zero, leading-zero text, intentional identical reports and replay (513.280375ms)
+✔ scope guards User A/B/Admin/Viewer and injected scope fields (534.801333ms)
+✔ UPDATE preserves input identity/history, two tabs conflict, DELETE atomic, old replay never restores (504.25025ms)
+✔ confirmation binds form and version, request ID cannot be reused with other content (500.671917ms)
+✔ operational backdate and asset start/end exclusive, label review, schedule/report collision (625.862ms)
+✔ provider BATCH_BEFORE respects fence and never duplicates batch/audit (496.743041ms)
+✔ provider BATCH_AFTER respects fence and never duplicates batch/audit (498.154375ms)
+✔ provider BATCH_WITNESS_LOST respects fence and never duplicates batch/audit (569.849791ms)
+✔ lost response and lock-exit exception after commit: verify same receipt, no replacement (610.45875ms)
+✔ verified pagination, deterministic ties, stale result/cache eviction/session expiry fail closed (520.122583ms)
+✔ read corruption is failure, never empty result; logout before mutation denies writes (504.325333ms)
+✔ rejected report validation audited Ditolak once; replay does not change business tables (503.067542ms)
+✔ F1 User A oracle: seven reports, status 7/1/6, date eight five, recap and submit cards, delete reduces cards (628.513584ms)
+✔ audit batch failure leaves report/relations/meta/receipt untouched and fence unresolved (490.499458ms)
+✔ 101-row pagination and literal text projection preserve records exactly once (601.603875ms)
+✔ F1 Executive: national 3 assets / 41 Liter / 5 Selesai; Kebun A 2 assets / 36 Liter / conditions 2,1,0,1 (584.648333ms)
+✔ F1 matrix has all 23 details, zero categories, matching stacked segments and separate asset subtotal (601.986292ms)
+✔ Data 11 columns both statuses, Detail 29 fields read-only, Rekap 23 columns Selesai and full damage (566.491625ms)
+✔ F1 BBM groups 16/0/20/5, historic name from R2 not Progres/master/update; dashboard contribution and trends (570.690792ms)
+✔ User denied all national views/detail/references; Viewer report mutation and master access denied; reads do not write source (572.417084ms)
+✔ invalid hierarchy, period conflicts, unsupported filters and BBM Rincian rejected (571.271ms)
+✔ pagination same descriptor, global number continues, cross-session/stale/cache/expiry denied (643.374416ms)
+✔ Nonaktif does not remove stock/history; valid empty source is zero and read failure is error (574.448042ms)
+✔ 24th Rincian appears in correct kind order, BBM zeros remain, safe errors on overflow/corruption (688.397792ms)
+✔ BBM name tie uses Record ID ascending and ignores timestamp update/master rename (578.497208ms)
+✔ CRO numerical order places CRO 2 before CRO 10 in report and fuel recap (832.292375ms)
+✔ all six view XLSX/Print artifacts, typed columns and summary snapshot, audit once on replay (849.293ms)
+✔ selected result survives source change, old BBM numbers/name retained; expired/lost chunks fail closed (584.341667ms)
+✔ User forbidden; artifact ownership per session; invalid chunk and tampering rejected (635.499291ms)
+✔ request reuse mismatch and audit response loss recover same artifact without duplicate audit (599.698209ms)
+✔ entire filtered list exported, not visible page; lost snapshot never reads newer source (657.324334ms)
+✔ Log Admin-only, failed login identity unverified, target Kebun filter, snapshot page and no exports (699.789709ms)
+✔ known render failure and size refusal have one failure audit/receipt, never success (580.219167ms)
+✔ Log detail exposes safe before/after report summary without restoring a deleted report (688.461459ms)
+✔ invalid XML controls are rejected rather than silently removed from report text (577.510625ms)
+✔ corrupt log time is a failure, never silently filtered into an empty successful log (573.957042ms)
+✔ render crossing server midnight cannot publish an artifact from the previous day result (663.481625ms)
+✔ staged bytes cannot be fetched before the export audit/receipt commit (592.827917ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8196.349875

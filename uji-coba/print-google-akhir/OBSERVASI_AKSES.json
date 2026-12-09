@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-16",
+  "type": "ACCESS_OBSERVATION_NOT_PRINT_TEST",
+  "observations": [
+    "Browser inventory kosong: The browser access host is unavailable.",
+    "Fallback native Chrome berhasil membaca tab /dev T5: Admin, Data Dummy, Master Wilayah.",
+    "Klik Executive dilakukan; hasil pemuatan belum terverifikasi.",
+    "Pembacaan berikutnya gagal ScreenCaptureKit -3811; percobaan AX+screenshot gagal -3812."
+  ],
+  "currentGoogleSourceReadbackVerified": false,
+  "pendingCommit": null,
+  "printRequested": false,
+  "previewInspected": false,
+  "participantSessionsExecuted": 0,
+  "blocker": "Akses pembacaan layar gagal; belum ada sesi peserta/hasil pratinjau.",
+  "productCodeChanged": false,
+  "googleInstallationPerformed": false
+}

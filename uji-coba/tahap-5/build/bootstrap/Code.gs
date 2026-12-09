@@ -1318,7 +1318,7 @@ function Auth_(p, repo, c) {
 function Mutation_(p, repo, c) {
     const names = ['HASIL_KIRIMAN', 'BUKTI_AKSES_PRIVAT', 'META_SISTEM', 'VERSI_SUMBER'];
     function ready(db) { U_.assert(repo.meta(db, 'SETUP_STATE') === 'READY' && repo.meta(db, 'SCHEMA_VERSION') === 'APN28-DT3', 'NOT_READY'); }
-    function audit(db, ctx, action, target, requestId, outcome, detail, event) { const now = p.now(); db.add('ACTIVITY_LOG', { EVENT_ID: event || p.uuid(), EVENT_AT_MS: now, TANGGAL: U_.today(now), JAM: new Date(now + 7 * 3600000).toISOString().slice(11, 19), ACTOR_ACCESS_ID: ctx ? ctx.a.ACCESS_ID : null, ACTOR_LABEL: ctx ? ctx.label : null, ROLE: ctx ? ctx.role : null, ACTOR_VERIFIED: !!ctx, TARGET_KEBUN: ctx && ctx.kebun ? ctx.kebun.KODE_KEBUN : null, ACTIVITY: action, MODULE: action.split('_')[0], TARGET_ID: target, REQUEST_ID: requestId, OUTCOME: outcome, DETAIL_JSON: U_.canonical(detail || {}) }); }
+    function audit(db, ctx, action, target, requestId, outcome, detail, event, targetKebun) { const now = p.now(); db.add('ACTIVITY_LOG', { EVENT_ID: event || p.uuid(), EVENT_AT_MS: now, TANGGAL: U_.today(now), JAM: new Date(now + 7 * 3600000).toISOString().slice(11, 19), ACTOR_ACCESS_ID: ctx ? ctx.a.ACCESS_ID : null, ACTOR_LABEL: ctx ? ctx.label : null, ROLE: ctx ? ctx.role : null, ACTOR_VERIFIED: !!ctx, TARGET_KEBUN: targetKebun !== undefined ? targetKebun : (ctx && ctx.kebun ? ctx.kebun.KODE_KEBUN : null), ACTIVITY: action, MODULE: action.split('_')[0], TARGET_ID: target, REQUEST_ID: requestId, OUTCOME: outcome, DETAIL_JSON: U_.canonical(detail || {}) }); }
     function finish(db, domains) { const tx = p.uuid(), now = p.now(); new Set(domains).forEach(domain => { const r = U_.one(db.VERSI_SUMBER, 'DOMAIN', domain); U_.assert(Number.isSafeInteger(r.REVISION) && r.REVISION >= 0, 'INTEGRITY_ERROR'); r.REVISION++; r.UPDATED_AT_MS = now; db.put('VERSI_SUMBER', r); }); db.requests.filter(r => r.appendCells && r.appendCells.sheetId === 103).forEach(r => r.appendCells.rows.forEach(row => row.values[11] = { userEnteredValue: { stringValue: tx } })); repo.setMeta(db, 'LAST_COMMIT_TX_ID', tx); repo.dispatch(db.requests, tx); }
     function publicPayload(payload) {
         const out = {};
@@ -1385,6 +1385,9 @@ function Masters_(p, repo, c, auth) {
         U_.assert(reports.length === rels.length && reports.length === metas.length, 'INTEGRITY_ERROR');
         reports.forEach(r => { const rel = U_.one(rels, 'RECORD_ID', r['RECORD ID']), a = U_.one(db.MASTER_ALAT_KEBUN, 'ID_MASTER_ALAT', rel.ID_MASTER_ALAT); U_.one(metas, 'RECORD_ID', r['RECORD ID']); U_.assert(a.KODE_KEBUN === r['KODE KEBUN'] && a.RINCIAN === r.RINCIAN && Number.isInteger(r.TANGGAL), 'INTEGRITY_ERROR'); });
         return reports.filter(r => U_.one(rels, 'RECORD_ID', r['RECORD ID']).ID_MASTER_ALAT === asset.ID_MASTER_ALAT);
+    }
+    function assetAudit(row) {
+        return { id: row.ID_MASTER_ALAT, kebun: row.KODE_KEBUN, rincian: row.RINCIAN, type: row.TYPE_UNIT, start: U_.date(row.BERLAKU_MULAI), end: row.TANGGAL_PENGHAPUSAN === null ? null : U_.date(row.TANGGAL_PENGHAPUSAN) };
     }
     function apply(db, e, ctx, prepared) {
         validate(e);
@@ -1505,6 +1508,7 @@ function Masters_(p, repo, c, auth) {
                 row = existing(db, table, key, e.targetId, e);
                 U_.assert(row.TANGGAL_PENGHAPUSAN === null || today < row.TANGGAL_PENGHAPUSAN, 'ASSET_DELETE_EFFECTIVE');
             }
+            const before = act === 'ASSET_CREATE' ? null : assetAudit(row);
             if (act === 'ASSET_CREATE' || act === 'ASSET_CORRECT') {
                 U_.text(v.type, 100, 'type');
                 type = v.type.trim();
@@ -1531,6 +1535,7 @@ function Masters_(p, repo, c, auth) {
                     row.TANGGAL_PENGHAPUSAN = end;
                 }
             }
+            detail = { before, after: assetAudit(row) };
             stamp(row, ctx, act === 'ASSET_CREATE');
             if (act === 'ASSET_CREATE')
                 db.add(table, row);
@@ -1539,7 +1544,7 @@ function Masters_(p, repo, c, auth) {
         }
         else
             U_.fail('ACTION_NOT_ALLOWED');
-        return { result: Object.assign({ targetId: row[key], version: row.VERSION }, result), detail, domains: [act.startsWith('ASSET') ? 'ASET' : act.startsWith('RINCIAN') ? 'RINCIAN' : 'WILAYAH'] };
+        return { result: Object.assign({ targetId: row[key], version: row.VERSION }, result), detail, targetKebun: row.KODE_KEBUN || null, domains: [act.startsWith('ASSET') ? 'ASET' : act.startsWith('RINCIAN') ? 'RINCIAN' : 'WILAYAH'] };
     }
     return { names, spec, credentialActions, validate, apply };
 }
@@ -1591,7 +1596,7 @@ function AppCore_(p) {
             if (prior)
                 return prior;
             const applied = master.apply(db, e, ctx, prepared), receipt = mut.receipt(db, e, ctx, applied.result, initial.hash, initial.secret);
-            mut.audit(db, ctx, e.action, applied.result.targetId, e.requestId, 'Berhasil', applied.detail, receipt.event);
+            mut.audit(db, ctx, e.action, applied.result.targetId, e.requestId, 'Berhasil', applied.detail, receipt.event, applied.targetKebun);
             mut.finish(db, applied.domains.concat('LOG'));
             return receipt.value;
         });
@@ -1610,7 +1615,7 @@ function AppCore_(p) {
                 if (prior)
                     return prior;
                 const r = mut.receipt(db, e, ctx, { code: err.safeCode, field: err.field || null }, hash, secret, 'REJECTED');
-                mut.audit(db, ctx, e.action, e.targetId, e.requestId, 'Gagal', { code: err.safeCode }, r.event);
+                mut.audit(db, ctx, e.action, e.targetId, e.requestId, 'Ditolak', { code: err.safeCode }, r.event);
                 mut.finish(db, ['LOG']);
                 return r.value;
             });
@@ -1725,6 +1730,9 @@ function AppCore_(p) {
             if (capability) {
                 s = auth.fromToken(db, e.payload.logoutCapability, 'logout');
                 U_.assert(p.now() < s.ABSOLUTE_EXPIRES_AT_MS, 'SESSION_EXPIRED');
+                // Verified capability identifies its session; this grants no data access.
+                ctx = auth.context(db, auth.access(db, s.ACCESS_ID));
+                ctx.label = ctx.role === 'User Kebun' ? 'User Kebun — ' + ctx.kebun.KODE_KEBUN : ctx.role;
             }
             else {
                 ctx = auth.guard(db, e.sessionToken);
@@ -1785,9 +1793,11 @@ function AppCore_(p) {
     const routes = { apiLogin: login, apiLoginOptions: options, apiSession: e => session(e, false), apiActivity: e => session(e, true), apiLogout: e => logout(e, false), apiCompleteLogout: e => logout(e, true), apiMasterRead: masterRead, apiMasterMutate: e => mutate(e, false), apiAccessSettings: settings, apiAccessMutate: e => mutate(e, true), apiInputReferences: inputReferences, apiMutationStatus: status };
     function call(name, e) {
         const callId = e && typeof e.callId === 'string' ? e.callId.slice(0, 100) : null;
+        let routeStarted = false;
         try {
             envelope(e);
             U_.assert(Object.hasOwn(routes, name), 'ACTION_NOT_ALLOWED');
+            routeStarted = true;
             const data = routes[name](e);
             if (name !== 'apiLogin' && data && data.outcome === 'REJECTED')
                 U_.fail(data.code || 'MUTATION_REJECTED', data.field);
@@ -1795,7 +1805,11 @@ function AppCore_(p) {
         }
         catch (err) {
             const code = err.safeCode || 'INTERNAL_ERROR';
-            return { ok: false, callId, serverTimeISO: new Date(p.now()).toISOString(), data: null, error: { code, message: code, fieldErrors: err.field ? { [err.field]: code } : {}, retryMode: ['COMMIT_UNKNOWN', 'RNG_UNAVAILABLE'].includes(code) ? 'VERIFY_ONLY' : 'CORRECT_OR_RELOAD', outcome: code === 'COMMIT_UNKNOWN' ? 'UNKNOWN' : 'NOT_COMMITTED' } };
+            // A provider can throw on lock exit after revocation/audit committed.
+            // Unexpected Logout failures cannot prove absence of that commit.
+            const unknown = code === 'COMMIT_UNKNOWN' || (routeStarted &&
+                ['apiLogout', 'apiCompleteLogout'].includes(name) && code === 'INTERNAL_ERROR');
+            return { ok: false, callId, serverTimeISO: new Date(p.now()).toISOString(), data: null, error: { code, message: code, fieldErrors: err.field ? { [err.field]: code } : {}, retryMode: unknown || code === 'RNG_UNAVAILABLE' ? 'VERIFY_ONLY' : 'CORRECT_OR_RELOAD', outcome: unknown ? 'UNKNOWN' : 'NOT_COMMITTED' } };
         }
     }
     return { call };

@@ -1,0 +1,110 @@
+{
+  "target": "T5 /dev Data Dummy",
+  "files": [
+    {
+      "name": "Code.gs",
+      "before": "28f672fef888fad2e052b6024821aaa232b2fb9205a9e35cc86877187e89a996",
+      "candidate": "a668cf1da53f7bb45fc25beb7f4a3250dffa56d081470f56da7420b963988bb5",
+      "readback": "a668cf1da53f7bb45fc25beb7f4a3250dffa56d081470f56da7420b963988bb5"
+    },
+    {
+      "name": "UserApp.html",
+      "before": "749737047040a3bc7d7533d70ce68c567f35e0937eb1c4e53dde64b2b7f2cc52",
+      "candidate": "749737047040a3bc7d7533d70ce68c567f35e0937eb1c4e53dde64b2b7f2cc52",
+      "readback": "749737047040a3bc7d7533d70ce68c567f35e0937eb1c4e53dde64b2b7f2cc52"
+    },
+    {
+      "name": "appsscript.json",
+      "before": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2",
+      "candidate": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2",
+      "readback": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2"
+    }
+  ],
+  "readbackMatched": true,
+  "concurrencyLevelsVerified": [],
+  "pendingCommitVerified": false,
+  "dateWIB": "2026-11-21",
+  "runtimeSmoke": [
+    {
+      "role": "Viewer",
+      "resultTimeWIB": "22:36:11",
+      "view": "ALAT_DATA",
+      "total": 26,
+      "page2": "26–26",
+      "status": "PASS_OBSERVED"
+    },
+    {
+      "role": "Admin",
+      "resultTimeWIB": "22:37:11",
+      "view": "ALAT_DATA",
+      "total": 26,
+      "page2": "26–26",
+      "status": "PASS_OBSERVED"
+    }
+  ],
+  "postInstallExportMatrixVerified": false,
+  "concurrencyBlocker": "Browser access host unavailable again on 2026-11-22. Native Chrome supports one visible session at a time in this setup. No independent concurrent harness verified.",
+  "postInstallExportSamples": [
+    {
+      "role": "Admin",
+      "format": "PRINT",
+      "status": "PASS_OBSERVED",
+      "view": "ALAT_DATA",
+      "requestedFromPage": 2,
+      "pages": 4,
+      "rows": 26,
+      "selesai": 23,
+      "progres": 3,
+      "lastRowLiter": 55,
+      "file": "PRINT_DATA_ALAT_ADMIN.pdf",
+      "sha256": "9206e286ddf01bc1df40161397e9d29379e7cc3fecc6b609b26774beb6043cf1"
+    },
+    {
+      "role": "Viewer",
+      "format": "PDF",
+      "status": "PASS_OBSERVED",
+      "view": "ALAT_DATA",
+      "requestedFromPage": 2,
+      "pages": 4,
+      "rows": 26,
+      "selesai": 23,
+      "progres": 3,
+      "lastRowLiter": 55,
+      "file": "PDF_DATA_ALAT_VIEWER.pdf",
+      "sha256": "784a47984f2d6466a644272ff5aff78d30f84083fffab198063962b9d6de4997"
+    },
+    {
+      "role": "Admin",
+      "view": "ALAT_DATA",
+      "format": "XLSX",
+      "status": "PASS_OBSERVED",
+      "auditTimesWIB": [
+        "22:40:19",
+        "22:40:30"
+      ],
+      "dateWIB": "2026-11-22",
+      "resultTimeWIB": "20:32:44",
+      "rows": 26,
+      "columns": 10,
+      "selesai": 23,
+      "progres": 3,
+      "lastRowLiter": 55,
+      "nativeExcelOpened": true,
+      "file": "XLSX_DATA_ALAT_ADMIN.xlsx",
+      "sha256": "15d444185b169a1d2b0473c3f697342e5f59c65a0fe6dd0dd81d33674c44caf9"
+    }
+  ],
+  "singleSessionReadBaseline": {
+    "dateWIB": "2026-11-22",
+    "resultTimeWIB": "20:24:35",
+    "role": "Viewer",
+    "view": "ALAT_DATA",
+    "total": 26,
+    "selesai": 23,
+    "progres": 3,
+    "finalPage": "26–26",
+    "lastRowLiter": 55,
+    "status": "PASS_FUNCTIONAL",
+    "latencyMeasured": false
+  }
+}

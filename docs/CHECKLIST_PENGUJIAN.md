@@ -446,3 +446,30 @@ Skenario di bawah dipertahankan dari PRD sebelum restrukturisasi. ID DOC merupak
 | DOC-PRD-13.3.4-12 | Cakupan ekspor lebih dari satu halaman | Seluruh hasil filter yang sah tercakup dalam kolom/urutan format halaman, bukan hanya halaman pertama. | Belum diuji |
 | DOC-PRD-13.3.4-13 | Inisialisasi diulang/redeploy sesudah Admin ada | Tidak membuat Admin kedua, menimpa/reset kredensial, membuka endpoint publik atau mengimpor data lama. | Belum diuji |
 
+
+## Bukti pelaksanaan User Tahap 6 — 10 November 2026
+
+[Matriks per variasi](../uji-coba/tahap-6/MATRIKS_PENERIMAAN.md) memetakan bukti domain/layanan/adapter/browser lokal ke FORM/TX/MASTER/VIEW. Status awal pada tabel CP-1 dipertahankan; kelulusan subset lokal tidak diartikan kelulusan skenario lengkap pada Google atau seluruh 120 skenario. Build T6 belum diuji pada Google karena kontrol browser terhalang.
+
+## Bukti pelaksanaan pemantauan Tahap 7 — 10 November 2026
+
+[Matriks Tahap 7](../uji-coba/tahap-7/MATRIKS_PENERIMAAN.md) mencatat variasi VIEW-06–12, role, kategori dinamis, filter dan konsistensi hasil yang benar-benar diuji pada provider tiruan/browser lokal. Bukti Google dan keluaran belum tersedia; ini tidak menaikkan seluruh CP-1 menjadi Lulus.
+
+## Bukti pelaksanaan keluaran dan pelengkap Tahap 8 — 10 November 2026
+
+[Matriks Tahap 8](../uji-coba/tahap-8/MATRIKS_PENERIMAAN.md) membatasi bukti per variasi ekspor, typed cells, PDF/Print, audit, chunk, Log dan Pengaturan. Seluruh sumber/renderer diuji lokal; PDF Google, workbook Excel native/Sheets baru dan printer fisik belum dibuktikan pada paket ini. Status awal seluruh CP-1 tidak diubah menjadi Lulus.
+
+## Bukti pelaksanaan lintas fitur dan kapasitas Tahap 9 — 10 November 2026
+
+[Matriks Tahap 9](../uji-coba/tahap-9/MATRIKS_PENERIMAAN.md) mencatat 134 tes regresi (termasuk 10 integrasi baru), 27 kelompok browser lokal, volume 100/1.000, timeout rangkaian 10.000, batas ekspor, dan sesi berurutan 1/5/10/25. [Inventaris 120 ID](../uji-coba/tahap-9/CAKUPAN_CP1.json) tidak mengubah status skenario lengkap menjadi Lulus dari subset lokal. CAP-02 simultan Google terblokir; CAP-03 terpisah, seluruh variasi CAP-05, Excel native dan konversi PDF Google belum dibuktikan. Tahap 9 belum ditutup/pilot; bukti historis tetap dipertahankan.
+
+## Persiapan uji calon pengguna Tahap 10 — 10 November 2026
+
+[Paket Tahap 10](../uji-coba/tahap-10/README.md) menyediakan 21 tugas/72 variasi, peserta/peran yang dikonfirmasi pemilik, panduan dan template hasil. Seluruh variasi masih Belum diuji; belum ada sesi peserta. Pemeriksaan dokumen/hash bukan bukti penerimaan pengguna atau runtime Google. Temuan persiapan UI Master Admin, kontrol Google dan batas kapasitas/keluaran tetap terbuka. Tidak ada status CP-1 dinaikkan atau deployment operasional disetujui dari paket ini.
+
+
+## Tindak lanjut bukti T5 — 30 November 2026
+
+Regresi lokal lulus 135 tes. Pemeriksaan per sampel PDF Admin dan Viewer, Excel, Print dan sesi Google tercatat pada [matriks penutupan T5](../uji-coba/tahap-10/MATRIKS_PENUTUPAN_T5.md). Tiga menu Master tampil pada Admin T5. Uji historis isolasi Kebun Google lulus 15 pemeriksaan. [Bukti isolasi](../uji-coba/isolasi-kebun-google/README.md).
+
+CAP-01 memiliki bukti lokal sampai 100.000 laporan, dengan volume Google masih terbuka. CAP-02 masih memerlukan bukti permintaan simultan. CAP-06 menunggu penetapan kebutuhan pilot, hasil teknis tersisa, dan keputusan pemilik. Status penerimaan peserta per variasi mengikuti bukti masing-masing sesi.

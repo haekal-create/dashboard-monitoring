@@ -1,0 +1,96 @@
+[
+  {
+    "sheet": "xl/worksheets/sheet1.xml",
+    "rows": [
+      [
+        "Executive Dashboard — DATA DUMMY"
+      ],
+      [
+        "Tanggal operasional = Semua; Kebun = Semua; Kuartal = 1; Bulan = Semua; Tahun = 2026; CRO = Semua; Regional = Semua"
+      ],
+      [
+        "Laporan Selesai; Waktu hasil 2026-11-11 23:22:57 WIB; Aset posisi 2026-11-11; Liter = Estimasi Kebutuhan BBM"
+      ],
+      [
+        "Ukuran",
+        "Liter"
+      ],
+      [
+        "Estimasi Kebutuhan BBM",
+        "0"
+      ]
+    ]
+  },
+  {
+    "sheet": "xl/worksheets/sheet2.xml",
+    "rows": [
+      [
+        "Executive Dashboard — DATA DUMMY"
+      ],
+      [
+        "Tanggal operasional = Semua; Kebun = Semua; Kuartal = 1; Bulan = Semua; Tahun = 2026; CRO = Semua; Regional = Semua"
+      ],
+      [
+        "Laporan Selesai; Waktu hasil 2026-11-11 23:22:57 WIB; Aset posisi 2026-11-11; Liter = Estimasi Kebutuhan BBM"
+      ],
+      [
+        "Jenis Alat",
+        "Jumlah Aset"
+      ],
+      [
+        "MESIN",
+        "3"
+      ],
+      [
+        "ALAT BERAT",
+        "0"
+      ],
+      [
+        "ALAT ANGKUT",
+        "0"
+      ],
+      [
+        "ALAT LANGSIR",
+        "0"
+      ],
+      [
+        "KENDARAAN OPERASIONAL",
+        "0"
+      ]
+    ]
+  },
+  {
+    "sheet": "xl/worksheets/sheet3.xml",
+    "rows": [
+      [
+        "Executive Dashboard — DATA DUMMY"
+      ],
+      [
+        "Tanggal operasional = Semua; Kebun = Semua; Kuartal = 1; Bulan = Semua; Tahun = 2026; CRO = Semua; Regional = Semua"
+      ],
+      [
+        "Laporan Selesai; Waktu hasil 2026-11-11 23:22:57 WIB; Aset posisi 2026-11-11; Liter = Estimasi Kebutuhan BBM"
+      ],
+      [
+        "Kondisi",
+        "Jumlah Laporan"
+      ],
+      [
+        "Baik",
+        "0"
+      ],
+      [
+        "Rusak Ringan",
+        "0"
+      ],
+      [
+        "Rusak Sedang",
+        "0"
+      ],
+      [
+        "Rusak Berat",
+        "0"
+      ]
+    ]
+  }
+]

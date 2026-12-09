@@ -1,0 +1,130 @@
+{
+  "instrument": "APN28_T5_ISOLATION_DUMMY",
+  "phase": "FINAL_STATE",
+  "results": [
+    {
+      "name": "PRECHECK",
+      "status": "START"
+    },
+    {
+      "name": "PRECHECK",
+      "status": "PASS"
+    },
+    {
+      "name": "receipt.parse",
+      "status": "PASS"
+    },
+    {
+      "name": "asset.sort",
+      "status": "PASS"
+    },
+    {
+      "name": "asset.map",
+      "status": "PASS"
+    },
+    {
+      "name": "STATE_VERSION_5_END_NULL",
+      "status": "PASS"
+    },
+    {
+      "name": "Login dan batas role Admin",
+      "status": "PASS"
+    },
+    {
+      "name": "TERHENTI",
+      "status": "LOGIN_FAILED"
+    },
+    {
+      "name": "Login dan batas role User Kebun",
+      "status": "PASS"
+    },
+    {
+      "name": "Login dan batas role Viewer",
+      "status": "PASS"
+    },
+    {
+      "name": "RECOVERY_EVIDENCE",
+      "status": "START"
+    },
+    {
+      "name": "RECOVERY_EVIDENCE",
+      "status": "PASS"
+    },
+    {
+      "name": "OLD_SCHEDULE_REPLAY",
+      "status": "START"
+    },
+    {
+      "name": "OLD_SCHEDULE_REPLAY",
+      "status": "PASS"
+    },
+    {
+      "name": "VERIFY_OLD_REPLAY",
+      "status": "START"
+    },
+    {
+      "name": "VERIFY_OLD_REPLAY",
+      "status": "PASS"
+    },
+    {
+      "name": "ASSET_READ",
+      "status": "START"
+    },
+    {
+      "name": "ASSET_READ",
+      "status": "PASS"
+    },
+    {
+      "name": "STALE_VERSION",
+      "status": "START"
+    },
+    {
+      "name": "STALE_VERSION",
+      "status": "PASS"
+    },
+    {
+      "name": "STALE_EVIDENCE",
+      "status": "START"
+    },
+    {
+      "name": "STALE_EVIDENCE",
+      "status": "PASS"
+    },
+    {
+      "name": "LOGOUT_CAPABILITY",
+      "status": "START"
+    },
+    {
+      "name": "LOGOUT_CAPABILITY",
+      "status": "PASS"
+    },
+    {
+      "name": "LOGOUT_AUDIT",
+      "status": "START"
+    },
+    {
+      "name": "LOGOUT_AUDIT",
+      "status": "PASS"
+    },
+    {
+      "name": "LOGOUT_ISOLATION",
+      "status": "START"
+    },
+    {
+      "name": "LOGOUT_ISOLATION",
+      "status": "PASS"
+    },
+    {
+      "name": "FINAL_STATE",
+      "status": "START"
+    },
+    {
+      "name": "FINAL_STATE",
+      "status": "PASS"
+    },
+    {
+      "name": "F-03_IDENTITAS_REPLAY_ISOLASI",
+      "status": "PASS"
+    }
+  ]
+}

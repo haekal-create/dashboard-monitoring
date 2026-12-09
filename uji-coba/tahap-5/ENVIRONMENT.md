@@ -130,3 +130,28 @@ Sempat terjadi kegagalan ScreenCaptureKit -3811 dan timeout review otomatis saat
 Suite login, role dan Master Google lulus dengan fixture DUMMY; bukti tersanitasi, rincian dan batasnya tercatat di HASIL_TEKNIS.md. Tiga sesi tab uji dicabut. Pemilik menjalankan pembersihan material awal; indikator akhir READY, satu Admin, material awal tidak ada dan tidak ada fence tertunda; hasil menunjukkan kunci dan state acak tidak berubah.
 
 AppBundle final dipasang kembali dan cocok melalui APP_FINAL_READBACK.json; manifest MYSELF/USER_DEPLOYING dan instrumen sementara tidak tersisa di source HEAD. Deployment “T5 — Penyiapan Admin privat — TEST_DUMMY” diarsipkan; Google menampilkan “Deployment berhasil diarsipkan”. Spreadsheet/project tidak dihapus. Ini tetap lingkungan TEST_DUMMY, bukan deployment publik atau produksi. Kode Regional resmi dan pengujian aplikasi terintegrasi tetap diperlukan pada tahap selanjutnya.
+
+
+## Pemasangan perbaikan audit fondasi — persetujuan lanjutan
+
+Pemilik menyetujui pemasangan/uji DUMMY T5 dalam percakapan. Clasp memverifikasi akun pemilik yang sama; backup source aktual identik dengan APP_FINAL_READBACK historis. Build perbaikan dua berkas berhasil dipush dan dipull terpisah: source SHA-256 73da4421a8a37abf6dc4f17aaf3442ed585fd97ed85d3a4b840e0565c425c205, manifest tetap MYSELF/USER_DEPLOYING. Bukti: [READBACK_CHECK](../perbaikan-audit-fondasi/google/READBACK_CHECK.json), [batas dan langkah lanjut](../perbaikan-audit-fondasi/README.md). Tidak membuat deployment baru, mengubah konfigurasi privat atau memasang instrumen sementara.
+
+Uji runtime perbaikan belum dijalankan karena layanan kontrol komputer gagal terhubung (Sky Computer Use native pipe startup failed). Tidak ada sesi uji aplikasi baru diterbitkan melalui agen. Pemasangan source tidak dianggap kelulusan runtime atau pembaruan deployment versi tetap; gerbang Tahap 5 tetap terbuka sampai pengujian tersebut selesai.
+
+
+## Runtime audit lanjutan — 7 November 2026
+
+Login tiga peran dan reset Kebun dummy oleh pemilik selesai melalui form privat. Uji Google lulus sebagian dan berhenti INTERNAL_ERROR setelah pembatalan jadwal/retry. [Hasil, batas serta penutupan](../perbaikan-audit-fondasi/google/runtime-20261107/HASIL.md). Sesi yang dipegang tab dicabut; AppBundle perbaikan dua berkas dikembalikan dan cocok melalui baca balik, manifest MYSELF/USER_DEPLOYING, tanpa instrumen/bootstrap. Tidak ada resource/deployment/scope baru. Gerbang T5 tetap terbuka dan Tahap 6 belum dimulai.
+
+
+## Kelanjutan isolasi T5 — 7 November 2026
+
+Retry jadwal asli setelah pembatalan, versi usang/replay dan F-03 lulus pada Google; sesi uji dicabut dan pending=false. AppBundle akhir cocok baca balik tanpa instrumen/bootstrap, manifest privat. Suite lokal 60/60 lulus. INTERNAL_ERROR historis tidak terulang; RPC/akar penyebab belum terbukti, backend tidak diubah berdasarkan dugaan. [Bukti aktual dan batas penerimaan](../isolasi-internal-error-t5/README.md). Kriteria akar penyebab masih terbuka; Tahap 6 belum dimulai.
+
+
+Penelusuran UI Eksekusi Google berikutnya pada 7 November mengisolasi panggilan historis terakhir ke **apiCompleteLogout pertama, 18.05.36 WIB**. Tidak ada log detail untuk execution tersebut; penyebab internal belum terbukti. Pemeriksaan source terbaru tetap cocok AppBundle akhir, tanpa perubahan eksternal atau sesi aplikasi baru. Bukti urutan ada dalam laporan isolasi T5.
+
+
+## Uji Logout dengan tahap proses — 7 November 2026
+
+[Hasil dan risiko R-LOGOUT-01](../logout-diagnostic-t5/README.md): seluruh variasi Google paket lanjutan lulus; suite lokal 69/69 lulus. Empat sesi uji dicabut dan pending=false; AppBundle dikembalikan/cocok baca balik, tanpa diagnostik/bootstrap, manifest privat. Error historis tidak terulang dan penyebabnya belum terbukti. Simulasi lokal menunjukkan kemungkinan exception setelah commit; tidak dianggap penyebab Google dan backend tidak diubah berdasarkan dugaan. Risiko diserahkan kepada pemilik untuk keputusan penutupan Tahap 5. Tahap 6 menunggu keputusan/instruksi berikutnya.

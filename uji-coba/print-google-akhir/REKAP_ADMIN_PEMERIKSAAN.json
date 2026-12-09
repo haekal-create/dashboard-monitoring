@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-16",
+  "type": "TECHNICAL_PRINT_IN_PROGRESS_NOT_UAT",
+  "role": "Admin",
+  "view": "ALAT_REKAP",
+  "baseline": {
+    "dataTimeWIB": "2026-11-16 15:01:56",
+    "filter": "November 2026; tanggal kosong; semua wilayah/Jenis/Rincian",
+    "businessOutputColumns": 23,
+    "records": 2,
+    "dates": [
+      "2026-11-12",
+      "2026-11-16"
+    ],
+    "liter": [
+      55,
+      50
+    ],
+    "meter": [
+      11,
+      10
+    ],
+    "factor": [
+      5,
+      5
+    ],
+    "year": [
+      2018,
+      2015
+    ],
+    "condition": "Baik"
+  },
+  "printRequested": true,
+  "blobTabCreated": true,
+  "sourceLastObserved": "Menyiapkan seluruh hasil filter…; Print/Excel/PDF disabled",
+  "dialogObserved": false,
+  "previewInspected": true,
+  "status": "Sampel diperiksa; variasi lengkap tetap terbuka",
+  "blocker": null,
+  "retriedPrintRequest": false,
+  "ownerHandoff": "Selesai: PDF tersimpan di folder bukti dengan nama blob; hash dipertahankan pada salinan bernama deskriptif.",
+  "participantSessionsExecuted": 0,
+  "ownerReportedPreviewVisible": true,
+  "blobContentReadable": true,
+  "outputBlocksObserved": [
+    "Laporan 1 blok 1/3, 2/3, 3/3",
+    "Laporan 2 blok 1/3, 2/3, 3/3"
+  ],
+  "observations": [
+    "Pemilik melaporkan pratinjau muncul.",
+    "Kontrol membaca isi HTML Rekap, header 23 kolom tersebar di tiga blok per laporan.",
+    "Dialog Print belum terjangkau AX; menu Print teramati disabled. Screenshot memperlihatkan halaman laporan dengan lapisan gelap, bukan isi dialog cetak.",
+    "Enam halaman PDF Print browser diperiksa visual; setiap laporan memiliki tiga blok dengan identitas diulang.",
+    "23 kolom lengkap; Keterangan Rusak sesudah Kondisi; 55,00 dan 50,00 Liter sesuai baseline; field kosong tetap kosong.",
+    "Beberapa header membungkus di tengah kata (Pembantu/Operasi); isi tidak terpotong, perapian minor dicatat.",
+    "Teks panjang/Kondisi rusak/tahun kosong/nol awal belum dibuktikan pada fixture ini."
+  ],
+  "pdf": "ALAT_REKAP_ADMIN_PRINT_20261116.pdf",
+  "pages": 6,
+  "pagesVisuallyInspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "paper": "A3 landscape (1191.12 x 841.92 pt, metadata PDF)"
+}

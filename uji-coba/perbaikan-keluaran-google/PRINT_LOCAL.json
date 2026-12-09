@@ -1,0 +1,30 @@
+{
+  "provider": "LOCAL_CHROMIUM",
+  "googleTested": false,
+  "results": [
+    {
+      "name": "EXECUTIVE",
+      "tracks": 9,
+      "geometry": "PASS",
+      "backgrounds": false,
+      "colorAdjust": "economy",
+      "appControls": 0
+    },
+    {
+      "name": "ALAT_DASHBOARD",
+      "tracks": 23,
+      "geometry": "PASS",
+      "backgrounds": false,
+      "colorAdjust": "economy",
+      "appControls": 0
+    },
+    {
+      "name": "BBM_DASHBOARD",
+      "tracks": 28,
+      "geometry": "PASS",
+      "backgrounds": false,
+      "colorAdjust": "economy",
+      "appControls": 0
+    }
+  ]
+}

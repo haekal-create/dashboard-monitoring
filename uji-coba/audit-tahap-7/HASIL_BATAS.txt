@@ -1,0 +1,14 @@
+✔ RESULT-07: midnight expires result; asset start/deletion change stocks without reports (602.27725ms)
+✔ VIEW-11: delete newest member reselects historic name and total, old page stale (568.017416ms)
+✔ VIEW-11: newest becomes Progres; moving date creates separate group and recomputes totals (542.8815ms)
+✔ VIEW-09: detail returns new version, deleted record returns NOT_FOUND (545.905417ms)
+✔ RESULT-08: palette changed between pages is stale; reload uses new color (545.905583ms)
+✔ RESULT-06: logged out descriptor cannot be reused after new login, even same role (597.423708ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3511.952542

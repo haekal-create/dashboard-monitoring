@@ -1,0 +1,546 @@
+{
+  "runId": "PRINT-FINAL-20261117",
+  "status": "29_REPORTS_CONFIRMED_IN_MONITORING",
+  "requiresSpecificApproval": false,
+  "target": "T5 /dev TEST_DUMMY / Kebun T5 DUMMY",
+  "masterAsset": {
+    "type": "UAT-PRINT-FINAL-20261117",
+    "rincian": "GENSET",
+    "effectiveFrom": "2026-10-23",
+    "year": null,
+    "noMesin": "000123-UAT-PRINT",
+    "noRangka": "000456-UAT-PRINT"
+  },
+  "longText": {
+    "keteranganRusak": "AWAL-KR DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DU AKHIR-KR",
+    "uraianPekerjaan": "AWAL-UP DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMM AKHIR-UP",
+    "uraianKegiatan": "AWAL-UK DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY DUMMY  AKHIR-UK"
+  },
+  "reports": [
+    {
+      "sequence": 1,
+      "date": "2026-11-17",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Rusak Ringan",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan1"
+    },
+    {
+      "sequence": 2,
+      "date": "2026-11-16",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan2"
+    },
+    {
+      "sequence": 3,
+      "date": "2026-11-15",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan3"
+    },
+    {
+      "sequence": 4,
+      "date": "2026-11-14",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan4"
+    },
+    {
+      "sequence": 5,
+      "date": "2026-11-13",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan5"
+    },
+    {
+      "sequence": 6,
+      "date": "2026-11-12",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan6"
+    },
+    {
+      "sequence": 7,
+      "date": "2026-11-11",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan7"
+    },
+    {
+      "sequence": 8,
+      "date": "2026-11-10",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan8"
+    },
+    {
+      "sequence": 9,
+      "date": "2026-11-09",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan9"
+    },
+    {
+      "sequence": 10,
+      "date": "2026-11-08",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan10"
+    },
+    {
+      "sequence": 11,
+      "date": "2026-11-07",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan11"
+    },
+    {
+      "sequence": 12,
+      "date": "2026-11-06",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan12"
+    },
+    {
+      "sequence": 13,
+      "date": "2026-11-05",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan13"
+    },
+    {
+      "sequence": 14,
+      "date": "2026-11-04",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan14"
+    },
+    {
+      "sequence": 15,
+      "date": "2026-11-03",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan15"
+    },
+    {
+      "sequence": 16,
+      "date": "2026-11-02",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan16"
+    },
+    {
+      "sequence": 17,
+      "date": "2026-11-01",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan17"
+    },
+    {
+      "sequence": 18,
+      "date": "2026-10-31",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan18"
+    },
+    {
+      "sequence": 19,
+      "date": "2026-10-30",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan19"
+    },
+    {
+      "sequence": 20,
+      "date": "2026-10-29",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan20"
+    },
+    {
+      "sequence": 21,
+      "date": "2026-10-28",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan21"
+    },
+    {
+      "sequence": 22,
+      "date": "2026-10-27",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan22"
+    },
+    {
+      "sequence": 23,
+      "date": "2026-10-26",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan23"
+    },
+    {
+      "sequence": 24,
+      "date": "2026-10-25",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan24"
+    },
+    {
+      "sequence": 25,
+      "date": "2026-10-24",
+      "status": "Selesai",
+      "meter": 0,
+      "factor": 5,
+      "liter": 0,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan25"
+    },
+    {
+      "sequence": 26,
+      "date": "2026-10-23",
+      "status": "Selesai",
+      "meter": 0,
+      "factor": 5,
+      "liter": 0,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan26"
+    },
+    {
+      "sequence": 27,
+      "date": "2026-11-17",
+      "status": "Selesai",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan27"
+    },
+    {
+      "sequence": 28,
+      "date": "2026-11-17",
+      "status": "Progres",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan28"
+    },
+    {
+      "sequence": 29,
+      "date": "2026-11-17",
+      "status": "Progres",
+      "meter": 1,
+      "factor": 5,
+      "liter": 5,
+      "condition": "Baik",
+      "marker": "DATA DUMMY PRINT-FINAL-20261117 laporan29"
+    }
+  ],
+  "oracle": {
+    "addedReports": 29,
+    "selesai": 27,
+    "progres": 2,
+    "selesaiLiter": 125,
+    "allStatusLiter": 135,
+    "bbmGroups": 26,
+    "zeroGroups": 2,
+    "lastDayGroupLiter": 10,
+    "pageSize": 25,
+    "pagesAll": 2,
+    "pagesSelesai": 2,
+    "pagesProgres": 1
+  },
+  "cleanup": "Pertahankan sampai ditinjau. Penghapusan permanen memerlukan persetujuan baru; hanya ID yang dicatat pada run ini boleh diusulkan dihapus.",
+  "approval": {
+    "source": "Pemilik menjawab setuju pada usulan1aset dan29laporan",
+    "scope": "T5 Kebun T5 DUMMY,1aset khusus,27Selesai dan2Progres",
+    "cleanupApproved": false
+  },
+  "execution": {
+    "assetsCreated": 1,
+    "reportsCreated": 29,
+    "reportsCreatedByOwner": 24,
+    "finalMonitoringReadback": {
+      "observedOnWIB": "2026-11-20",
+      "role": "User Kebun",
+      "kebun": "Kebun T5 DUMMY",
+      "statusFilter": "Semua",
+      "months": [
+        { "month": "2026-10", "loadedTimeWIB": "09:46:39", "fixtureReports": 9, "selesai": 9, "progres": 0 },
+        { "month": "2026-11", "loadedTimeWIB": "09:46:06", "fixtureReports": 20, "selesai": 18, "progres": 2 }
+      ],
+      "coverage": "Tanggal 23 Oktober–17 November masing-masing satu Selesai, ditambah satu Selesai dan dua Progres pada 17 November. Yang dicocokkan dari daftar hanya tanggal, Type Unit, Rincian dan status.",
+      "zeroMeterDetails": [
+        { "sequence": 25, "date": "2026-10-24", "meter": 0, "unit": "JAM", "factor": 0, "liter": 0, "operation": "OPERASI", "condition": "Baik" },
+        { "sequence": 26, "date": "2026-10-23", "meter": 0, "unit": "JAM", "factor": 0, "liter": 0, "operation": "OPERASI", "condition": "Baik" }
+      ],
+      "limit": "Faktor aktual dua baris nol adalah 0,00 Ltr/JAM, sedangkan usulan menetapkan 5,00. Hasil kedua baris tetap nol. Detail baris lain dan agregasi Rekap BBM belum dibaca pada sesi ini."
+    },
+    "assetEvidence": {
+      "observedAtWIB": "2026-11-18 08:07:54",
+      "regional": "Regional Sumut",
+      "kebun": "Kebun T5 DUMMY",
+      "rincian": "GENSET",
+      "type": "UAT-PRINT-FINAL-20261117",
+      "effectiveFrom": "2026-10-23",
+      "mastersBefore": 2,
+      "mastersAfter": 3,
+      "assetInternalId": null
+    },
+    "historicalBlocker": "Dropdown sempat gagal membuka pada percobaan laporan 6 sebelum pengisian dilanjutkan pemilik.",
+    "note": "Master hanya menyimpanType/tanggal; nomorMesin/Rangka dan tahun kosong akan diisi pada laporan sesuai formulir.",
+    "partialFormObserved": {
+      "dateDay": 17,
+      "noMesin": "000123-UAT-PRINT",
+      "noRangka": "000456-UAT-PRINT",
+      "meter": 1,
+      "factor": 5,
+      "unitNotSelected": true,
+      "formNotSubmitted": true
+    },
+    "reportsSubmitted": 5,
+    "reportAttempts": [
+      {
+        "sequence": 1,
+        "date": "2026-11-17",
+        "status": "Selesai",
+        "meter": 1,
+        "factor": 5,
+        "liter": 5,
+        "condition": "Rusak Ringan",
+        "operatorMarker": "DATA DUMMY PRINT-FINAL-20261117 laporan1",
+        "longTextEndMarkersObserved": true,
+        "confirmationSubmittedOnce": true,
+        "result": "CONFIRMED_IN_MONITORING",
+        "observations": [
+          "Menyimpan setelah konfirmasi",
+          "Kemudian form kembaliaktif dan OperatorInti kosong",
+          "NavigasiMonitoring gagal elementHasNoFrame; keberhasilan belum dikonfirmasi dari daftar"
+        ],
+        "readback": {
+          "loadedTimeWIB": "08:15:58",
+          "date": "2026-11-17",
+          "type": "UAT-PRINT-FINAL-20261117",
+          "status": "Selesai",
+          "matchingRows": 1,
+          "totalNovemberReports": 7,
+          "fullFieldsReadback": false
+        }
+      },
+      {
+        "sequence": 2,
+        "date": "2026-11-16",
+        "status": "Selesai",
+        "meter": 1,
+        "factor": 5,
+        "liter": 5,
+        "condition": "Baik",
+        "operatorMarker": "DATA DUMMY PRINT-FINAL-20261117 laporan2",
+        "confirmationSubmittedOnce": true,
+        "result": "CONFIRMED_IN_MONITORING",
+        "observations": [
+          "Konfirmasi tanggal/aset/meter/faktor5Liter cocok",
+          "SetelahMenyimpan form kembaliaktif",
+          "NavigasiMonitoring gagalelementHasNoFrame; belumverifikasidaftar"
+        ],
+        "readback": {
+          "loadedTimeWIB": "08:32:20",
+          "date": "2026-11-16",
+          "type": "UAT-PRINT-FINAL-20261117",
+          "status": "Selesai",
+          "matchingRows": 1,
+          "totalNovemberReports": 8,
+          "fullFieldsReadback": false
+        }
+      },
+      {
+        "sequence": 3,
+        "date": "2026-11-15",
+        "status": "Selesai",
+        "condition": "Baik",
+        "meter": 1,
+        "factor": 5,
+        "liter": 5,
+        "operatorMarker": "DATA DUMMY PRINT-FINAL-20261117 laporan3",
+        "confirmationSubmittedOnce": true,
+        "result": "CONFIRMED_IN_MONITORING",
+        "readback": {
+          "loadedTimeWIB": "08:40:08",
+          "date": "2026-11-15",
+          "type": "UAT-PRINT-FINAL-20261117",
+          "status": "Selesai",
+          "matchingRows": 1,
+          "totalNovemberReports": 9
+        }
+      },
+      {
+        "sequence": 4,
+        "date": "2026-11-14",
+        "status": "Selesai",
+        "condition": "Baik",
+        "meter": 1,
+        "factor": 5,
+        "liter": 5,
+        "operatorMarker": "DATA DUMMY PRINT-FINAL-20261117 laporan4",
+        "confirmationSubmittedOnce": true,
+        "result": "CONFIRMED_IN_MONITORING",
+        "readback": {
+          "loadedTimeWIB": "08:59:29",
+          "date": "2026-11-14",
+          "status": "Selesai",
+          "type": "UAT-PRINT-FINAL-20261117",
+          "matchingRows": 1,
+          "totalNovemberReports": 10
+        }
+      },
+      {
+        "sequence": 5,
+        "date": "2026-11-13",
+        "status": "Selesai",
+        "condition": "Baik",
+        "meter": 1,
+        "factor": 5,
+        "liter": 5,
+        "operatorMarker": "DATA DUMMY PRINT-FINAL-20261117 laporan5",
+        "confirmationSubmittedOnce": true,
+        "result": "CONFIRMED_IN_MONITORING",
+        "readback": {
+          "loadedTimeWIB": "09:23:43",
+          "date": "2026-11-13",
+          "status": "Selesai",
+          "type": "UAT-PRINT-FINAL-20261117",
+          "matchingRows": 1,
+          "totalNovemberReports": 11
+        }
+      }
+    ],
+    "secondReportForm": {
+      "date": "2026-11-16",
+      "noMesin": "000123-UAT-PRINT",
+      "noRangka": "000456-UAT-PRINT",
+      "meter": 1,
+      "factor": 5,
+      "operatorMarker": "DATA DUMMY PRINT-FINAL-20261117 laporan2",
+      "submitted": true,
+      "remainingSelectors": [
+        "GENSET",
+        "UAT-PRINT-FINAL-20261117",
+        "JAM",
+        "OPERASI",
+        "Baik",
+        "Selesai"
+      ]
+    },
+    "thirdReportForm": {
+      "date": "2026-11-15",
+      "type": "UAT-PRINT-FINAL-20261117",
+      "meter": 1,
+      "factor": 5,
+      "operatorMarker": "DATA DUMMY PRINT-FINAL-20261117 laporan3",
+      "submitted": true,
+      "remainingSelectors": [
+        "JAM",
+        "OPERASI",
+        "Baik"
+      ]
+    },
+    "fourthReportForm": {
+      "operatorMarker": "DATA DUMMY PRINT-FINAL-20261117 laporan4",
+      "intendedDate": "2026-11-14",
+      "dayStepperObserved": 14,
+      "datePickerSummaryStale": "2026-11-18",
+      "meter": 1,
+      "factor": 5,
+      "submitted": true
+    },
+    "fifthReportForm": {
+      "intendedDate": "2026-11-13",
+      "dayStepperObserved": 13,
+      "meter": 1,
+      "factor": 5,
+      "operatorMarker": "DATA DUMMY PRINT-FINAL-20261117 laporan5",
+      "rincianSelected": "GENSET",
+      "submitted": true
+    },
+    "sixthReportForm": {
+      "intendedDate": "2026-11-12",
+      "dayStepperObserved": 12,
+      "meter": 1,
+      "factor": 5,
+      "operatorMarker": "DATA DUMMY PRINT-FINAL-20261117 laporan6",
+      "submitted": false
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-10",
+  "stage": 7,
+  "authorization": "EXPLICIT_OWNER_STAGE7_REQUEST",
+  "stage6GoogleGate": "STILL_PENDING",
+  "implementation": "SIX_READ_ONLY_VIEWS_LOCAL_INTEGRATED",
+  "views": [
+    "EXECUTIVE",
+    "ALAT_DASHBOARD",
+    "ALAT_DATA",
+    "ALAT_REKAP",
+    "BBM_DASHBOARD",
+    "BBM_REKAP"
+  ],
+  "localRegression": {
+    "passed": 84,
+    "failed": 0,
+    "stage7TestsIncluded": 11,
+    "provider": "SYNTHETIC_SHEETS_REAL_APP_SERVICE"
+  },
+  "browser": {
+    "groupsPassed": 10,
+    "pageErrors": 0,
+    "googleTested": false
+  },
+  "buildSourceMatches": true,
+  "bootstrapDummyAdapterAndFaultPanelAbsent": true,
+  "google": {
+    "status": "BROWSER_ACCESS_HOST_UNAVAILABLE",
+    "sourceInstalled": false,
+    "newSessions": 0,
+    "mutations": 0,
+    "currentSourceVerified": false,
+    "pendingCommit": null,
+    "privateAccessVerifiedThisRun": false
+  },
+  "exports": "NOT_IMPLEMENTED_BUTTONS_DISABLED_STAGE8",
+  "stage7Closed": false,
+  "stage8Started": false,
+  "sourceBuild": {
+    "stage": 7,
+    "files": [
+      {
+        "name": "Code.gs",
+        "sha256": "62df548d4c1549fd6b0ed980e35513cb8e9923a558d2c3708b14ffe0d435c771"
+      },
+      {
+        "name": "UserApp.html",
+        "sha256": "d18201cf287390d7d6932bff1b4a3585f686393e313f151426f3c8e74cb81f80"
+      },
+      {
+        "name": "appsscript.json",
+        "sha256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2"
+      }
+    ]
+  }
+}

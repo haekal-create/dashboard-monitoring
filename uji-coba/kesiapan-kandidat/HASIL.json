@@ -1,0 +1,276 @@
+{
+  "checkedAtUTC": "2026-11-11T15:43:41.011Z",
+  "status": "NOT_READY_FOR_UAT",
+  "source": {
+    "head": "3b9d490a943c635ad2f52f540eee26d0996effe4",
+    "candidate": "CURRENT_WORKTREE_NOT_COMMITTED",
+    "files": [
+      {
+        "path": "src/README.md",
+        "sha256": "5ac11455b20c392b599f55daf2f41a98b0ca1f91f20e6dfde30a7e8f6b8aa809"
+      },
+      {
+        "path": "src/appsscript.json",
+        "sha256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2"
+      },
+      {
+        "path": "src/bootstrap/Bootstrap.gs",
+        "sha256": "d66bc0319f8300abc1aafb358f14de54db2dc04788d7f6a3eede156ccd9fcdfb"
+      },
+      {
+        "path": "src/bootstrap/OwnerMain.gs",
+        "sha256": "fe91f4738b6bc0abb348c7d25f1736b1f54b0ba2d7cb43fbab6837f48c4e5b32"
+      },
+      {
+        "path": "src/bootstrap/OwnerSetup.html",
+        "sha256": "ea2d7850c67848b6bc419d06e67d1b4a8102bea25f23a72e1c1fe02483348e5b"
+      },
+      {
+        "path": "src/client/gas-transport.js",
+        "sha256": "c1e39616a394d2253dd905e08b97d05353fcd4eebd419d00248f5eab7500e9c7"
+      },
+      {
+        "path": "src/client/google-adapter.js",
+        "sha256": "257ff3440bdbcc97193dd2bae2424f36df1d046e01c117c5abfcf7d60e1860c7"
+      },
+      {
+        "path": "src/client/monitoring-app.js",
+        "sha256": "f19c9c3c90111373d9403a31959da6f4055ce817be52d6cca99d1b2c1c05bf5b"
+      },
+      {
+        "path": "src/client/monitoring.css",
+        "sha256": "44f6b8e5f7749bfb6aac537110f71da86b169187e3adf8040bfd810e8fff704c"
+      },
+      {
+        "path": "src/client/portal-init.js",
+        "sha256": "1f8a07b4aaea534f3312e3ec8bf7feadf741d3b929301c88e77357e6bcab5f41"
+      },
+      {
+        "path": "src/client/portal.js",
+        "sha256": "fe62faa75db2f39470da27a29413614f2acb59130084b33740764bd7d3a93659"
+      },
+      {
+        "path": "src/client/user-app.js",
+        "sha256": "95b76711a8c2b60fffd2c55bc769179bb0a7ac09245c3e4f53a5910ae225c2a2"
+      },
+      {
+        "path": "src/server/ActivityLog.gs",
+        "sha256": "e1504b7e964d0feb539bce27a01a161249f83dd8fc7affd8867f9a58f9b0ce51"
+      },
+      {
+        "path": "src/server/App.gs",
+        "sha256": "9437f6f2f819dff6e676b3dd5a7120b942a2041f786428f81097ab0f0d2a353d"
+      },
+      {
+        "path": "src/server/Auth.gs",
+        "sha256": "f14c85d4b8db7bc473387656b17f84dc51a9914801e1c4221b3f977926e01c8e"
+      },
+      {
+        "path": "src/server/CachePacket.gs",
+        "sha256": "9ffb36228d19b7501e70c663db81eec462b4bf75c620e4f4255953dc8d300888"
+      },
+      {
+        "path": "src/server/Crypto.gs",
+        "sha256": "175c41c60d4a2a1155924305b243a24771f02a2c973ce4e78c6abf4bf7de850e"
+      },
+      {
+        "path": "src/server/Exports.gs",
+        "sha256": "23ba8d34e9191d9c4bf1621d6cd7788d16e83211df5fca1cbeeefb47686d76d5"
+      },
+      {
+        "path": "src/server/GooglePorts.gs",
+        "sha256": "2ec4838e63d4e43824da219cade336f9090d1dc1bf81377f0961198516a4592f"
+      },
+      {
+        "path": "src/server/Main.gs",
+        "sha256": "b51707c0e56d6219e96be441deb883a861879f59bcb95d761af4009c1e313704"
+      },
+      {
+        "path": "src/server/Masters.gs",
+        "sha256": "9872efa6a9fcefa0f44bd0d43ea587a9b2e84882875c5da4e11be48d6997379e"
+      },
+      {
+        "path": "src/server/Monitoring.gs",
+        "sha256": "91b3a6b0c594e6fd02243a7f0047778de7271a017906917640d2081274cba2d3"
+      },
+      {
+        "path": "src/server/Mutation.gs",
+        "sha256": "ba4f9fd289f50949be5a2edef164d902604042bbdb3f232fd2a67fea50d1114b"
+      },
+      {
+        "path": "src/server/Repo.gs",
+        "sha256": "ff7b4cf996484ac67570b80bd977325e5169ef0c33aca6a3776d1fdbab7d4073"
+      },
+      {
+        "path": "src/server/ReportRenderer.gs",
+        "sha256": "92fe41b6e499f36b9dd64f01fb75f76db3130ee2442ed85993d1031ea16514f0"
+      },
+      {
+        "path": "src/server/ReportValidation.gs",
+        "sha256": "95fe1d9f47bf6970cdf6a1716680ae023ab45910605e544ce840d257d2661dec"
+      },
+      {
+        "path": "src/server/Reports.gs",
+        "sha256": "b60924b55ac0d7a1b395f2b24f155ddd10755c36d118173dee0e46f1eb126b84"
+      },
+      {
+        "path": "src/server/Schema.gs",
+        "sha256": "d83d40010978f8ae129f797a9dff31e89b0c35ecf0c42fac7df696813cb3aca1"
+      },
+      {
+        "path": "src/server/Util.gs",
+        "sha256": "d793e79766fa85277e7375c447dd58c9aaaf4015522161f510fa991ef6cb0a47"
+      },
+      {
+        "path": "src/vendor/noble-hashes-2.4.0/LICENSE",
+        "sha256": "4f221aee6e072336700c408c68ab3b96a3fc09f6aebe6f48f1bd99e5ef13faec"
+      },
+      {
+        "path": "src/vendor/noble-hashes-2.4.0/MANIFEST.json",
+        "sha256": "92f880900f84944eeba007fde82779e65aa6cd64a1647d4edf9f8d1262c2cb0c"
+      },
+      {
+        "path": "src/vendor/noble-hashes-2.4.0/README.md",
+        "sha256": "95683744a98a41666020748740871241273b06b7499f0c715a6c063428b593b7"
+      },
+      {
+        "path": "src/vendor/noble-hashes-2.4.0/package.json",
+        "sha256": "3e361734f5269de162fa362483d7f45dee7efb533ec217157945338f7591baaf"
+      },
+      {
+        "path": "src/vendor/noble-hashes-2.4.0/src/_md.ts",
+        "sha256": "d469c5ca7f638b0ec14df23acd9e631f7f04592bfb8cdd7a13918f178ebeb19d"
+      },
+      {
+        "path": "src/vendor/noble-hashes-2.4.0/src/_u64.ts",
+        "sha256": "3dd3e0a061dfedf2fd3a0c622e746b2927c141dcde8045e5f7cbc5df0b758a74"
+      },
+      {
+        "path": "src/vendor/noble-hashes-2.4.0/src/hmac.ts",
+        "sha256": "74a1ac9f74e3cb97076665c6deada914c3b8e3d645fc65e7e64b71b6d43728fe"
+      },
+      {
+        "path": "src/vendor/noble-hashes-2.4.0/src/pbkdf2.ts",
+        "sha256": "1a6230a1c1b18a090601667b28b32b2b7843dfb80539bd33d9be5bb3d20d23ca"
+      },
+      {
+        "path": "src/vendor/noble-hashes-2.4.0/src/sha2.ts",
+        "sha256": "27447d36015d30a97dbe68a08978af65094208ba6f093d9197785105d95c20bc"
+      },
+      {
+        "path": "src/vendor/noble-hashes-2.4.0/src/utils.ts",
+        "sha256": "df2e7c132fb6c451c792dd32dc8a7643de449bcb7782f50fd23664696fbc5962"
+      },
+      {
+        "path": "tools/build-crypto.cjs",
+        "sha256": "8795333b83c6ae05126e9f3554b0aadc12973dfc8dfba345adf8237793b3a8dd"
+      },
+      {
+        "path": "tools/build-stage8.cjs",
+        "sha256": "a2d52d10e5a89772edec78025abe03e6643674194d3b2601b83aad8f6f904e77"
+      },
+      {
+        "path": "tools/build.cjs",
+        "sha256": "be7eaa98c6a2536d8f580d6a8a0c54e6146380887c222ac30be85b1db1e21c85"
+      },
+      {
+        "path": "ui/README.md",
+        "sha256": "38ad8e3110e7582ebabe608d09e9cb4e9a8dcb0bdda816a42b477cef506349fb"
+      },
+      {
+        "path": "ui/assets/logo_agrinas_palma_nusantara.jpeg",
+        "sha256": "ce48effe6db9b469f83c46aace6f0f44da870527e75a65f4415181b45c026ebd"
+      },
+      {
+        "path": "ui/index.html",
+        "sha256": "883564322c9da770ccf6f0ac8aa6bd7b30ac9a4948e7e8c9031418d72649d270"
+      },
+      {
+        "path": "ui/js/app.js",
+        "sha256": "c9f16c7ef97fe36e65a4f4712741a262b116bd4c66f459054bd28e483f8120f1"
+      },
+      {
+        "path": "ui/js/components.js",
+        "sha256": "fcf3dca51c84dcc4f3ace1089b50806be85284b810fb02789d50547d380bedfc"
+      },
+      {
+        "path": "ui/js/domain.js",
+        "sha256": "c8e31829ebdd02f1a812f6e6f53498557ab0a1ed55cfbe0d891b6faa6642d228"
+      },
+      {
+        "path": "ui/js/dummy-adapter.js",
+        "sha256": "94d17695abca2b29116863d86c6c00a08d3541f9ea5bca8234f4ac862e215630"
+      },
+      {
+        "path": "ui/js/fixtures.js",
+        "sha256": "2ab920c81e4c9ad067899bbb995062b9377ec4fa3f0c21386ac198bcc4a77b61"
+      },
+      {
+        "path": "ui/styles.css",
+        "sha256": "b8500e7771ad6d12d109a55cafb330db7af5bbf995083cf449719b415b13f8db"
+      }
+    ]
+  },
+  "localBuild": {
+    "command": "node tools/build.cjs",
+    "exitCode": 0,
+    "files": [
+      {
+        "name": "Code.gs",
+        "sha256": "85beffdd850b66ac9e651f07db58704ea63597b6e043cf596ba743a018e0d758",
+        "actualSHA256": "85beffdd850b66ac9e651f07db58704ea63597b6e043cf596ba743a018e0d758",
+        "matches": true
+      },
+      {
+        "name": "UserApp.html",
+        "sha256": "fa2868aaf4436f1bfbaf5eaf84f4f2cc5bd1afb1910735e1077f1c2f33dac4a0",
+        "actualSHA256": "fa2868aaf4436f1bfbaf5eaf84f4f2cc5bd1afb1910735e1077f1c2f33dac4a0",
+        "matches": true
+      },
+      {
+        "name": "appsscript.json",
+        "sha256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2",
+        "actualSHA256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2",
+        "matches": true
+      }
+    ]
+  },
+  "localRegression": {
+    "command": "node --test uji-coba/tahap-5/tests/backend.test.cjs uji-coba/review-kandidat/master-outcome.test.cjs uji-coba/tahap-6/*.test.cjs uji-coba/tahap-7/*.test.cjs uji-coba/tahap-8/*.test.cjs uji-coba/tahap-9/integration.test.cjs",
+    "provider": "MOCK_NOT_GOOGLE",
+    "passed": 82,
+    "failed": 0,
+    "exitCode": 0,
+    "durationMs": 8800.84775
+  },
+  "masterUI": {
+    "status": "MISSING",
+    "evidence": [
+      "src/client/monitoring-app.js names/navigation has no Master pages",
+      "src/client/google-adapter.js has no apiMasterRead/apiMasterMutate calls"
+    ],
+    "backendEndpointsPresent": true
+  },
+  "browser": {
+    "cuaInventory": "BROWSER_ACCESS_HOST_UNAVAILABLE",
+    "chromePlugin": "CONNECTED",
+    "googleTestPageOpened": true
+  },
+  "google": {
+    "url": "https://script.google.com/macros/s/AKfycbxaTvZSTa5LH5sRaQM0G1mNvwbz2GjU9JMAYvL9JcHp/dev",
+    "visibleText": "Fondasi backend Tahap 5. Antarmuka User masih prototipe; integrasi laporan dilakukan pada Tahap 6.",
+    "currentCandidateServed": false,
+    "sourceReadbackVerified": false,
+    "sourceHash": null,
+    "ownerVerified": false,
+    "privacyVerified": false,
+    "login": "NOT_RUN",
+    "storage": "NOT_RUN",
+    "rbac": "NOT_RUN",
+    "exports": "NOT_RUN",
+    "pendingCommit": null,
+    "testSessionsCreated": 0,
+    "mutations": 0
+  },
+  "next": "IMPLEMENT_MASTER_UI_THEN_BACKUP_COMPARE_AND_APPROVE_CANDIDATE_INSTALL_ON_T5"
+}

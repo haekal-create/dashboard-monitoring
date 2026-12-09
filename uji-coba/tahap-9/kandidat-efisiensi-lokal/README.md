@@ -1,0 +1,20 @@
+# Kandidat efisiensi lokal — 22 November 2026
+
+Pemasangan disetujui pemilik dan dilakukan pada 23 November 2026. Sumber Google sebelum pemasangan cocok dengan baseline; ketiga berkas baca balik sesudah pemasangan cocok dengan kandidat. Uji singkat Executive Admin (10.23.02 WIB, empat aset, nol liter untuk 23 November) dan Data Alat Admin (10.25.59 WIB, 26 laporan: 23 Selesai dan 3 Progres, November tanpa filter tanggal) lulus. Executive Viewer juga lulus (10.28.03 WIB, empat aset dan nol liter untuk 23 November). Data Alat Viewer lulus pada hasil 10.28.29 WIB. Admin dan Viewer menampilkan 26 laporan dan baris terakhir 55,00 liter di halaman kedua. PDF Viewer dari halaman kedua memuat 26 laporan dan 10 kolom dalam empat halaman. Pemeriksaan teks cocok dengan sampel sebelumnya setelah waktu hasil dan urutan pasangan filter diselaraskan. Ekspor Excel Admin memuat 26 laporan dan 10 kolom, dengan isi sel laporan dan gaya yang cocok dengan sampel sebelumnya. Berkas baru diperiksa melalui struktur XLSX. Variasi keluaran lain dan akses simultan tetap terbuka. [Hasil pemasangan](HASIL_PEMASANGAN.json). Build memakai sumber aktif dan resep aplikasi resmi. HTML dan manifest identik dengan catatan baca balik T5 sebelumnya. Perbedaan Code.gs hanya pada Repo_.load dan daftar tabel Monitoring.
+
+- Repo membentuk baris dan memeriksa kunci duplikat dalam satu loop, lalu melepas referensi lokal tabel mentah. Data provider tidak diubah.
+- Monitoring mempertahankan pemeriksaan sesi, peran, dan kesiapan transaksi sebelum membaca tabel kebutuhan tampilan; tabel autentikasi tidak dibaca ulang.
+- Regresi terbaru: **101 lulus, 0 gagal**, tersedia di [hasil regresi](HASIL_REGRESI.txt).
+- Pembacaan fixture 100.000 laporan: [hasil tiga putaran](../HASIL_100000_ANGGARAN_60DETIK.json). Ini bukti lokal, bukan pengukuran Google atau pengguna simultan.
+
+[Perbandingan hash](PERBANDINGAN.json) mencatat kandidat Code.gs `65f65b065a55d12d60987c89f3dfe990f1353891b2c1ae21662c9bf3add280a6` terhadap catatan T5 `a668cf1da53f7bb45fc25beb7f4a3250dffa56d081470f56da7420b963988bb5`. [Builder](build.cjs) hanya menulis paket lokal ini. Berkas BUILD_CHECK.json berasal dari resep Tahap 8; nomor stage menunjukkan resep yang digunakan, bukan penerimaan ulang Tahap 8.
+
+Pemeriksaan akses terbaru: target /dev, peran Admin dan label Data Dummy terlihat. Hasil lama di layar memuat 26 laporan, 23 Selesai dan 3 Progres; waktu data masih 20.32.44 WIB, sehingga tidak dianggap hasil baca baru. Host browser tidak tersedia, navigasi native tidak berpindah, kemudian kontrol native mengembalikan elementHasNoFrame/noWindowsAvailable. Tidak ada hasil uji Google baru yang dinyatakan lulus.
+
+Langkah pemasangan yang memerlukan persetujuan spesifik: pada T5 /dev Data Dummy yang sama, cadangkan dan cocokkan sumber aktual dengan baseline di atas; hentikan bila berbeda. Pasang kandidat Code.gs saja, baca balik dan cocokkan hash, lalu uji baca Admin/Viewer dan keluaran sampel yang sudah tersedia. Jika terjadi regresi, pulihkan Code.gs cadangan dan cocokkan baca balik. Tidak membuat resource, mengubah skema atau mengimpor fixture besar. Akses simultan 1/5/10/25 tetap menunggu kontrol dan sesi pengujian yang memadai.
+
+Pemilik telah memberikan persetujuan spesifik untuk kandidat Repo dan Monitoring ini, termasuk pencadangan, verifikasi, uji ulang, dan pemulihan jika gagal. Aturan persetujuan berasal dari AGENTS.md Bagian 2.6 dan 6. Kondisi commit Google dan sumber aktual tetap belum terverifikasi.
+
+Uji lanjutan Excel Viewer berhasil setelah memuat ulang Data Alat. Berkas dari halaman kedua mencantumkan waktu hasil 10.48.49 WIB dan memuat seluruh 26 laporan dalam 10 kolom. Isi sel laporan dan gaya cocok dengan Excel Admin. Pemeriksaan dilakukan pada struktur XLSX. Percobaan PDF Admin belum terverifikasi. Berkas PDF yang muncul membawa waktu hasil Viewer sebelumnya (10.28.29 WIB).
+
+Pada 24 November, PDF Admin dari halaman kedua lulus pemeriksaan isi. Empat halaman memuat 26 laporan dengan waktu hasil 14.28.37 WIB, sesuai layar Admin. Isi laporan cocok dengan sampel Viewer dan baris terakhir memuat 55,00 liter.

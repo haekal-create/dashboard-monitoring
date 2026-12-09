@@ -1,0 +1,1132 @@
+{
+  "note": "Inventory of 120 CP-1 IDs, not 134 tests mapped one-to-one. Full scenario statuses not promoted by this run.",
+  "cases": [
+    {
+      "id": "BOOT-01",
+      "prd": "12.8; 13.3.3; 14",
+      "steps": "Database uji baru; jalankan bootstrap privat satu kali.",
+      "expected": "18 sheet sesuai manifest; laporan tepat 29 kolom, relasi 2, tidak ada kolom Periode/ID master pada laporan; satu Admin; READY hanya setelah semua prasyarat sah.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "BOOT-02",
+      "prd": "12.8; 13.3.3",
+      "steps": "Ulangi bootstrap/redeploy setelah Admin ada, termasuk dengan password awal berbeda.",
+      "expected": "Tidak membuat Admin kedua atau menimpa/reset kredensial; hasil sebelumnya diverifikasi.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "BOOT-03",
+      "prd": "13.3.3",
+      "steps": "Putuskan proses setelah struktur sebagian, sebelum Admin, lalu setelah batch final; lanjutkan verifikasi.",
+      "expected": "Tidak ada siap palsu; bagian sah tidak ditimpa; receipt/fence menentukan hasil; Admin yang sudah terbentuk tidak direset.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "BOOT-04",
+      "prd": "2.1; 12.8",
+      "steps": "Arahkan konfigurasi uji ke ID database lama/manifest berbeda; panggil bootstrap.",
+      "expected": "Ditolak sebelum menulis; tidak mengimpor laporan/kredensial lama.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "BOOT-05",
+      "prd": "5; 12.8",
+      "steps": "Panggil fungsi bootstrap/helper melalui UI/RPC tanpa wewenang teknis.",
+      "expected": "Tidak dapat menjalankan bootstrap atau mendapat secret/config; helper privat tidak menjadi endpoint publik.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "BOOT-06",
+      "prd": "10.1; 10.5; 13.3.3",
+      "steps": "Bandingkan seed dengan PRD dan daftar kode resmi yang disuplai pemilik.",
+      "expected": "10 CRO/17 Regional, 23 Rincian awal serta referensi terkunci cocok; kode fixture tidak masuk seed organisasi.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "BOOT-07",
+      "prd": "13.3.3",
+      "steps": "Ubah satu header/duplikasi ID/relasi hilang di salinan DB uji, kemudian load/simpan.",
+      "expected": "INTEGRITY_ERROR; tidak menebak target baris, memperbaiki diam-diam atau menampilkan nol sukses.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "BOOT-08",
+      "prd": "12.6; 13.3.1",
+      "steps": "Periksa client, log, receipt, ekspor dan konfigurasi terpublikasi setelah setup dummy.",
+      "expected": "Tidak ada password/konfirmasi/token/hash/salt kredensial atau URL database bocor; penyimpanan privat dibatasi.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "BOOT-09",
+      "prd": "13; 13.3.4",
+      "steps": "Uji KDF dengan test vector, salt berbeda, karakter multibyte dan 64 karakter; ukur durasi.",
+      "expected": "Hash/verifikasi tepat; salt aman; waktu/memori dicatat. Belum boleh lanjut jika keamanan/kelayakan runtime tidak terbukti.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "BOOT-10",
+      "prd": "5; 13",
+      "steps": "Uji deployment pada akun/domain sasaran tanpa memberi pengguna akses file database.",
+      "expected": "Login internal dapat bekerja dalam kebijakan organisasi; sumber tidak dibagikan ke role aplikasi; tidak memakai opsi publik yang melampaui izin.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUTH-01",
+      "prd": "12.6",
+      "steps": "Uji password 7, 8, 64, 65 code point, simbol/emoji/spasi dan perbedaan kapital pada semua jalur penetapan.",
+      "expected": "8–64 diterima jika bukan lemah; batas lain ditolak; spasi/kapital tidak diubah; konfirmasi persis; tidak ada truncation.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUTH-02",
+      "prd": "12.6",
+      "steps": "Coba password umum/pola mudah ditebak, serta password kuat tanpa campuran karakter wajib.",
+      "expected": "Yang lemah ditolak menurut daftar/pola versi uji; tidak menambahkan syarat kombinasi atau ganti berkala.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUTH-03",
+      "prd": "12.2; 12.3",
+      "steps": "Ganti Admin dengan password lama salah, baru sama, konfirmasi salah; lalu ganti sah.",
+      "expected": "Kasus salah tidak mengubah akses; kasus sah mencabut seluruh sesi Admin lama saja; tidak ada Forgot/Reset Admin.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUTH-04",
+      "prd": "12.5",
+      "steps": "Dua tab Admin membuat Viewer pertama bersamaan; setelah ada coba Create lagi.",
+      "expected": "Tepat satu Viewer; tidak berubah menjadi reset tersembunyi. Reset terpisah dengan konfirmasi/versi terbaru.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUTH-05",
+      "prd": "10.4.7; 12.5",
+      "steps": "Reset password User A dan Viewer; gunakan sesi lama masing-masing serta User B/Admin.",
+      "expected": "Semua sesi sasaran ditolak, akses lain tetap; status Nonaktif tidak otomatis menjadi Aktif.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUTH-06",
+      "prd": "12.7",
+      "steps": "Empat password salah lalu benar; kemudian lima salah dan coba benar sebelum/tepat sesudah akhir 5 menit.",
+      "expected": "Keberhasilan awal mereset; setelah lima gagal diblokir sampai deadline; percobaan tidak menggeser deadline; setelahnya dapat verifikasi lagi.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUTH-07",
+      "prd": "12.7",
+      "steps": "Kirim kegagalan login dari beberapa tab; hapus cache; retry loginAttemptId sama; ubah password pada ID sama; uji akses lain.",
+      "expected": "Satu percobaan dihitung sekali; ID sama/password berbeda ditolak sebelum KDF, tidak menjadi cara menebak tanpa limit; total persisten; akses lain/sesi sah tetap.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUTH-08",
+      "prd": "6.3",
+      "steps": "Jam uji: tepat sebelum/saat 30 menit idle atau 8 jam absolut sesi biasa; kirim aktivitas.",
+      "expected": "Sebelum batas sah; pada batas ditolak sebelum touch; aktivitas tidak menggeser batas absolut.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUTH-09",
+      "prd": "6.3",
+      "steps": "Remember off/on, buka browser kembali; uji 24 jam idle/7 hari absolut, Logout/reset sesudahnya.",
+      "expected": "Default off; Remember hanya pengenal; batas/ pencabutan tetap berlaku dan tidak membuat sesi baru otomatis.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUTH-10",
+      "prd": "6.3",
+      "steps": "Mengetik aktif 35 menit, lalu hanya biarkan polling/timer berjalan tanpa interaksi.",
+      "expected": "Aktivitas nyata terbatasi mencapai server; timer/polling tidak mempertahankan sesi; tidak ada log per ketikan.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUTH-11",
+      "prd": "6.2",
+      "steps": "Logout Batal lalu Keluar; buka dua tab ID sesi sama dan perangkat dengan sesi berbeda.",
+      "expected": "Batal tidak mencabut; Keluar mencabut ID yang sama saja, membersihkan lokal; sesi berbeda tetap sah.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "integration.test.cjs:T9-02",
+        "bukti-browser/suite-6/HASIL.json"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUTH-12",
+      "prd": "6.2",
+      "steps": "Putus koneksi saat Logout; retry capability pencabutan, lalu coba capability salah/untuk sesi lain.",
+      "expected": "Pesan belum terkonfirmasi; hanya sasaran benar dapat dicabut; retry tidak menggandakan log; capability tidak memberi akses baca/login.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "../perbaikan-respons-logout-t5/runtime/runtime.test.cjs",
+        "HASIL_REGRESI.txt"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUTH-13",
+      "prd": "6.2; 13.3.1",
+      "steps": "Jadwalkan save vs Logout dengan dua urutan commit.",
+      "expected": "Save dahulu tetap tersimpan; Logout dahulu menolak save lama; respons terlambat tidak membuka UI kembali.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "integration.test.cjs:T9-02"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUTH-14",
+      "prd": "10.4.6; 10.4.8",
+      "steps": "Password benar pada Kebun aktif tetapi Regional Nonaktif; aktifkan lagi dan pakai sesi lama.",
+      "expected": "Login diblokir dengan sebab tepat; tidak mengubah status anak; aktif kembali perlu sesi baru.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUTH-15",
+      "prd": "10.4.8; 13.3.1",
+      "steps": "Nonaktif/reset bersamaan save; ulangi dengan KDF login yang membaca kredensial sebelum reset.",
+      "expected": "Pemeriksaan terbaru dalam lock menentukan urutan; verifikasi kredensial lama tidak menerbitkan sesi setelah revisi berubah.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "SEC-01",
+      "prd": "5.2; 7.9",
+      "steps": "User A memalsukan kode Kebun/recordId/assetId milik B pada baca, Edit, Hapus, referensi.",
+      "expected": "Server menolak tanpa membocorkan isi; scope dari sesi, bukan filter/label client.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "SEC-02",
+      "prd": "5.2; 5.4",
+      "steps": "Admin/Viewer memanggil CREATE/UPDATE/DELETE laporan atau perubahan status secara langsung.",
+      "expected": "Semua ditolak; tidak ada impor/generic CRUD sebagai jalan lain.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "SEC-03",
+      "prd": "5.2; 12.5",
+      "steps": "Viewer memanggil Master, Log, Pengaturan, reset/password dan metadata endpoint.",
+      "expected": "Ditolak; Viewer hanya enam halaman baca dan Excel/PDF/Print yang diizinkan.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "SEC-04",
+      "prd": "5.2; 9",
+      "steps": "User memanggil Executive nasional/ekspor/Print menggunakan resultId yang ditebak/disalin.",
+      "expected": "Ditolak server meski tombol disembunyikan/dimanipulasi.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "SEC-05",
+      "prd": "13.3.1–13.3.2",
+      "steps": "Tukar requestId/resultId/chunkId antarakses/sesi, ubah role atau signature token.",
+      "expected": "Tidak mendapat hasil/receipt/file akses lain; konteks dan otorisasi selalu diverifikasi.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "SEC-06",
+      "prd": "5; 6.3",
+      "steps": "Cabut akses di tengah download chunk atau pagination; panggil halaman berikut.",
+      "expected": "Tidak ada chunk/halaman baru lewat guard usang; file belum lengkap tidak ditawarkan sebagai sukses.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "integration.test.cjs:T9-03"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "SEC-07",
+      "prd": "7.4.8; 9; 13",
+      "steps": "Masukkan teks <script>, HTML, =HYPERLINK, +cmd, @SUM dan nomor 00123 melalui field sah.",
+      "expected": "Tetap teks; tidak XSS/formula; nol awal utuh; audit/output tidak menjalankan input.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "integration.test.cjs:T9-09"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "SEC-08",
+      "prd": "13.3.1",
+      "steps": "Panggil API dengan field asing, nomor baris, rentang sheet, target berlebih atau JSON cacat.",
+      "expected": "Validasi envelope/whitelist menolak; tidak ada API pembaca/penulis sheet bebas.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "integration.test.cjs:T9-09"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "FORM-01",
+      "prd": "7.4.7",
+      "steps": "Login/buka ulang Input; lalu berhasil simpan tanggal susulan dan lihat form.",
+      "expected": "Awal Kebun terkunci/tanggal hari ini/isian alat kosong; sukses tetap Input, Kebun+tanggal pilihan bertahan, isian alat kosong.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "FORM-02",
+      "prd": "7.4; 7.4.1; 7.4.8",
+      "steps": "Meter 5,00 × faktor 2,00; integer 5; 5,0; meter 0,00; faktor 0,00.",
+      "expected": "Hasil 10,00/0,00 sesuai kombinasi, angka tersimpan numerik dan tampilan dua desimal; nol bukan kosong.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "FORM-03",
+      "prd": "7.4; 8.2",
+      "steps": "Untuk Progres/Selesai uji meter/faktor kosong, titik 5.00, 1.000,00, negatif, 1e3, NaN dan tiga desimal.",
+      "expected": "Ditolak tanpa commit; pesan field; form tetap; tidak mengganti dengan 0.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "FORM-04",
+      "prd": "7.4.8",
+      "steps": "Uji 1,01 × 0,50, nilai di batas representasi, produk overflow dan total overflow.",
+      "expected": "Pembulatan sesuai DT 5.1; ketidakmampuan menyimpan angka tepat ditolak, tidak ada sebagian data.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "FORM-05",
+      "prd": "7.3; 7.4",
+      "steps": "Uji setiap Status Operasional × Kondisi × Progres/Selesai; hilangkan masing-masing field wajib.",
+      "expected": "Pilihan independen; Status Operasional/Satuan/Type tetap wajib; Keterangan Rusak wajib untuk tiga kondisi rusak.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "FORM-06",
+      "prd": "7.3; 7.4.8",
+      "steps": "Kosongkan Operator Inti, isi Helper; kosongkan Tahun/SIO/job/activity; uji Tahun 0, desimal, huruf, >tahun operasional.",
+      "expected": "Opsional tidak dipaksa saling bergantung; tahun salah ditolak; tahun sah empat digit diterima tanpa perkiraan otomatis.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "FORM-07",
+      "prd": "7.4.8; 10.2; 10.5",
+      "steps": "Uji setiap field teks tepat batas dan satu code point lebih, termasuk emoji; Type/Rincian di form User.",
+      "expected": "Batas 100/1000/2000/3000 diterapkan tanpa potong; User tetap dropdown, batas master diuji pada Admin.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "FORM-08",
+      "prd": "7.4; 7.10",
+      "steps": "F1: submit operasional 8 Juni pada 12 Juni; coba tanggal besok dan tanggal kalender invalid.",
+      "expected": "Filter/laporan memakai 8; kartu submit/log memakai 12; masa depan/tanggal invalid ditolak.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "FORM-09",
+      "prd": "7.4.3; 7.7",
+      "steps": "Simpan Progres; Selesai; Edit Selesai→Selesai; Selesai→Progres; Batal konfirmasi; ubah payload setelah konfirmasi.",
+      "expected": "Konfirmasi setiap simpan Selesai setelah validasi; Progres tanpa konfirmasi Selesai; Batal tidak commit; payload berubah harus konfirmasi ulang.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "FORM-10",
+      "prd": "7.4.2",
+      "steps": "Buat validasi gagal, koneksi putus, server error, lalu pindah menu/refresh/tutup Edit/sesi habis.",
+      "expected": "Pada form aktif isian bertahan dan pesan tepat; aksi meninggalkan form membuang isian tanpa autosave.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "FORM-11",
+      "prd": "7.4.6; 7.9",
+      "steps": "Edit entri lama dari Monitoring, lalu bandingkan ID, waktu input, urutan dan jumlah.",
+      "expected": "Tidak pindah ke Input, ID/inputtime tetap; hanya update+versi; tidak menggandakan baris; setelah sukses tutup Edit/reload filter sama.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "FORM-12",
+      "prd": "7.2; 7.4.4",
+      "steps": "Input sengaja dua laporan dengan assetId/tanggal/payload sama tetapi requestId berbeda.",
+      "expected": "Dua Record ID sah; tidak menambah aturan satu aset satu laporan per hari.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "TX-01",
+      "prd": "7.3.1; 13.3.1",
+      "steps": "CREATE sah, periksa seluruh sheet termasuk audit/receipt/revisi.",
+      "expected": "Tepat satu laporan, pasangan, META v1, receipt dan audit sukses; seluruhnya satu commit.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "TX-02",
+      "prd": "7.3.1; 13.3.1",
+      "steps": "Sisipkan subrequest invalid pada batch laporan/relasi/META/receipt/audit, satu lokasi tiap percobaan.",
+      "expected": "Seluruh batch gagal tanpa perubahan parsial; tidak menampilkan sukses atau menyisakan relasi yatim.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "TX-03",
+      "prd": "7.4.4; 13.3.1",
+      "steps": "Klik dua kali/dua RPC bersamaan dengan requestId/payload sama; hilangkan respons sukses lalu retry.",
+      "expected": "Satu commit dan audit sukses; response replay menunjuk aksi sama, bukan submit kedua.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "TX-04",
+      "prd": "13.3.1",
+      "steps": "Retry requestId sama tetapi ubah payload, aksi, target, baseVersion atau scope.",
+      "expected": "REQUEST_REUSE_MISMATCH atau penolakan akses; tidak menimpa isi/bukti lama.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "TX-05",
+      "prd": "7.4.5; 7.9",
+      "steps": "Dua tab membuka v3; A Edit lalu B Edit/Hapus; ulangi Hapus A vs Edit B.",
+      "expected": "Satu urutan sah; versi lama ditolak; tidak force overwrite/Hapus versi terbaru tanpa peninjauan.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "TX-06",
+      "prd": "7.9; 13.3.1",
+      "steps": "Hapus Progres dan Selesai setelah konfirmasi versi; periksa relasi/META/receipt/audit/master.",
+      "expected": "Laporan/relasi/META aktif hilang bersama; master tetap; receipt/audit minimal bertahan; tidak restore.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "TX-07",
+      "prd": "13.3.1",
+      "steps": "Sesudah Hapus, replay CREATE/UPDATE/DELETE lama yang pernah sukses.",
+      "expected": "Mengakui hasil terdahulu, tidak menghidupkan record/relasi/META; tampilan baca keadaan kini.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "TX-08",
+      "prd": "7.4.2; 13.3.1",
+      "steps": "Simpan commit, lalu gagalkan reload daftar.",
+      "expected": "Simpan tetap sukses; reload gagal dengan Muat Ulang, tidak mengulang CREATE.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "TX-09",
+      "prd": "13.3.1",
+      "steps": "Matikan proses setelah fence tersimpan sebelum dispatch; setelah provider mungkin menerima; setelah commit sebelum fence dibersihkan.",
+      "expected": "Tidak ada replay batch otomatis; fence persisten menahan writer; bukti commit menyelesaikan hanya bila dapat diverifikasi.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "integration.test.cjs:T9-06,T9-07"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "TX-10",
+      "prd": "13.3.1",
+      "steps": "Simulasikan provider commit terlambat setelah RPC timeout dan receipt sementara belum ditemukan.",
+      "expected": "COMMIT_UNKNOWN tetap, tidak menyimpulkan gagal dari absence; commit terlambat tidak menghasilkan duplikasi/geseran baris.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "TX-11",
+      "prd": "13.3.1",
+      "steps": "Saat fence unknown, jalankan login, touch, laporan, master dan audit; uji definite-reject terpisah.",
+      "expected": "Semua writer mematuhi protokol; penolakan pasti dibedakan dari timeout; tidak force-unlock berbasis umur.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "TX-12",
+      "prd": "13.3.1; 12.6",
+      "steps": "Retry reset/password dengan payload sama/berbeda; inspeksi HASIL_KIRIMAN dan BUKTI_AKSES_PRIVAT.",
+      "expected": "Pembanding rahasia hanya privat; beda password requestId sama ditolak; tidak bocor ke log/receipt; sesi Admin lama tidak bypass.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "TX-13",
+      "prd": "7.3.1; 13.3.1",
+      "steps": "Hapus baris tengah, gunakan cache indeks lama untuk Edit record lain.",
+      "expected": "ID/versi diverifikasi ulang di lock; baris salah tidak berubah.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "TX-14",
+      "prd": "13.3.1",
+      "steps": "Gagalkan penulisan audit sukses dan uji audit yang mencoba mengambil lock kedua.",
+      "expected": "Mutasi tidak diklaim sukses parsial; tidak deadlock; audit memakai rencana batch pemilik transaksi.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "MASTER-01",
+      "prd": "10.1; 10.4.5",
+      "steps": "Tambah CRO baru lalu Regional/Kebun; coba ganti kode/induk/Hapus wilayah/Nonaktif CRO.",
+      "expected": "Tambah sah tersedia; tindakan terlarang ditolak; CRO diurut numerik, tidak dibatasi 10.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "MASTER-02",
+      "prd": "10.4.2; 10.4.5",
+      "steps": "Dua tab menambah Kode Kebun sama dengan password berbeda.",
+      "expected": "Tepat satu Kebun+akses; tidak ada Kebun tanpa akses karena commit parsial, tidak menimpa kredensial.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "MASTER-03",
+      "prd": "10.3; 10.4.8",
+      "steps": "Koreksi Nama Kebun; buat laporan baru, tampilkan/Edit laporan lama.",
+      "expected": "Baru memakai nama terbaru; lama tetap historis; kode dan identitas sama, tidak dua Kebun.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "integration.test.cjs:T9-04"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "MASTER-04",
+      "prd": "10.3; 10.4.6",
+      "steps": "Nonaktifkan Kebun/Regional dengan aset/laporan; lihat filter nasional dan stok.",
+      "expected": "Login dibatasi tetapi histori tetap ditelusuri, aset tidak berkurang hanya karena Nonaktif.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "MASTER-05",
+      "prd": "10.5",
+      "steps": "Tambah Rincian ke MESIN, Type asetnya lalu input User; periksa seluruh tabel/grafik/ekspor.",
+      "expected": "Rincian ke-24 dinamis; Jenis otomatis; posisi akhir kelompok Mesin sebelum Alat Berat; tambah klasifikasi belum menambah aset.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "MASTER-06",
+      "prd": "10.5.3; 13.1",
+      "steps": "Ubah warna, coba HEX invalid/duplikat beda kapital, lalu Muat Ulang dan baca paket lama.",
+      "expected": "Invalid/duplikat ditolak; paket utuh konsisten; warna Kondisi tidak berubah; nama/angka tetap terbaca.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "integration.test.cjs:T9-04"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "MASTER-07",
+      "prd": "10.5.5",
+      "steps": "Panggil rename/delete/nonaktif/move-Jenis Rincian dan tambah nilai Kondisi/Satuan lewat RPC.",
+      "expected": "Ditolak; hanya Tambah Rincian/Ubah Warna, referensi sistem terkunci.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "MASTER-08",
+      "prd": "10.2.1–10.2.3",
+      "steps": "Tambah GNS-01 di Kebun A dan B; coba duplikat trim/kapital di A/Rincian sama termasuk aset retired.",
+      "expected": "Antarkebun sah; dalam kelompok sama ditolak; satu baris satu aset tanpa jumlah.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "MASTER-09",
+      "prd": "7.3.1; 10.2.3",
+      "steps": "F1: pilih G2 untuk operasional 9 Juni dan 10 Juni pada hari server 12 Juni.",
+      "expected": "Tanggal 9 boleh susulan, 10 tidak; opsi berdasarkan tanggal laporan, bukan hanya aset aktif hari ini.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "integration.test.cjs:T9-05"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "MASTER-10",
+      "prd": "10.2.7",
+      "steps": "Jadwalkan Hapus hari ini/kemarin/sama S, kemudian besok yang sah.",
+      "expected": "Tiga awal ditolak; H>S dan H>hari ini diterima hanya tanpa laporan terkait bertanggal ≥H.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "MASTER-11",
+      "prd": "10.2.7; 13.3.1",
+      "steps": "Buat laporan terkait Progres/Selesai ≥ calon H; coba jadwal; race input vs jadwal.",
+      "expected": "Ditolak jika melanggar; urutan commit tidak meninggalkan laporan di luar rentang.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "MASTER-12",
+      "prd": "10.2.8",
+      "steps": "Ubah/batalkan jadwal sebelum berlaku pada dua tab; ulangi pada hari H.",
+      "expected": "Sebelum H memerlukan versi terbaru/validasi seluruh laporan; mulai H ditolak tanpa reaktivasi.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "MASTER-13",
+      "prd": "10.2.9",
+      "steps": "Koreksi Type/S sebelum H; coba S melewati tanggal laporan pertama atau S≥H.",
+      "expected": "Koreksi sah diizinkan, rentang tidak sah ditolak, ID/Kebun/Rincian tetap.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "MASTER-14",
+      "prd": "7.3.1; 10.2.9",
+      "steps": "User membuka form, Admin mengganti Type; simpan. Ulangi hanya perubahan jadwal yang masih mencakup tanggal.",
+      "expected": "Label berubah meminta tinjau ulang; jadwal valid saja tidak menolak berdasarkan versi master semata.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "MASTER-15",
+      "prd": "10.2.9",
+      "steps": "Koreksi Type master lalu lihat laporan lama dan Edit satu laporan melalui User.",
+      "expected": "Histori massal tidak diganti; hubungan ID tetap; hanya Edit sah User memperbarui label laporan yang dipilih.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "MASTER-16",
+      "prd": "10.2.10",
+      "steps": "Hapus terjadwal aset asal dan tambah tujuan secara manual.",
+      "expected": "Dua ID/rentang independen; tidak ada transfer/link otomatis atau pemulihan aset lama.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "VIEW-01",
+      "prd": "6; 7.9; 7.10",
+      "steps": "Masuk masing-masing role; buka seluruh menu; cocokkan User dan Viewer.",
+      "expected": "User tiga menu, Viewer enam halaman baca; tanpa menu yang telah dihapus/Search/Export User.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "VIEW-02",
+      "prd": "6.4; 7.4.7",
+      "steps": "Ubah filter tiap halaman, pindah/refresh, lalu login sesi baru; coba Lihat Data.",
+      "expected": "Filter terpisah per halaman dipulihkan saat sesi sah dengan load terbaru halaman 1; sesi baru default; konteks eksplisit Lihat Data menang.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "VIEW-03",
+      "prd": "7.6; 7.6.6; 8.4",
+      "steps": "Buka semua halaman pertama kali, lalu Tahun/Bulan/Kuartal/Tanggal/CRO/Regional/Kebun bertentangan.",
+      "expected": "Executive tanggal hari ini; lainnya default sesuai DT 9.1; konflik diselaraskan UI/ditolak server; cascade wilayah termasuk CRO dengan Regional Semua.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "VIEW-04",
+      "prd": "7.9",
+      "steps": "F1: tampilkan Monitoring User A dengan Semua/Progres/Selesai dan Tanggal 8 Juni.",
+      "expected": "Tepat 5 kolom, tanpa Operator/Search/Input Baru; jumlah 7/1/6 untuk seluruh Juni A dan 5 untuk Semua tanggal 8; urut input terbaru.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "VIEW-05",
+      "prd": "7.10",
+      "steps": "F1: Rekap User A tanggal 8 dan kartu submit pada 12 Juni; Edit lalu Hapus satu catatan.",
+      "expected": "Tabel 5 baris/12 kolom kedua status; kartu awal 7 hari ini/bulan ini; Edit tidak menambah, Hapus mengurangi; nama historis tetap.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "VIEW-06",
+      "prd": "7.6",
+      "steps": "F1: Executive Kebun A tanggal 8 Juni dan nasional tanggal 8 Juni.",
+      "expected": "A: 2 aset sekarang, Liter36, Kondisi 2 Baik/1 Ringan/0 Sedang/1 Berat. Nasional: 3 aset, Liter41, Kondisi 3/1/0/1.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "VIEW-07",
+      "prd": "7.6",
+      "steps": "Ubah periode F1 Juni ke tanggal 8, wilayah sama; nonaktifkan akun A.",
+      "expected": "BBM/Kondisi mengikuti periode, stok tetap posisi hari ini dan tidak dipengaruhi Nonaktif; tidak disebut total aset dari jumlah laporan.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "VIEW-08",
+      "prd": "7.6.3",
+      "steps": "F1: matriks A tanggal 8; klik sel Rusak Ringan GENSET, lalu total Rincian.",
+      "expected": "Matriks count Selesai dan stok terpisah; sel membawa Kondisi Ringan/Status Selesai; total membawa Kondisi Semua; Operasional Semua.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "VIEW-09",
+      "prd": "7.6.4",
+      "steps": "F1: Data A filter Semua/Progres/Selesai; buka Detail, unduh nanti.",
+      "expected": "Layar 11 kolom, 10 informasi+Detail; Detail29 baca-saja; tidak menyediakan Edit/status/Hapus Admin atau total BBM campuran.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "VIEW-10",
+      "prd": "7.6.5",
+      "steps": "F1 plus CRO 2/10 dan Rincian baru: Rekap nasional/regional/kebun.",
+      "expected": "23 kolom Selesai; tanggal operasional; ketRusak/uraian lengkap; urutan sesuai DT, CRO2 sebelum10, No berlanjut halaman.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "VIEW-11",
+      "prd": "8.2; 8.5; 8.5.1",
+      "steps": "F1: Rekap BBM nasional tanggal 8; ubah nama master dan UPDATE waktu R1.",
+      "expected": "4 kelompok, Liter16/0/20/5 total41; nama kelompok G1 dari R2, bukan master/UPDATE atau Progres R4; enam kolom.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "integration.test.cjs:T9-01,T9-04"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "VIEW-12",
+      "prd": "8.6; 8.8",
+      "steps": "F1: Dashboard BBM nasional tanggal 8 lalu Juni/kuartal/tahun.",
+      "expected": "Tanggal8 total41 kontribusi4; Juni total51 kontribusi6; komposisi Jenis=Rincian=total; tren hanya kuartal/tahun tanpa Tanggal.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "VIEW-13",
+      "prd": "7.6.7; 8.2",
+      "steps": "Baca periode tanpa laporan lalu simulasi source gagal atau Liter kosong tidak sah.",
+      "expected": "Kosong sukses boleh nol/ekspor; source gagal/Liter invalid bukan nol sukses; seluruh paket gagal bila integritas tak terbukti.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "VIEW-14",
+      "prd": "7.6.7; 8.9",
+      "steps": "Fixture >100 baris dengan timestamp sama, nama Unicode dan pagination 25.",
+      "expected": "Comparator stabil tanpa hilang/duplikat; nomor berlanjut; urutan tidak tergantung locale browser atau nomor baris fisik.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "integration.test.cjs:T9-08"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "RESULT-01",
+      "prd": "13.3.2",
+      "steps": "Ubah laporan di antara baca R0, beberapa rentang sumber, dan R1.",
+      "expected": "Hasil campuran dibuang; retry terbatas atau Muat Ulang; tidak menerbitkan resultId palsu.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "RESULT-02",
+      "prd": "13.3.2",
+      "steps": "Buka ringkasan 100 laporan, Hapus satu; ekspor paket utuh lalu Muat Ulang.",
+      "expected": "Ekspor paket lama100 waktu lama; Muat Ulang99. Tidak mencampur palet/angka/waktu atau mengganti otomatis.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "integration.test.cjs:T9-08"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "RESULT-03",
+      "prd": "13.3.2",
+      "steps": "Buka daftar besar lalu Edit/Hapus di halaman yang belum dilihat; minta halaman2/ekspor.",
+      "expected": "Perubahan seluruh hasil terdeteksi; RESULT_STALE bila hasil lama tidak tersedia, filter tetap dan reload halaman1.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "integration.test.cjs:T9-08"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "RESULT-04",
+      "prd": "13.3.2",
+      "steps": "Hapus cache manifest atau satu chunk ringkasan/file, tetapi receipt simpan masih ada.",
+      "expected": "Minta Muat Ulang untuk hasil tampilan; tidak ada file parsial; tidak menulis ulang laporan dari hilang cache.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "RESULT-05",
+      "prd": "7.6.G; 13.3.2",
+      "steps": "Minta A lalu B, balas A terakhir; ulangi Muat Ulang dua kali filter sama.",
+      "expected": "Hanya session/page/call generation terbaru diterapkan; waktu data tidak mundur.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "RESULT-06",
+      "prd": "6.2; 13.3.2",
+      "steps": "Logout/sesi habis saat request baca berjalan; balas sesudah login role berbeda.",
+      "expected": "Respons lama diabaikan; tidak mengembalikan tampilan atau scope sesi lama.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "RESULT-07",
+      "prd": "10.2.7; 13.3.2",
+      "steps": "Jam uji melewati tengah malam Hapus/mulai berlaku tanpa perubahan row.",
+      "expected": "Paket bergantung hari kedaluwarsa; stok/dropdown baru benar; laporan lama tetap. Tidak perlu hapus fisik/cron harian.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "integration.test.cjs:T9-05"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "RESULT-08",
+      "prd": "10.5.3; 13.3.2",
+      "steps": "Ubah palet/nama wilayah di tengah pembacaan dan ekspor paket lama.",
+      "expected": "Baru harus konsisten satu versi; paket lama utuh memakai label/palet/waktu lama; jika hilang minta Muat Ulang.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "integration.test.cjs:T9-04"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "RESULT-09",
+      "prd": "13.3.2",
+      "steps": "Ubah filter ketika ekspor berjalan, manipulasi page/pageSize/contextHash client.",
+      "expected": "File terikat konteks awal; halaman ilegal ditolak; client tidak menentukan angka/label server.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "EXPORT-01",
+      "prd": "7.6.E; 9.2",
+      "steps": "Ekspor Executive F1 ke ketiga format.",
+      "expected": "Excel tabel ringkasan; PDF/Print angka+2 grafik, filter/waktu/acuan aset berbeda jelas; bukan database.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "EXPORT-02",
+      "prd": "7.6.3; 7.6.7",
+      "steps": "Ekspor Dashboard Alat dengan nol kategori dan Rincian ke-24.",
+      "expected": "Aset/matriks/subtotal utuh; PDF/Print hstack; angka sama layar, semua kategori relevan, bukan Top-N.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "EXPORT-03",
+      "prd": "7.6.4; 7.6.7",
+      "steps": "Ekspor Data Alat Semua/Progres/Selesai >1 halaman.",
+      "expected": "10 kolom tanpa Detail; semua hasil filter, bukan halaman1; status/filter/urutan sama layar.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "EXPORT-04",
+      "prd": "7.6.5; 7.6.7",
+      "steps": "Ekspor Rekap23 dengan KetRusak2000/Activity3000, Tahun kosong, mesin00123.",
+      "expected": "Seluruh teks/kolom terbaca/utuh; PDF paginasi/blok tidak kehilangan identitas; kosong bukan0, nol awal tetap.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "EXPORT-05",
+      "prd": "8.10",
+      "steps": "Ekspor Dashboard BBM pada Tanggal, Bulan, Kuartal dan Tahun.",
+      "expected": "Excel tabel dan PDF/Print grafik sesuai konteks; tren hanya ketika tampil; total/kontribusi/satuan tepat.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "EXPORT-06",
+      "prd": "8.5; 8.10",
+      "steps": "Ekspor Rekap BBM >1 halaman termasuk kelompok nol.",
+      "expected": "6 kolom tanpa No/ID/CRO/Regional; seluruh kelompok dan total sama, Liter nol tetap angka0.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "EXPORT-07",
+      "prd": "9; 13",
+      "steps": "Buka .xlsx hasil pada Excel dan pembaca kedua; inspeksi tipe sel angka/tanggal/teks serta format Meter+Satuan.",
+      "expected": "XLSX asli valid tanpa peringatan repair; angka dapat dijumlah, tanggal sah, teks bukan formula, satuan terjaga tanpa kolom tambahan.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "EXPORT-08",
+      "prd": "13.1; 9",
+      "steps": "Render PDF/Print layar kecil/lebar, nama panjang, grafik nol dan seluruh23kolom.",
+      "expected": "Font/token sesuai PRD, header/angka/label/legenda terbaca; tombol/nav tidak tercetak; semua halaman diperiksa visual.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "EXPORT-09",
+      "prd": "13.3.2",
+      "steps": "Mulai keluaran saat loading/gagal/result stale; coba permintaan langsung server.",
+      "expected": "Tidak tersedia/ditolak, tidak membuat file dari UI lama atau menganggap gagal sebagai kosong.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "EXPORT-10",
+      "prd": "13.3.2; 13.3.4",
+      "steps": "Lewati batas baris/bytes/waktu; hilangkan chunk terakhir; gagal konversi/kuota.",
+      "expected": "Galat jujur, tidak file parsial/tidak audit sukses palsu; source tetap; saran filter lebih sempit.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "EXPORT-11",
+      "prd": "11.2; 9",
+      "steps": "Retry ekspor requestId sama; batal dialog Print; edit file unduhan.",
+      "expected": "Tidak audit sukses ganda; log Print sebatas permintaan/disiapkan; file edit tidak sinkron ke sumber.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUDIT-01",
+      "prd": "11.1",
+      "steps": "Admin filter Log tanggal/Role/Aktivitas/Kebun sasaran dan pagination, default hari ini.",
+      "expected": "Urut kejadian terbaru, target tidak tertukar aktor; tidak ada Search/Export/Print/Hapus/arsip.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUDIT-02",
+      "prd": "11.2",
+      "steps": "Login gagal pada akses dikenal/tidak dikenal; bandingkan login sukses akun global.",
+      "expected": "Gagal tidak mengklaim aktor terverifikasi; globalrole bukan identitas manusia tertentu; tidak bocor kredensial.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUDIT-03",
+      "prd": "11.2; 13.3.1",
+      "steps": "Lakukan rangkaian CRUD User, master/warna/password, ekspor dan retry.",
+      "expected": "Audit hasil yang diketahui dapat ditelusuri request/target/event; sukses aksi tunggal tidak digandakan retry.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "integration.test.cjs:T9-01,T9-06"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUDIT-04",
+      "prd": "11.3",
+      "steps": "Hapus laporan dan biarkan log melewati umur simulasi lama; periksa API/retensi.",
+      "expected": "Log/receipt tetap; tidak ada cleanup/restore laporan atau payload salinan penuh tersembunyi.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "AUDIT-05",
+      "prd": "11.2; 12.6",
+      "steps": "Pindai bukti uji/logger/error/receipt/log/file sesudah semua aksi akses.",
+      "expected": "Tidak ada password/konfirmasi/hash/salt/token; bukti tersanitasi; galat tidak membuka stack/config privat.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "integration.test.cjs:T9-09"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "CAP-01",
+      "prd": "2.1; 13; 13.3.4",
+      "steps": "Naikkan fixture laporan 100→1.000→10.000→100.000, berhenti pada batas aman; ukur load/query semua cakupan.",
+      "expected": "Catat volume/durasi p50/p95/memori/galat/kuota nyata; angka target bukan klaim kapasitas tercapai.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "HASIL_KAPASITAS.json"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "CAP-02",
+      "prd": "13; 13.3.4",
+      "steps": "Naikkan pengguna serentak 1→5→10→25 pada baca/tulis/login/ekspor campuran.",
+      "expected": "Catat antre lock/timeout/throughput, tidak duplikasi/hilang/otorisasi silang; hentikan sebelum membahayakan layanan.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "HASIL_KAPASITAS.json"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "CAP-03",
+      "prd": "11.3; 13.3.4",
+      "steps": "Tambahkan log/receipt/sesi bertahap tanpa menghapus laporan; ulangi login/mutasi/list.",
+      "expected": "Indeks/scan tetap terukur; pertumbuhan tidak ditutupi cleanup yang tidak disetujui; dokumentasikan batas.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "CAP-04",
+      "prd": "13.3.4",
+      "steps": "Bandingkan ukuran file/baris/panjang teks/chunk pada setiap renderer dan timeout provider.",
+      "expected": "Batas aman dicatat per format; parameter DT awal diganti hanya berdasar bukti, tidak mengklaim nasional tanpa batas.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "HASIL_KAPASITAS.json"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "CAP-05",
+      "prd": "6.1; 13.1; 13.3.4",
+      "steps": "Uji perangkat/browser sasaran, navigasi keyboard, tabel panjang, koneksi lambat dan tanggal browser berbeda.",
+      "expected": "Alur inti dapat dijalankan; tanggal/deadline tetap server, label/error/konfirmasi terbaca, tidak konten terpotong.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [
+        "bukti-browser/suite-6/HASIL.json",
+        "bukti-browser/suite-7/HASIL.json"
+      ],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    },
+    {
+      "id": "CAP-06",
+      "prd": "13.3.4; 17",
+      "steps": "Review semua hasil gagal/belum diuji, risiko dan batas sebelum pilot oleh pemilik.",
+      "expected": "Tidak menyatakan siap dari checklist kosong; cacat keamanan/integritas/konsistensi kritis diselesaikan atau tahap bergantung ditahan.",
+      "fullScenarioStatusThisRun": "Belum diuji",
+      "localSubsetEvidence": [],
+      "note": "Local subset/regression does not close every variation or replace historical evidence. See acceptance matrix; Google not run."
+    }
+  ]
+}

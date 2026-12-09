@@ -1,0 +1,597 @@
+{
+  "instrument": "APN28_LOGOUT_DIAGNOSTIC_DUMMY",
+  "phase": "CLEANUP",
+  "results": [
+    {
+      "name": "LOGIN_Admin",
+      "status": "PASS"
+    },
+    {
+      "name": "TERHENTI",
+      "status": "LOGIN_FAILED"
+    },
+    {
+      "name": "LOGIN_User Kebun",
+      "status": "PASS"
+    },
+    {
+      "name": "LOGIN_Viewer",
+      "status": "PASS"
+    },
+    {
+      "name": "ACTIVE_FIRST",
+      "status": "START"
+    },
+    {
+      "name": "ACTIVE_FIRST",
+      "status": "PASS"
+    },
+    {
+      "name": "FIRST_ACTOR_AUDIT_ONCE",
+      "status": "PASS"
+    },
+    {
+      "name": "RETRY_IDENTICAL",
+      "status": "START"
+    },
+    {
+      "name": "RETRY_IDENTICAL",
+      "status": "PASS"
+    },
+    {
+      "name": "ALREADY_REVOKED",
+      "status": "START"
+    },
+    {
+      "name": "ALREADY_REVOKED",
+      "status": "PASS"
+    },
+    {
+      "name": "SAME_ACCOUNT_AND_OTHER_ROLES_ISOLATED",
+      "status": "PASS"
+    },
+    {
+      "name": "SIMULATED_RESPONSE_DISCARD",
+      "status": "START"
+    },
+    {
+      "name": "SIMULATED_RESPONSE_DISCARD_VERIFIED",
+      "status": "PASS"
+    },
+    {
+      "name": "RETRY_SAME_CAPABILITY_AFTER_DISCARD",
+      "status": "START"
+    },
+    {
+      "name": "RETRY_SAME_CAPABILITY_AFTER_DISCARD",
+      "status": "PASS"
+    },
+    {
+      "name": "GOOGLE_LOGOUT_VARIATIONS",
+      "status": "PASS"
+    },
+    {
+      "name": "CLEANUP",
+      "status": "START"
+    },
+    {
+      "name": "CLEANUP",
+      "status": "PASS"
+    },
+    {
+      "name": "CLEANUP",
+      "status": "START"
+    },
+    {
+      "name": "CLEANUP",
+      "status": "PASS"
+    },
+    {
+      "name": "CLEANUP",
+      "status": "START"
+    },
+    {
+      "name": "CLEANUP",
+      "status": "PASS"
+    },
+    {
+      "name": "CLEANUP",
+      "status": "START"
+    },
+    {
+      "name": "CLEANUP",
+      "status": "PASS"
+    },
+    {
+      "name": "CLEANUP_SESSIONS_PENDING_FALSE",
+      "status": "PASS"
+    }
+  ],
+  "traces": [
+    {
+      "name": "ACTIVE_FIRST",
+      "applicationOk": true,
+      "code": "OK",
+      "stage": "FENCE_CLEAR",
+      "category": "NONE",
+      "stages": [
+        {
+          "name": "LOCK",
+          "status": "ENTER"
+        },
+        {
+          "name": "LOCK_ACQUIRED",
+          "status": "ENTER"
+        },
+        {
+          "name": "LOAD_STATE",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_STATE",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_STATE",
+          "status": "RETURN"
+        },
+        {
+          "name": "VALIDATE_CAPABILITY",
+          "status": "ENTER"
+        },
+        {
+          "name": "RESOLVE_ACTOR",
+          "status": "ENTER"
+        },
+        {
+          "name": "CHECK_REPLAY",
+          "status": "ENTER"
+        },
+        {
+          "name": "PLAN_REVOCATION",
+          "status": "ENTER"
+        },
+        {
+          "name": "PLAN_AUDIT",
+          "status": "ENTER"
+        },
+        {
+          "name": "COMMIT_LOGOUT",
+          "status": "ENTER"
+        },
+        {
+          "name": "FENCE_SET",
+          "status": "ENTER"
+        },
+        {
+          "name": "FENCE_SET",
+          "status": "RETURN"
+        },
+        {
+          "name": "BATCH_DISPATCH",
+          "status": "ENTER"
+        },
+        {
+          "name": "BATCH_DISPATCH",
+          "status": "RETURN"
+        },
+        {
+          "name": "READ_WITNESS",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_WITNESS",
+          "status": "RETURN"
+        },
+        {
+          "name": "FENCE_CLEAR",
+          "status": "ENTER"
+        },
+        {
+          "name": "FENCE_CLEAR",
+          "status": "RETURN"
+        }
+      ],
+      "revoked": true,
+      "replayed": false,
+      "pending": false
+    },
+    {
+      "name": "RETRY_IDENTICAL",
+      "applicationOk": true,
+      "code": "OK",
+      "stage": "CHECK_REPLAY",
+      "category": "NONE",
+      "stages": [
+        {
+          "name": "LOCK",
+          "status": "ENTER"
+        },
+        {
+          "name": "LOCK_ACQUIRED",
+          "status": "ENTER"
+        },
+        {
+          "name": "LOAD_STATE",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_STATE",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_STATE",
+          "status": "RETURN"
+        },
+        {
+          "name": "VALIDATE_CAPABILITY",
+          "status": "ENTER"
+        },
+        {
+          "name": "RESOLVE_ACTOR",
+          "status": "ENTER"
+        },
+        {
+          "name": "CHECK_REPLAY",
+          "status": "ENTER"
+        }
+      ],
+      "revoked": true,
+      "replayed": true,
+      "pending": false
+    },
+    {
+      "name": "ALREADY_REVOKED",
+      "applicationOk": true,
+      "code": "OK",
+      "stage": "CHECK_REPLAY",
+      "category": "NONE",
+      "stages": [
+        {
+          "name": "LOCK",
+          "status": "ENTER"
+        },
+        {
+          "name": "LOCK_ACQUIRED",
+          "status": "ENTER"
+        },
+        {
+          "name": "LOAD_STATE",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_STATE",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_STATE",
+          "status": "RETURN"
+        },
+        {
+          "name": "VALIDATE_CAPABILITY",
+          "status": "ENTER"
+        },
+        {
+          "name": "RESOLVE_ACTOR",
+          "status": "ENTER"
+        },
+        {
+          "name": "CHECK_REPLAY",
+          "status": "ENTER"
+        }
+      ],
+      "revoked": true,
+      "replayed": true,
+      "pending": false
+    },
+    {
+      "name": "RETRY_SAME_CAPABILITY_AFTER_DISCARD",
+      "applicationOk": true,
+      "code": "OK",
+      "stage": "CHECK_REPLAY",
+      "category": "NONE",
+      "stages": [
+        {
+          "name": "LOCK",
+          "status": "ENTER"
+        },
+        {
+          "name": "LOCK_ACQUIRED",
+          "status": "ENTER"
+        },
+        {
+          "name": "LOAD_STATE",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_STATE",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_STATE",
+          "status": "RETURN"
+        },
+        {
+          "name": "VALIDATE_CAPABILITY",
+          "status": "ENTER"
+        },
+        {
+          "name": "RESOLVE_ACTOR",
+          "status": "ENTER"
+        },
+        {
+          "name": "CHECK_REPLAY",
+          "status": "ENTER"
+        }
+      ],
+      "revoked": true,
+      "replayed": true,
+      "pending": false
+    },
+    {
+      "name": "CLEANUP",
+      "applicationOk": true,
+      "code": "OK",
+      "stage": "CHECK_REPLAY",
+      "category": "NONE",
+      "stages": [
+        {
+          "name": "LOCK",
+          "status": "ENTER"
+        },
+        {
+          "name": "LOCK_ACQUIRED",
+          "status": "ENTER"
+        },
+        {
+          "name": "LOAD_STATE",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_STATE",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_STATE",
+          "status": "RETURN"
+        },
+        {
+          "name": "VALIDATE_CAPABILITY",
+          "status": "ENTER"
+        },
+        {
+          "name": "RESOLVE_ACTOR",
+          "status": "ENTER"
+        },
+        {
+          "name": "CHECK_REPLAY",
+          "status": "ENTER"
+        }
+      ],
+      "revoked": true,
+      "replayed": true,
+      "pending": false
+    },
+    {
+      "name": "CLEANUP",
+      "applicationOk": true,
+      "code": "OK",
+      "stage": "CHECK_REPLAY",
+      "category": "NONE",
+      "stages": [
+        {
+          "name": "LOCK",
+          "status": "ENTER"
+        },
+        {
+          "name": "LOCK_ACQUIRED",
+          "status": "ENTER"
+        },
+        {
+          "name": "LOAD_STATE",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_STATE",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_STATE",
+          "status": "RETURN"
+        },
+        {
+          "name": "VALIDATE_CAPABILITY",
+          "status": "ENTER"
+        },
+        {
+          "name": "RESOLVE_ACTOR",
+          "status": "ENTER"
+        },
+        {
+          "name": "CHECK_REPLAY",
+          "status": "ENTER"
+        }
+      ],
+      "revoked": true,
+      "replayed": true,
+      "pending": false
+    },
+    {
+      "name": "CLEANUP",
+      "applicationOk": true,
+      "code": "OK",
+      "stage": "FENCE_CLEAR",
+      "category": "NONE",
+      "stages": [
+        {
+          "name": "LOCK",
+          "status": "ENTER"
+        },
+        {
+          "name": "LOCK_ACQUIRED",
+          "status": "ENTER"
+        },
+        {
+          "name": "LOAD_STATE",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_STATE",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_STATE",
+          "status": "RETURN"
+        },
+        {
+          "name": "VALIDATE_CAPABILITY",
+          "status": "ENTER"
+        },
+        {
+          "name": "RESOLVE_ACTOR",
+          "status": "ENTER"
+        },
+        {
+          "name": "CHECK_REPLAY",
+          "status": "ENTER"
+        },
+        {
+          "name": "PLAN_REVOCATION",
+          "status": "ENTER"
+        },
+        {
+          "name": "PLAN_AUDIT",
+          "status": "ENTER"
+        },
+        {
+          "name": "COMMIT_LOGOUT",
+          "status": "ENTER"
+        },
+        {
+          "name": "FENCE_SET",
+          "status": "ENTER"
+        },
+        {
+          "name": "FENCE_SET",
+          "status": "RETURN"
+        },
+        {
+          "name": "BATCH_DISPATCH",
+          "status": "ENTER"
+        },
+        {
+          "name": "BATCH_DISPATCH",
+          "status": "RETURN"
+        },
+        {
+          "name": "READ_WITNESS",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_WITNESS",
+          "status": "RETURN"
+        },
+        {
+          "name": "FENCE_CLEAR",
+          "status": "ENTER"
+        },
+        {
+          "name": "FENCE_CLEAR",
+          "status": "RETURN"
+        }
+      ],
+      "revoked": true,
+      "replayed": false,
+      "pending": false
+    },
+    {
+      "name": "CLEANUP",
+      "applicationOk": true,
+      "code": "OK",
+      "stage": "FENCE_CLEAR",
+      "category": "NONE",
+      "stages": [
+        {
+          "name": "LOCK",
+          "status": "ENTER"
+        },
+        {
+          "name": "LOCK_ACQUIRED",
+          "status": "ENTER"
+        },
+        {
+          "name": "LOAD_STATE",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_STATE",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_STATE",
+          "status": "RETURN"
+        },
+        {
+          "name": "VALIDATE_CAPABILITY",
+          "status": "ENTER"
+        },
+        {
+          "name": "RESOLVE_ACTOR",
+          "status": "ENTER"
+        },
+        {
+          "name": "CHECK_REPLAY",
+          "status": "ENTER"
+        },
+        {
+          "name": "PLAN_REVOCATION",
+          "status": "ENTER"
+        },
+        {
+          "name": "PLAN_AUDIT",
+          "status": "ENTER"
+        },
+        {
+          "name": "COMMIT_LOGOUT",
+          "status": "ENTER"
+        },
+        {
+          "name": "FENCE_SET",
+          "status": "ENTER"
+        },
+        {
+          "name": "FENCE_SET",
+          "status": "RETURN"
+        },
+        {
+          "name": "BATCH_DISPATCH",
+          "status": "ENTER"
+        },
+        {
+          "name": "BATCH_DISPATCH",
+          "status": "RETURN"
+        },
+        {
+          "name": "READ_WITNESS",
+          "status": "ENTER"
+        },
+        {
+          "name": "READ_WITNESS",
+          "status": "RETURN"
+        },
+        {
+          "name": "FENCE_CLEAR",
+          "status": "ENTER"
+        },
+        {
+          "name": "FENCE_CLEAR",
+          "status": "RETURN"
+        }
+      ],
+      "revoked": true,
+      "replayed": false,
+      "pending": false
+    }
+  ],
+  "limits": "Respons diabaikan adalah simulasi client; tidak membuktikan gangguan jaringan nyata."
+}

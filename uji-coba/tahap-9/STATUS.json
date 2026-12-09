@@ -1,0 +1,135 @@
+{
+  "date": "2026-11-10",
+  "checkedAtUTC": "2026-11-10T15:29:57.207Z",
+  "stage": 9,
+  "status": "LOCAL_EXECUTED_GOOGLE_BLOCKED_CAPACITY_OPEN",
+  "sourceMatchesBuild": true,
+  "sourceChangedThisStage": false,
+  "regression": {
+    "passed": 134,
+    "failed": 0,
+    "newIntegrationTests": 10,
+    "includesHistoricalInstrumentationRegressions": true
+  },
+  "browser": {
+    "groupsPassed": 27,
+    "pageErrors": 0,
+    "suites": [
+      {
+        "suite": 6,
+        "passed": 9,
+        "pageErrors": 0,
+        "cases": [
+          "LOGIN_REAL_SERVICE_LOCAL",
+          "SAVE_ZERO_PROGRESS",
+          "CONFIRM_DONE_COMMA_RESPONSE_LOSS_VERIFY",
+          "EDIT_SAME_RECORD",
+          "TWO_TABS_VERSION_CONFLICT_SESSION_ISOLATION",
+          "DELETE_CONFIRM_ATOMIC",
+          "RECAP_12_COLUMNS_CARDS",
+          "LOGOUT_CLOSE_PROTECTED",
+          "SESSION_EXPIRED_CLEARS_PROTECTED"
+        ]
+      },
+      {
+        "suite": 7,
+        "passed": 10,
+        "pageErrors": 0,
+        "cases": [
+          "ADMIN_EXECUTIVE_F1_41_TWO_CHARTS",
+          "MATRIX_DRILLDOWN_EXPLICIT_FILTERS",
+          "DETAIL29_READ_ONLY",
+          "REKAP23_SELESAI_FULL_DAMAGE",
+          "BBM_COMPOSITION_AND_QUARTER_TREND",
+          "BBM_REKAP6_AGGREGATED",
+          "OLDER_SAME_FILTER_RESPONSE_IGNORED",
+          "LOAD_FAILURE_NOT_ZERO",
+          "VIEWER_MOBILE_SIDEBAR_READ_ONLY",
+          "USER_ROUTER_REMAINS_ISOLATED"
+        ]
+      },
+      {
+        "suite": 8,
+        "passed": 8,
+        "pageErrors": 0,
+        "cases": [
+          "XLSX_COMPLETE_CHECKSUM_IDENTICAL_RETRY",
+          "CORRUPT_CHUNK_NO_DOWNLOAD",
+          "PRINT_VERIFIED_HTML_NO_APP_CONTROLS",
+          "LOG_FILTER_DETAIL_READ_ONLY_NO_EXPORT",
+          "VIEWER_RESET_CONFIRM_ISOLATES_USER_ADMIN",
+          "ADMIN_CHANGE_UNKNOWN_NORMAL_LOGIN_ONLY",
+          "VIEWER_EXPORT_ALLOWED_LOG_SETTINGS_HIDDEN",
+          "CREATE_ONE_VIEWER_UI_THEN_RESET_ONLY"
+        ]
+      }
+    ],
+    "provider": "LOCAL_SYNTHETIC_SHEETS_REAL_SERVICES",
+    "googleTested": false
+  },
+  "capacity": {
+    "queryRowsCompleted": [
+      100,
+      1000
+    ],
+    "workload10000": "STOP_TIMEOUT_30_SECONDS_WHOLE_WORKER",
+    "rows100000": "NOT_RUN_SAFETY_GATE",
+    "xlsxBoundaryTested": [
+      1000,
+      1001
+    ],
+    "printBoundaryTested": [
+      200,
+      201
+    ],
+    "pdfBoundaryProvider": "STUB_CONTRACT_ONLY",
+    "distinctUserSessionsSequential": [
+      1,
+      5,
+      10,
+      25
+    ],
+    "simultaneousUsersTested": false,
+    "metadataGrowthSeparateBenchmark": false,
+    "googleQuotasMeasured": false
+  },
+  "google": {
+    "status": "BROWSER_ACCESS_HOST_UNAVAILABLE",
+    "observedDuringThisRun": true,
+    "sourceInstalled": false,
+    "newResources": 0,
+    "newSessions": 0,
+    "mutationsThisRun": 0,
+    "currentSourceVerified": false,
+    "privateAccessVerifiedThisRun": false,
+    "pendingCommit": null
+  },
+  "negativeFenceTest": "UNRESOLVED_FENCE_RETAINED_IN_DISCARDED_IN_MEMORY_FIXTURE_ONLY",
+  "limitations": [
+    "Google runtime stages 6-9 pending",
+    "Native Excel and Google PDF pending",
+    "Real simultaneous lock/quotas pending",
+    "10000-row benchmark timed out; 100000 not run",
+    "CAP-03 separate growth and full CAP-05 compatibility not run"
+  ],
+  "cp1AllPassed": false,
+  "stage9Closed": false,
+  "stage10Started": false,
+  "build": {
+    "stage": 9,
+    "files": [
+      {
+        "name": "Code.gs",
+        "sha256": "7d66a88abb76ec3fef0702b5d51ac013489e364bbe55178883ac6ff5d3f471f5"
+      },
+      {
+        "name": "UserApp.html",
+        "sha256": "fa2868aaf4436f1bfbaf5eaf84f4f2cc5bd1afb1910735e1077f1c2f33dac4a0"
+      },
+      {
+        "name": "appsscript.json",
+        "sha256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2"
+      }
+    ]
+  }
+}

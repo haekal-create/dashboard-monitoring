@@ -1,0 +1,23 @@
+{
+  "checkedAtUTC": "2026-11-05T02:18:26.833253+00:00",
+  "codeAndHtmlMatch": true,
+  "manifestMatches": true,
+  "webapp": {
+    "executeAs": "USER_DEPLOYING",
+    "access": "MYSELF"
+  },
+  "files": [
+    {
+      "name": "Code.gs",
+      "sha256": "f0bdc03b208d834b7a7e51963fcb5831c815758807903c8baa2abb6b469475de"
+    },
+    {
+      "name": "RuntimeProbe.html",
+      "sha256": "f856d04d81da4300518d47c2722317db74dad888b6108d12b6988da20d4caac7"
+    },
+    {
+      "name": "appsscript.json",
+      "sha256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2"
+    }
+  ]
+}

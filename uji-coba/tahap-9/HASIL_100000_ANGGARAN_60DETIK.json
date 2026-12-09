@@ -1,0 +1,122 @@
+{
+  "provider": "LOCAL_DATA_DUMMY",
+  "purpose": "EXTENDED_LOCAL_MEASUREMENT",
+  "localExecutionBudget": {
+    "timeoutMs": 60000,
+    "heapMiB": 512
+  },
+  "elapsedMs": 40705,
+  "pilotAcceptance": "NOT_EVALUATED",
+  "googleTested": false,
+  "result": {
+    "mode": "volume",
+    "count": 100000,
+    "status": "PASS_LOCAL",
+    "samples": [
+      {
+        "label": "EXECUTIVE",
+        "ms": 1579.639
+      },
+      {
+        "label": "ALAT_DASHBOARD",
+        "ms": 2661.394
+      },
+      {
+        "label": "ALAT_DATA",
+        "ms": 1783.491
+      },
+      {
+        "label": "LAST_PAGE",
+        "ms": 1824.441
+      },
+      {
+        "label": "ALAT_REKAP",
+        "ms": 2086.242
+      },
+      {
+        "label": "BBM_DASHBOARD",
+        "ms": 1664.45
+      },
+      {
+        "label": "BBM_REKAP",
+        "ms": 1693.71
+      },
+      {
+        "label": "EXECUTIVE",
+        "ms": 1634.088
+      },
+      {
+        "label": "ALAT_DASHBOARD",
+        "ms": 2682.492
+      },
+      {
+        "label": "ALAT_DATA",
+        "ms": 1776.988
+      },
+      {
+        "label": "LAST_PAGE",
+        "ms": 1761.906
+      },
+      {
+        "label": "ALAT_REKAP",
+        "ms": 2096.517
+      },
+      {
+        "label": "BBM_DASHBOARD",
+        "ms": 1649.295
+      },
+      {
+        "label": "BBM_REKAP",
+        "ms": 1766.137
+      },
+      {
+        "label": "EXECUTIVE",
+        "ms": 1605.942
+      },
+      {
+        "label": "ALAT_DASHBOARD",
+        "ms": 2747.901
+      },
+      {
+        "label": "ALAT_DATA",
+        "ms": 1766.336
+      },
+      {
+        "label": "LAST_PAGE",
+        "ms": 1814.641
+      },
+      {
+        "label": "ALAT_REKAP",
+        "ms": 2070.199
+      },
+      {
+        "label": "BBM_DASHBOARD",
+        "ms": 1695.461
+      },
+      {
+        "label": "BBM_REKAP",
+        "ms": 1725.441
+      }
+    ],
+    "p50ms": 1766.336,
+    "p95ms": 2682.492,
+    "maxMs": 2747.901,
+    "peakRssMiB": 875.28,
+    "reads": 42,
+    "readRows": 6302310,
+    "batches": 0,
+    "totalLockHeldMs": 40085.411,
+    "lockWaitMeasured": false,
+    "googleQuotasMeasured": false,
+    "checks": [
+      {
+        "expectedRows": 100000,
+        "expectedLiter": 250000,
+        "actualMatches": true,
+        "sourceConstructedDirectly": true
+      }
+    ],
+    "pendingCommit": false,
+    "provider": "IN_MEMORY_SYNTHETIC_SHEETS_REAL_SERVICES"
+  }
+}

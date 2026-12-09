@@ -1,0 +1,38 @@
+{
+  "dateJakarta": "2026-11-07",
+  "runtimeProvider": "Google Apps Script + Google Sheets T5 TEST_DUMMY",
+  "cases": {
+    "F-01": "PASS: validasi Ditolak, jumlah master tetap, retry audit/receipt tunggal",
+    "F-02": "PASS: reset oleh pemilik, aktor Admin terverifikasi, target Kebun dummy, retry tunggal; login ulang selesai",
+    "F-04-correction": "PASS: before/after koreksi dan retry",
+    "F-04-schedules": "PASS: tetapkan, ubah, batalkan; before/after dan retry tunggal",
+    "oldRetryAfterCancellation": "Belum terbukti: suite berhenti sebelum penanda penerimaan berikutnya",
+    "staleVersion": "Belum terbukti pada run Google ini",
+    "F-03": "Belum terbukti penuh: suite terhenti sebelum pemeriksaan audit/isolasi Logout"
+  },
+  "failure": "INTERNAL_ERROR setelah penanda ASSET_CANCEL_DELETE audit dan retry PASS; lokasi RPC/penyebab belum terisolasi",
+  "readOnlyObservation": {
+    "ready": true,
+    "pending": false,
+    "reportCount": 0,
+    "assetId": "67af5ba7-2360-434c-b4e9-01142f3c9fa0",
+    "assetVersion": 5,
+    "deleteSchedule": null,
+    "source": "Teks UI ownerRuntimeSummary, sebelum pencabutan sesi; ringkasan lengkap tidak berhasil diarsipkan"
+  },
+  "cleanup": {
+    "tabSessionRevocation": "PASS: setiap sesi yang masih dipegang tab dicabut via capability dan apiSession ditolak",
+    "finalAppRestored": true,
+    "readback": "FINAL_READBACK_CHECK.json",
+    "instrumentAndBootstrapAbsent": true,
+    "privateAccess": "MYSELF / USER_DEPLOYING",
+    "pendingAfterLogout": "Tidak diperiksa ulang lewat diagnostik; respons pencabutan terkonfirmasi, tanpa COMMIT_UNKNOWN"
+  },
+  "localDiagnosticTests": {
+    "passed": 4,
+    "failed": 0,
+    "provider": "tiruan"
+  },
+  "foundationGate": "TERBUKA",
+  "stage6Started": false
+}

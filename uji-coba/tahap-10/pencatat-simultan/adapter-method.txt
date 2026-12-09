@@ -1,0 +1,15 @@
+      async t5MeasureRead(runId) {
+        if (session?.role !== 'Viewer' || !/^[a-f0-9-]{36}$/.test(runId)) fail('FORBIDDEN');
+        const measuredSession = session;
+        const alias = await digest(['T5 Viewer probe', runId, measuredSession.sessionToken.split('.')[0]]);
+        if (session !== measuredSession) fail('SESSION_EXPIRED');
+        const filters = {year:'2026',month:'11',quarter:'',date:'',cro:'',regional:'',kebun:'',kind:''};
+        const start = new Date().toISOString();
+        try {
+          const data = await rpc('apiLoadView',{view:'BBM_REKAP',filters,pageSize:25});
+          const end = new Date().toISOString();
+          return {alias,role:'Viewer',start,end,status:'OK',groups:data.summary.groupCount,totalLiter:data.summary.totalLiter};
+        } catch (_) {
+          return {alias,role:'Viewer',start,end:new Date().toISOString(),status:'FAILED',groups:null,totalLiter:null};
+        }
+      },

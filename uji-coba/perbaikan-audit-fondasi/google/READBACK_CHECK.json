@@ -1,0 +1,13 @@
+{
+  "checkedAtUTC": "2026-11-05T01:46:20.189413+00:00",
+  "scriptId": "1rfa2YHWkuXAzzs-PnrzEpxmBTjpv6zJzEvCfOcVkLI1zuQAhheoFU_Gq",
+  "ownerVerified": "fikrinurhaekal@gmail.com",
+  "sourceMatches": true,
+  "manifestMatches": true,
+  "privateAccess": "MYSELF",
+  "executeAs": "USER_DEPLOYING",
+  "temporaryInstrumentationPresent": false,
+  "codeSHA256": "73da4421a8a37abf6dc4f17aaf3442ed585fd97ed85d3a4b840e0565c425c205",
+  "runtimeTestsExecuted": false,
+  "runtimeBlocker": "Sky Computer Use native pipe startup failed"
+}

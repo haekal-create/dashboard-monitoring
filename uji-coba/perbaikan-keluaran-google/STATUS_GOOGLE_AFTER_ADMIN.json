@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "data": {
+    "environment": "TEST_DUMMY",
+    "ready": true,
+    "schema": "APN28-DT3",
+    "writeFence": false,
+    "rngFence": false,
+    "bootstrapEnabled": false,
+    "pending": false,
+    "reportCount": 1,
+    "relationCount": 1,
+    "metadataCount": 1,
+    "testReportPresent": false,
+    "testReportReceiptCount": 3,
+    "testReportReceiptsLinkedToAudit": true,
+    "checkedAt": "2026-11-12T03:16:16.141Z"
+  },
+  "error": null
+}

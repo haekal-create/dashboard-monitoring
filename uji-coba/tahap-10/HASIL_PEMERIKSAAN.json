@@ -1,0 +1,96 @@
+{
+  "checkedAtUTC": "2026-12-08T02:01:28.632Z",
+  "statusLastUpdated": "2026-12-08",
+  "type": "DOCUMENT_PACKAGE_CHECK_NOT_APPLICATION_TEST",
+  "documentationChecksPassed": true,
+  "documentCount": 8,
+  "localLinksChecked": 63,
+  "participantRolesConfirmed": 3,
+  "participantSessionsReported": 3,
+  "sessionEvidenceLevel": "OWNER_REPORTED",
+  "plannedTasks": 21,
+  "plannedVariants": 72,
+  "participantCasesExecuted": null,
+  "variantsWithParticipantResults": 0,
+  "variantCounts": {
+    "Belum diuji": 72,
+    "Lulus": 0,
+    "Gagal": 0,
+    "Terblokir": 0
+  },
+  "participantCaseResultsComplete": false,
+  "uatAcceptanceDecision": "DITERIMA_DAN_PENGUJIAN_T5_DITUTUP",
+  "technicalFollowupOpen": false,
+  "archivedBuild": {
+    "manifest": "../tahap-9/build/BUILD_CHECK.json",
+    "filesVerified": 3
+  },
+  "activeSourceComparison": {
+    "filesCompared": 42,
+    "changedFiles": [
+      "AGENTS.md",
+      "src/server/App.gs",
+      "src/server/Monitoring.gs",
+      "src/server/Repo.gs",
+      "src/server/ReportRenderer.gs",
+      "src/server/ReportValidation.gs",
+      "src/client/google-adapter.js",
+      "src/client/monitoring-app.js",
+      "src/client/monitoring.css",
+      "tools/build-stage8.cjs",
+      "uji-coba/tahap-9/capacity.cjs"
+    ],
+    "missingFiles": []
+  },
+  "recordedGoogleStatus": {
+    "browserControl": "HOST_UNAVAILABLE_NATIVE_CHROME_INTERMITTENT",
+    "sourceInstalledThisStage": true,
+    "mutationsThisStage": 0,
+    "newSessionsThisStage": 0,
+    "newResourcesThisStage": 0,
+    "currentSourceVerified": true,
+    "privateAccessVerifiedThisStage": false,
+    "pendingCommit": false,
+    "sourceVerificationDateWIB": "2026-11-24",
+    "sourceSHA256": "65f65b065a55d12d60987c89f3dfe990f1353891b2c1ae21662c9bf3add280a6",
+    "sourceVerificationEvidence": "../tahap-9/kandidat-efisiensi-lokal/HASIL_PEMASANGAN.json",
+    "partialRuntimeSmokeVerified": [
+      "ADMIN_EXECUTIVE",
+      "ADMIN_ALAT_DATA",
+      "VIEWER_EXECUTIVE",
+      "VIEWER_ALAT_DATA",
+      "ADMIN_VIEWER_ALAT_DATA_PAGE_2"
+    ],
+    "fullRuntimeAcceptanceVerified": false,
+    "pendingCommitEvidence": "OWNER_REPORTED_PRIVATE_SCRIPT_PROPERTIES_CHECK",
+    "pendingCommitConfirmationRecordedAtWIB": "2026-11-24T14:48:15+07:00",
+    "latestLocalReadbackComparisonDateWIB": "2026-11-30"
+  },
+  "operationalReady": false,
+  "operationalDeploymentApproved": false,
+  "operationalDeploymentPerformed": false,
+  "stage10Closed": false,
+  "historicalPreparationReport": {
+    "date": "2026-11-10",
+    "checkedAtUTC": "2026-11-10T15:40:37.429Z",
+    "type": "DOCUMENT_PACKAGE_CHECK_NOT_APPLICATION_TEST",
+    "documentationChecksPassed": true,
+    "documentCount": 6,
+    "localLinksChecked": 11,
+    "participantRolesConfirmed": 3,
+    "plannedTasks": 21,
+    "plannedVariants": 72,
+    "participantSessionsExecuted": 0,
+    "uatPassed": 0,
+    "previousCandidateSourceAndBuildMatches": true,
+    "productCodeChangedThisStage": false,
+    "prdSHA256": "c18798f8195833062350e0328f7e3326fae54d94643e395d5889687c0f5ae096",
+    "googleControlObserved": {
+      "browsers": [],
+      "error": "Browsers: Error: The browser access host is unavailable"
+    },
+    "googleRuntimeTested": false,
+    "operationalDeploymentApproved": false,
+    "stage10Closed": false
+  }
+}

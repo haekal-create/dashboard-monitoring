@@ -1,0 +1,61 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Audit Fondasi — DATA DUMMY</title><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}body{font-family:Poppins,sans-serif;background:#F4F8F4;color:#1E293B;margin:0;padding:24px}main{max-width:1080px;margin:auto}h1{font-size:24px;color:#1B5E20}h2{font-size:18px}section{background:#fff;border:1px solid #E2E8F0;border-radius:8px;padding:20px;margin:16px 0}label{display:block;margin:12px 0 6px}input,button{font:inherit;min-height:44px;padding:10px;border-radius:6px}input{width:100%;border:1px solid #94A3B8}button{background:#1B5E20;color:#fff;border:0;margin:12px 8px 0 0;cursor:pointer}button:disabled{opacity:.5;cursor:default}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}p,small{color:#475569}#status{white-space:pre-wrap;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#F4F8F4;padding:12px;font-family:Poppins,sans-serif;font-size:13px}li{margin:8px 0}strong{color:#1B5E20}@media(max-width:700px){body{padding:12px}.grid{grid-template-columns:1fr}}
+</style></head><body><main><h1>Audit Fondasi — DATA DUMMY</h1><p>Instrumen privat T5. Gunakan akun dummy yang sudah ada. Pemilik mengisi dan mengirim password sendiri; rahasia hanya berada dalam memori tab.</p><section><h2>Login Admin</h2><form id="adminForm"><label for="adminPw">Password Admin</label><input id="adminPw" type="password" autocomplete="current-password" required><button>Login Admin</button></form></section><section><h2>Login User Kebun DUMMY-T5-K1</h2><form id="userForm"><label for="userPw">Password User Kebun DUMMY-T5-K1</label><input id="userPw" type="password" autocomplete="current-password" required><button>Login User Kebun DUMMY-T5-K1</button></form></section><section><h2>Login Viewer</h2><form id="viewerForm"><label for="viewerPw">Password Viewer</label><input id="viewerPw" type="password" autocomplete="current-password" required><button>Login Viewer</button></form></section><section><h2>Isolasi lanjutan T5 — DATA DUMMY</h2><p>Gunakan login yang sudah ada. Tidak perlu reset password. Pengujian melanjutkan aset run sebelumnya.</p><button id="precheck">Periksa bukti awal (baca-saja)</button><button id="suite" data-admin>Jalankan uji lanjutan terarah</button><button id="logout" data-admin>Cabut sesi tab uji</button><button id="download">Unduh bukti tersanitasi</button><p id="status" role="status">Belum diuji.</p><pre id="results">[]</pre></section></main><script>/* Parse the JSON response returned by app API facade; never log the response. */
+(function (root) {
+  'use strict';
+  function decode(raw) {
+    if (typeof raw !== 'string') throw new Error('INVALID_SERVER_TRANSPORT');
+    let value;
+    try { value = JSON.parse(raw); } catch (e) { throw new Error('INVALID_SERVER_TRANSPORT'); }
+    const own = (o,k) => Object.prototype.hasOwnProperty.call(o,k);
+    if (!value || typeof value !== 'object' || Array.isArray(value) || typeof value.ok !== 'boolean' || !own(value,'data') || !own(value,'error')) throw new Error('INVALID_SERVER_TRANSPORT');
+    if (value.ok && value.error !== null) throw new Error('INVALID_SERVER_TRANSPORT');
+    if (!value.ok && (!value.error || typeof value.error.code !== 'string')) throw new Error('INVALID_SERVER_TRANSPORT');
+    return value;
+  }
+  root.ApnGasTransport = Object.freeze({ decode });
+})(typeof window === 'undefined' ? globalThis : window);
+
+'use strict';
+const $=id=>document.getElementById(id), K='DUMMY-T5-K1';
+let admin=null,user=null,viewer=null,actorId=null,busy=false,uncertain=false,serverDay=null;
+const results=[];
+const canonical=v=>Array.isArray(v)?v.map(canonical):v&&typeof v==='object'?Object.fromEntries(Object.keys(v).sort().map(k=>[k,canonical(v[k])])):v;
+const id=()=>crypto.randomUUID();
+function controls(){document.querySelectorAll('button[data-admin]').forEach(b=>b.disabled=!admin||busy||uncertain);document.querySelectorAll('form button').forEach(b=>{if(!b.hasAttribute('data-admin'))b.disabled=busy||uncertain;});}
+function record(name,status){results.push({name,status});$('results').textContent=JSON.stringify(results,null,2);}
+function assert(value,code){if(!value)throw Error(code);}
+function rpc(name,request){return new Promise((resolve,reject)=>google.script.run.withSuccessHandler(raw=>{try{resolve(window.ApnGasTransport.decode(raw));}catch(e){reject(Error('TRANSPORT_UNRESOLVED'));}}).withFailureHandler(()=>reject(Error('TRANSPORT_UNRESOLVED')))[name](request));}
+async function raw(name,payload,token,extra={}){const envelope=Object.assign({protocolVersion:1,callId:id(),payload},extra);if(token)envelope.sessionToken=token;const r=await rpc(name,envelope);if(r.serverTimeISO)serverDay=new Date(Date.parse(r.serverTimeISO)+7*3600000).toISOString().slice(0,10);if(r.error&&['COMMIT_UNKNOWN','RNG_UNAVAILABLE'].includes(r.error.code))uncertain=true;return r;}
+function checked(r){assert(r.ok,r.error&&r.error.code||'INVALID_RESPONSE');return r.data;}
+async function work(fn){if(busy||uncertain)return;busy=true;controls();try{await fn();$('status').textContent='Pemeriksaan selesai.';}catch(e){const code=/^[A-Z0-9_]+$/.test(e.message)?e.message:'CLIENT_CHECK_FAILED';if(code==='TRANSPORT_UNRESOLVED')uncertain=true;record('TERHENTI',code);$('status').textContent='Terhenti: '+code+'. Periksa keadaan sebelum melanjutkan.';}finally{busy=false;controls();}}
+async function req(action,payload,targetId=null,expectedVersion=null){const e={action,payload,targetId,expectedVersion,requestId:id()};if(!action.endsWith('_CREATE')){const visible=Object.fromEntries(Object.entries(payload).filter(([k])=>!['password','confirmation','oldPassword'].includes(k)));const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(canonical([1,actorId,action,targetId,expectedVersion,visible]))));e.confirmation={kind:action,payloadDigest:Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('')};}return e;}
+async function send(e){return raw('apiMasterMutate',e.payload,admin.sessionToken,e);}
+async function read(domain){let first=null,rows=[];for(let page=1;;page++){const r=checked(await raw('apiMasterRead',{domain,regional:null,kebun:domain==='ASSET'?K:null,rincian:null,page,pageSize:100},admin.sessionToken));if(!first)first=r;assert(r.totalCount===first.totalCount&&JSON.stringify(r.revisions)===JSON.stringify(first.revisions),'MASTER_CHANGED_RELOAD');rows.push(...r.rows);if(rows.length>=r.totalCount)return Object.assign({},first,{rows});assert(r.rows.length>0,'MASTER_PAGE_MISSING');}}
+async function audit(e){return checked(await rpc('ownerAuditEvidence',{action:e.action,requestId:e.requestId}));}
+async function replay(e){const first=checked(await send(e)),second=checked(await send(e));assert(second.replayed===true,'REPLAY_EXPECTED');return first;}
+async function login(role,pw){const r=checked(await raw('apiLogin',{path:role==='User Kebun'?'KEBUN':'GLOBAL',role:role==='User Kebun'?null:role,regional:role==='User Kebun'?'DUMMY-R01':null,kebun:role==='User Kebun'?K:null,password:pw,remember:false,loginAttemptId:id()}));assert(r.code==='LOGIN_OK',r.code||'LOGIN_NOT_CONFIRMED');return r;}
+for(const [form,input,role] of [['adminForm','adminPw','Admin'],['userForm','userPw','User Kebun'],['viewerForm','viewerPw','Viewer']])$(form).onsubmit=ev=>{ev.preventDefault();work(async()=>{let pw=$(input).value;$(input).value='';try{const s=await login(role,pw);if(role==='Admin'){admin=s;const settings=checked(await raw('apiAccessSettings',{},s.sessionToken));actorId=settings.accounts.find(a=>a.role==='Admin').id;}else if(role==='User Kebun'){user=s;const r=await raw('apiMasterRead',{domain:'CRO',regional:null,kebun:null,rincian:null,page:1,pageSize:1},s.sessionToken);assert(!r.ok&&r.error.code==='FORBIDDEN','USER_ROLE_GUARD');}else{viewer=s;const r=await raw('apiAccessSettings',{},s.sessionToken);assert(!r.ok&&r.error.code==='FORBIDDEN','VIEWER_ROLE_GUARD');}record('Login dan batas role '+role,'PASS');}finally{pw='';}});};
+let phase='IDLE';
+async function step(name,fn){phase=name;record(name,'START');const value=await fn();record(name,'PASS');return value;}
+async function evidence(){return checked(await rpc('ownerRecoveryEvidence',{}));}
+$('precheck').onclick=()=>work(async()=>{const v=await step('PRECHECK',evidence);for(const s of v.steps)record(s.name,s.status+(s.category?'_'+s.category:''));assert(!v.pending,'COMMIT_PENDING');record('STATE_VERSION_'+v.version+'_END_'+(v.end===null?'NULL':'SET'),'PASS');});
+async function targeted(){
+ assert(admin&&user&&viewer,'LOGIN_ALL_ROLES_FIRST');const before=await step('RECOVERY_EVIDENCE',evidence);assert(!before.pending&&before.version===5&&before.end===null,'RECOVERY_STATE_CHANGED');
+ const replayed=await step('OLD_SCHEDULE_REPLAY',async()=>checked(await send(before.replay)));assert(replayed.replayed===true,'REPLAY_EXPECTED');
+ const after=await step('VERIFY_OLD_REPLAY',evidence);assert(after.version===5&&after.end===null&&after.scheduleAuditCount===1&&after.scheduleReceiptCount===1,'OLD_REPLAY_CHANGED_STATE');
+ await step('ASSET_READ',()=>read('ASSET'));
+ const stale=before.stale||await req('ASSET_CORRECT',{type:'STALE',start:'2026-11-07'},before.replay.targetId,1);
+ await step('STALE_VERSION',async()=>{for(let i=0;i<2;i++){const r=await send(stale);assert(!r.ok&&r.error.code==='VERSION_CONFLICT','STALE_VERSION_ACCEPTED');}});
+ const rejected=await step('STALE_EVIDENCE',evidence);assert(rejected.staleAuditCount===1&&rejected.version===5&&rejected.end===null,'STALE_CHANGED_STATE');
+ const cap={logoutCapability:user.logoutCapability},sid=user.sessionToken.split('.')[0];
+ await step('LOGOUT_CAPABILITY',async()=>{checked(await raw('apiCompleteLogout',cap));assert(checked(await raw('apiCompleteLogout',cap)).replayed===true,'LOGOUT_REPLAY');});
+ const a=await step('LOGOUT_AUDIT',async()=>checked(await rpc('ownerAuditEvidence',{action:'LOGOUT',sessionId:sid})));assert(a.count===1&&a.verified&&a.role==='User Kebun'&&a.kebun===K&&a.actorMatchesSession,'LOGOUT_ACTOR');
+ await step('LOGOUT_ISOLATION',async()=>{assert(!(await raw('apiSession',{},user.sessionToken)).ok,'LOGOUT_SESSION_VALID');checked(await raw('apiSession',{},admin.sessionToken));checked(await raw('apiSession',{},viewer.sessionToken));});user=null;
+ const state=await step('FINAL_STATE',async()=>checked(await rpc('ownerRuntimeState',{})));assert(state.ready&&!state.pending&&state.reportCount===0,'FINAL_STATE');record('F-03_IDENTITAS_REPLAY_ISOLASI','PASS');
+}
+$('suite').onclick=()=>work(targeted);
+$('logout').onclick=()=>work(async()=>{for(const s of [user,viewer,admin])if(s){checked(await raw('apiCompleteLogout',{logoutCapability:s.logoutCapability}));assert(!(await raw('apiSession',{},s.sessionToken)).ok,'SESSION_STILL_VALID');}admin=null;user=null;viewer=null;actorId=null;const s=checked(await rpc('ownerRuntimeState',{}));assert(!s.pending,'COMMIT_PENDING');record('CLEANUP_SESSIONS_PENDING_FALSE','PASS');});
+$('download').onclick=()=>{const blob=new Blob([JSON.stringify({instrument:'APN28_T5_ISOLATION_DUMMY',phase,results},null,2)],{type:'application/json'}),u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download='HASIL_ISOLASI_T5.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);};
+controls();
+</script></body></html>

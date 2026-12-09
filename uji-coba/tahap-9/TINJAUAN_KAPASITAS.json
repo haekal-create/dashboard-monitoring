@@ -1,0 +1,51 @@
+{
+  "policy": "LOCAL_MEASUREMENTS_WITH_PILOT_ACCEPTANCE_PENDING",
+  "rssAcceptanceLimitMiB": null,
+  "operationAcceptanceLimitMs": null,
+  "localExecutionBudget": {
+    "childTimeoutMs": 30000,
+    "childHeapMiB": 512
+  },
+  "historicalThresholds": {
+    "rssMiB": 400,
+    "operationMs": 3000,
+    "purpose": "BENCHMARK_PROGRESSION_GUARD",
+    "productRequirement": false
+  },
+  "evidence": {
+    "rows10000": {
+      "functional": "PASS_LOCAL_THREE_ITERATIONS",
+      "source": "HASIL_UJI_EFISIENSI_MEMORI.json"
+    },
+    "rows100000": {
+      "focusedRead": "PASS_LOCAL",
+      "fullThreeIterations": "PASS_LOCAL_EXTENDED_BUDGET",
+      "source": "HASIL_100000_ANGGARAN_60DETIK.json",
+      "snapshotStoredInProfile": false,
+      "profileSource": "PROFIL_MEMORI_100000.json",
+      "historicalThirtySecondResult": "STOP_TIMEOUT",
+      "elapsedMs": 40705,
+      "p95ms": 2682.492,
+      "maxMs": 2747.901,
+      "peakRssMiB": 875.28,
+      "extendedLocalExecutionBudget": {
+        "timeoutMs": 60000,
+        "heapMiB": 512
+      },
+      "expectedRows": 100000,
+      "expectedLiter": 250000,
+      "actualMatches": true
+    }
+  },
+  "googleCapacityVerified": false,
+  "simultaneousUsersVerified": false,
+  "pilotAcceptance": "NOT_EVALUATED",
+  "latestBenchmark": "HASIL_KAPASITAS_TERKINI.json",
+  "exportRetest": "HASIL_EXPORT_UJI_ULANG.json",
+  "sequentialSessionsVerified": [
+    1,
+    5,
+    10,
+    25
+  ]
+}

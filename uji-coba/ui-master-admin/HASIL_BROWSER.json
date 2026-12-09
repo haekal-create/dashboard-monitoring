@@ -1,0 +1,113 @@
+{
+  "atUTC": "2026-11-11T15:58:25.991Z",
+  "provider": "LOCAL_BROWSER_MOCK_SHEETS_REAL_BACKEND",
+  "completed": true,
+  "results": [
+    {
+      "case": "WILAYAH_TABS_KEYBOARD",
+      "status": "PASS"
+    },
+    {
+      "case": "CRO_CANCEL_NO_WRITE",
+      "status": "PASS"
+    },
+    {
+      "case": "CRO_CREATE_NUMERIC_ORDER",
+      "status": "PASS"
+    },
+    {
+      "case": "MORE_THAN_100_MASTER_ROWS_PAGINATED_WITHOUT_TRUNCATION",
+      "status": "PASS"
+    },
+    {
+      "case": "REGIONAL_CREATE",
+      "status": "PASS"
+    },
+    {
+      "case": "KEBUN_CREATE_ATOMIC_WITH_ACCESS",
+      "status": "PASS"
+    },
+    {
+      "case": "KEBUN_RENAME_IMMUTABLE_CONTEXT",
+      "status": "PASS"
+    },
+    {
+      "case": "KEBUN_ACCESS_STATUS_SEPARATE",
+      "status": "PASS"
+    },
+    {
+      "case": "KEBUN_RESET_WITHOUT_ACTIVATION",
+      "status": "PASS"
+    },
+    {
+      "case": "RINCIAN_DYNAMIC_CREATE_COLOR_PREVIEW",
+      "status": "PASS"
+    },
+    {
+      "case": "RINCIAN_COLOR_CONFIRM",
+      "status": "PASS"
+    },
+    {
+      "case": "DUPLICATE_COLOR_REJECTED_WITH_FORM_RETAINED",
+      "status": "PASS"
+    },
+    {
+      "case": "ASSET_CREATE_TWO_FIELDS_AND_COUNT",
+      "status": "PASS"
+    },
+    {
+      "case": "ASSET_CORRECT",
+      "status": "PASS"
+    },
+    {
+      "case": "ASSET_SCHEDULE_DELETE_MARKER",
+      "status": "PASS"
+    },
+    {
+      "case": "ASSET_RESCHEDULE",
+      "status": "PASS"
+    },
+    {
+      "case": "ASSET_CANCEL_SCHEDULE",
+      "status": "PASS"
+    },
+    {
+      "case": "STALE_VERSION_NO_OVERWRITE",
+      "status": "PASS"
+    },
+    {
+      "case": "UNKNOWN_COMMITTED_VERIFY_NO_RESUBMIT",
+      "status": "PASS"
+    },
+    {
+      "case": "LATE_MASTER_READ_CANNOT_REPLACE_MONITORING",
+      "status": "PASS"
+    },
+    {
+      "case": "UNKNOWN_UNRESOLVED_BLOCKS_MASTER_WRITES_ACROSS_PAGES",
+      "status": "PASS"
+    },
+    {
+      "case": "DESKTOP_MOBILE_RENDER",
+      "status": "PASS"
+    },
+    {
+      "case": "VIEWER_NO_MASTER_NAV",
+      "status": "PASS"
+    },
+    {
+      "case": "SERVER_MASTER_READ_VIEWER_DENIED",
+      "status": "PASS"
+    },
+    {
+      "case": "SERVER_MASTER_WRITE_USER_VIEWER_DENIED",
+      "status": "PASS"
+    },
+    {
+      "case": "USER_KEBUN_NO_MASTER_NAV",
+      "status": "PASS"
+    }
+  ],
+  "pageErrors": [],
+  "googleTested": false
+}

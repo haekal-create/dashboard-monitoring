@@ -1,0 +1,42 @@
+{
+  "dateJakarta": "2026-11-07",
+  "originalInternalError": {
+    "reproduced": false,
+    "historicalFailingRpcIdentified": true,
+    "causeIdentified": false,
+    "applicationPatchMade": false,
+    "historicalFailingRpc": "apiCompleteLogout pertama, 2026-11-07 18:05:36 WIB",
+    "evidence": "google/penelusuran-eksekusi/URUTAN_EKSEKUSI_UI.json",
+    "detailLogAvailable": false
+  },
+  "google": {
+    "oldOriginalRequestReplay": "PASS",
+    "cancelledScheduleStillNullAndVersion5": "PASS",
+    "auditAndReceiptNotDuplicated": "PASS",
+    "assetRead": "PASS",
+    "staleVersionAndIdenticalRetry": "PASS; satu audit penolakan",
+    "logoutActorMatchesSession": "PASS",
+    "logoutExactlyOnceOnRetry": "PASS",
+    "revokedSessionDeniedOtherRolesValid": "PASS",
+    "testSessionsRevoked": "PASS",
+    "pendingAfterCleanup": false
+  },
+  "localTests": {
+    "passed": 60,
+    "failed": 0,
+    "provider": "tiruan"
+  },
+  "finalApp": {
+    "checkedAtUTC": "2026-11-07T11:32:48.870832+00:00",
+    "sourceMatchesTestedApp": true,
+    "codeSHA256": "73da4421a8a37abf6dc4f17aaf3442ed585fd97ed85d3a4b840e0565c425c205",
+    "temporaryInstrumentationAbsent": true,
+    "manifestMatches": true,
+    "webapp": {
+      "executeAs": "USER_DEPLOYING",
+      "access": "MYSELF"
+    }
+  },
+  "gate": "TERBUKA untuk kriteria akar penyebab INTERNAL_ERROR historis; variasi runtime tertunda sudah lulus",
+  "stage6Started": false
+}

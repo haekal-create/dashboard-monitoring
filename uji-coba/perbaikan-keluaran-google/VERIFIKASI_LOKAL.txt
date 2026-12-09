@@ -1,0 +1,11 @@
+✔ fixed direct endpoint probes reject all prohibited roles, without changing tables (537.512875ms)
+✔ foreign existing report cannot be read, edited or deleted by another Kebun (600.039917ms)
+✔ owner status is read-only even with a pending fence; wrong owner/environment fail closed (522.710292ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1746.795125

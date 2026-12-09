@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-10",
+  "source": "Observed mcp__cua_repl getState during this run",
+  "browsers": [],
+  "error": "Browsers: Error: The browser access host is unavailable",
+  "googleActionsAttemptedAfterFailure": 0,
+  "newGoogleSessions": 0,
+  "googleSourceReadbackVerified": false,
+  "googlePendingCommit": null,
+  "note": "Local headless Chrome success does not establish Google browser control or runtime verification"
+}

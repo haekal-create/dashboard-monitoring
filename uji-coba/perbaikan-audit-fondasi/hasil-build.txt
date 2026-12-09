@@ -1,0 +1,3 @@
+{"build":"app","bytes":101027,"sha256":"73da4421a8a37abf6dc4f17aaf3442ed585fd97ed85d3a4b840e0565c425c205"}
+{"build":"bootstrap","bytes":108943,"sha256":"21e6bb6507e6ebd3835994c1f7c19c80ca25c4fb8b1295aab03bbc11d60a4399"}
+PASS: corrected source included; app/bootstrap outputs separated; vendor hashes verified by builder.

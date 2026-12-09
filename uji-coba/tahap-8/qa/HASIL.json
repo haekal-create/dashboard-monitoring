@@ -1,0 +1,123 @@
+{
+  "provider": "LOCAL_CHROMIUM_PDF_OPENPYXL_PDFPLUMBER_POPPLER",
+  "results": [
+    {
+      "file": "ALAT_DASHBOARD.xlsx",
+      "sheets": 3,
+      "formulaCells": 0,
+      "typedCells": "PASS",
+      "sha256": "92d2e03cf123192c4aa423b7414c0c5b01916b97b2095b5d02c6af9e9fa591e3"
+    },
+    {
+      "file": "ALAT_DATA.xlsx",
+      "sheets": 1,
+      "formulaCells": 0,
+      "typedCells": "PASS",
+      "sha256": "bb4219d6f8fd7a38f8f420a2184e714242ef5cae5e3679330df4f699364d7966"
+    },
+    {
+      "file": "ALAT_REKAP.xlsx",
+      "sheets": 1,
+      "formulaCells": 0,
+      "typedCells": "PASS",
+      "sha256": "e407d09d9a42ff6f1a25cd90fee4d1032249f286d30e7968021d80c3972cb47f"
+    },
+    {
+      "file": "ALAT_REKAP_LONG.xlsx",
+      "sheets": 1,
+      "formulaCells": 0,
+      "typedCells": "PASS",
+      "sha256": "a42f84d45f06a57bbadc4b875895c6f4d32f258d17ed493496db484738a41019"
+    },
+    {
+      "file": "BBM_DASHBOARD.xlsx",
+      "sheets": 3,
+      "formulaCells": 0,
+      "typedCells": "PASS",
+      "sha256": "11a637eaa330e4ebe11d21061e74f3ea2503b65d46e2a5f32173f43ba1ffa1d3"
+    },
+    {
+      "file": "BBM_REKAP.xlsx",
+      "sheets": 1,
+      "formulaCells": 0,
+      "typedCells": "PASS",
+      "sha256": "996950028327bc546a07482dabc1a9f12f059507083429c4c955bb7b13a9d22b"
+    },
+    {
+      "file": "EXECUTIVE.xlsx",
+      "sheets": 3,
+      "formulaCells": 0,
+      "typedCells": "PASS",
+      "sha256": "f2944c72ddf8cd74b86c329a8947f825dc9e67769440fe3efff19d3623df9efd"
+    },
+    {
+      "file": "ALAT_DASHBOARD.pdf",
+      "pages": 7,
+      "longTextEndMarkers": null,
+      "textWithinPage": true,
+      "minimumBodyTextAtLeast8pt": true,
+      "renderedAllPages": true,
+      "sha256": "e5b68a9652b7255f313f5f49a9179598346dc013a267ce0885d12b4f8a3e8330"
+    },
+    {
+      "file": "ALAT_DATA.pdf",
+      "pages": 1,
+      "longTextEndMarkers": null,
+      "textWithinPage": true,
+      "minimumBodyTextAtLeast8pt": true,
+      "renderedAllPages": true,
+      "sha256": "f0bbd600eb71b9df620144da381e86cc687107d17d4dc6d41fa39ec4d3023d7e"
+    },
+    {
+      "file": "ALAT_REKAP.pdf",
+      "pages": 15,
+      "longTextEndMarkers": null,
+      "textWithinPage": true,
+      "minimumBodyTextAtLeast8pt": true,
+      "renderedAllPages": true,
+      "sha256": "653a28a69447abac5e5da3b77e252e3ff255ca4a4a6dc66b0561c08ee2d2e5b1"
+    },
+    {
+      "file": "ALAT_REKAP_LONG.pdf",
+      "pages": 20,
+      "longTextEndMarkers": "PASS",
+      "textWithinPage": true,
+      "minimumBodyTextAtLeast8pt": true,
+      "renderedAllPages": true,
+      "sha256": "dc942d5a1038ecac19e341fc1f249f0a7259ea5c36f4a2d88b92dcdd578a4333"
+    },
+    {
+      "file": "BBM_DASHBOARD.pdf",
+      "pages": 7,
+      "longTextEndMarkers": null,
+      "textWithinPage": true,
+      "minimumBodyTextAtLeast8pt": true,
+      "renderedAllPages": true,
+      "sha256": "affbb285d82ab8179f82c9153a791dd39272aa183b6ba50fcbf6ede59efc61e5"
+    },
+    {
+      "file": "BBM_REKAP.pdf",
+      "pages": 1,
+      "longTextEndMarkers": null,
+      "textWithinPage": true,
+      "minimumBodyTextAtLeast8pt": true,
+      "renderedAllPages": true,
+      "sha256": "f6774b1ec3ef761eb631229c9f3ca113793aee8348f63ef10f9dae6b38384408"
+    },
+    {
+      "file": "EXECUTIVE.pdf",
+      "pages": 5,
+      "longTextEndMarkers": null,
+      "textWithinPage": true,
+      "minimumBodyTextAtLeast8pt": true,
+      "renderedAllPages": true,
+      "sha256": "5c4ab2dc6e56bcb461b9b2648f41c684a7d19d8452cc68594cd296dd45fcb3b6"
+    }
+  ],
+  "visualReview": {
+    "allPagesRendered": 56,
+    "contactSheetsReviewed": 7,
+    "longPageDetailedReview": 11,
+    "googleConversionTested": false
+  }
+}

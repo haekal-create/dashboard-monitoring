@@ -72,3 +72,36 @@ Pada uji T5, pembatalan jadwal aset tersimpan (nilai Hapus pada sheet kosong, ve
 `appCall_` mengirim envelope sebagai string JSON; `src/client/gas-transport.js` memvalidasi dan mem-parse-nya. Objek permintaan tidak diubah. `null`, nol, false, nilai array dan teks berawalan nol harus tetap berbeda. Undefined, BigInt, nilai numerik tidak hingga, fungsi/symbol atau respons yang tidak dapat diserialisasi menghasilkan SERVICE_UNAVAILABLE dengan outcome UNRESOLVED dan VERIFY_ONLY, agar kemungkinan commit tidak dianggap gagal. Adapter menolak bentuk respons tidak sah tanpa mencatat data sensitif.
 
 Instrumen owner/TEST_DUMMY memuat adapter yang sama; UI produk belum terhubung dan harus memakainya pada integrasi. Tiga uji kontrak transport dan suite lokal backend/guard berjalan ulang; pembuktian pada Google dan suite Master diulang sebelum status fitur dinyatakan lulus. Aturan bisnis, sheet dan PRD tetap sama.
+
+
+## 8. Perbaikan audit fondasi — 5 November 2026
+
+Bukti lokal terbaru: [hasil dan batas verifikasi](../uji-coba/perbaikan-audit-fondasi/README.md). Penolakan validasi Master dicatat `Ditolak`; hasil belum pasti tetap mengikuti fence/VERIFY_ONLY. Kebun sasaran mutasi berasal dari objek yang sudah diverifikasi server, terpisah dari Kebun aktor. Koreksi dan jadwal Hapus aset menyimpan ringkasan `before`/`after` (ID, Kebun, Rincian, Type, tanggal mulai dan penghapusan) dalam audit pada batch yang sama. Tidak mengubah skema atau API publik.
+
+Capability Logout yang sah mengikat identitas sesi/akses untuk audit, termasuk setelah idle atau revokasi akses. Pemulihan identitas ini tidak memanggil guard akses data, tidak menerbitkan sesi dan tidak memberi izin membaca data. Syarat kedaluwarsa capability tetap; replay tidak menambah audit.
+
+Kontrak respons yang dipakai implementasi dan transport adalah `serverTimeISO` dan retryMode `CORRECT_OR_RELOAD`; contoh DT-1 diselaraskan. Respons darurat facade tanpa waktu server tetap mengikuti bentuk fallback teruji yang sudah ada. Transport tetap string JSON untuk menjaga nilai null. Tidak mengganti nama API atau menaikkan protocolVersion.
+
+Sebanyak 51 tes lokal dan 12 kelompok domain dummy lulus. Empat regresi audit historis kini lulus pada provider tiruan. Build perbaikan dipisahkan dari build historis; belum dipasang atau diuji ulang pada Google. Ini tidak menutup seluruh CP-1 atau memulai Tahap 6.
+
+
+### Hasil runtime audit 7 November 2026
+
+[Hasil aktual](../uji-coba/perbaikan-audit-fondasi/google/runtime-20261107/HASIL.md): F-01/F-02 dan variasi koreksi/jadwal F-04 lulus Google; INTERNAL_ERROR menghentikan suite sebelum retry lama, versi usang dan F-03 terbukti penuh. AppBundle perbaikan sudah dipulihkan dan cocok baca balik; instrumen/bootstrap tidak tersisa. Gerbang fondasi tetap terbuka, tidak menaikkan seluruh CP-1 atau memulai Tahap 6. Catatan belum dipasang pada paragraf 5 November di atas adalah status historis.
+
+
+## Kelanjutan isolasi T5 — 7 November 2026
+
+Retry jadwal asli setelah pembatalan, versi usang/replay dan F-03 lulus pada Google; sesi uji dicabut dan pending=false. AppBundle akhir cocok baca balik tanpa instrumen/bootstrap, manifest privat. Suite lokal 60/60 lulus. INTERNAL_ERROR historis tidak terulang; RPC/akar penyebab belum terbukti, backend tidak diubah berdasarkan dugaan. [Bukti aktual dan batas penerimaan](../uji-coba/isolasi-internal-error-t5/README.md). Kriteria akar penyebab masih terbuka; Tahap 6 belum dimulai.
+
+
+Penelusuran UI Eksekusi Google berikutnya pada 7 November mengisolasi panggilan historis terakhir ke **apiCompleteLogout pertama, 18.05.36 WIB**. Tidak ada log detail untuk execution tersebut; penyebab internal belum terbukti. Pemeriksaan source terbaru tetap cocok AppBundle akhir, tanpa perubahan eksternal atau sesi aplikasi baru. Bukti urutan ada dalam laporan isolasi T5.
+
+
+## Uji Logout dengan tahap proses — 7 November 2026
+
+[Hasil dan risiko R-LOGOUT-01](../uji-coba/logout-diagnostic-t5/README.md): seluruh variasi Google paket lanjutan lulus; suite lokal 69/69 lulus. Empat sesi uji dicabut dan pending=false; AppBundle dikembalikan/cocok baca balik, tanpa diagnostik/bootstrap, manifest privat. Error historis tidak terulang dan penyebabnya belum terbukti. Simulasi lokal menunjukkan kemungkinan exception setelah commit; tidak dianggap penyebab Google dan backend tidak diubah berdasarkan dugaan. Risiko diserahkan kepada pemilik untuk keputusan penutupan Tahap 5. Tahap 6 menunggu keputusan/instruksi berikutnya.
+
+## Respons Logout belum pasti — 10 November 2026
+
+Setelah route apiLogout/apiCompleteLogout dimulai, exception INTERNAL_ERROR diklasifikasikan outcome UNKNOWN dan retryMode VERIFY_ONLY. Exception saat keluar lock dapat terjadi setelah commit; facade tidak boleh menyimpulkan NOT_COMMITTED dari exception tersebut. COMMIT_UNKNOWN tetap UNKNOWN. Penolakan terarah seperti konfirmasi/capability tidak sah atau kedaluwarsa tetap dibedakan; kontrak envelope/kode error tidak berubah. Capability yang sama memverifikasi pencabutan tanpa audit kedua. Pengujian client privat membersihkan autentikasi/tampilan lokal dan menahan klaim sukses sampai revokasi terkonfirmasi; integrasi UI produk tetap Tahap 6. [Bukti dan batas build baru](../uji-coba/perbaikan-respons-logout-t5/README.md). Ini memperbaiki klasifikasi yang direproduksi lokal, bukan menetapkan penyebab Google historis. Keputusan risiko masih menunggu pemilik.

@@ -1,0 +1,64 @@
+{
+  "target": "T5 /dev TEST_DUMMY",
+  "role": "Viewer",
+  "dateWIB": "2026-11-20",
+  "origin": "Tombol PDF aplikasi, konversi Google",
+  "samples": [
+    {
+      "view": "ALAT_REKAP",
+      "filter": "November 2026, semua wilayah/Jenis/Rincian, tanggal kosong",
+      "resultTimeWIB": "11:22:30",
+      "appRows": 23,
+      "pdfPages": 72,
+      "pdfUniqueReportNumbers": 23,
+      "fixturePagesVisuallyInspected": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "workDescriptionOccurrences": 1,
+      "allNarrativesMatchedIgnoringWrappingWhitespace": true,
+      "auditTimeWIB": "11:22:51",
+      "auditActivity": "Unduh PDF",
+      "auditOutcome": "Berhasil",
+      "file": "PDF_GOOGLE_REKAP_ALAT_VIEWER.pdf",
+      "sha256": "8b8afa7b7a4173f4ee7df22634f9efecb9f28c7614f66be450d6709214780578",
+      "tablesMatchedWithBrowserPrint": 72
+    },
+    {
+      "view": "EXECUTIVE",
+      "dateWIB": "2026-11-21",
+      "filter": "Tanggal operasional 2026-11-21, semua wilayah",
+      "resultTimeWIB": "22:17:25",
+      "liter": 0,
+      "assets": 4,
+      "rows": 0,
+      "pdfPages": 5,
+      "chartPagesVisuallyInspected": [
+        4,
+        5
+      ],
+      "file": "PDF_GOOGLE_EXECUTIVE_VIEWER_20261121.pdf",
+      "sha256": "e3f43209daa52de662f06f62f2c043cfbd7a22b60b298eebdef0d4db09d3cc49"
+    }
+  ],
+  "executiveStatus": "PASS_OBSERVED_ZERO_REPORT_SAMPLE",
+  "executivePreparedEvidence": {
+    "filter": "Tanggal operasional 2026-11-20",
+    "resultTimeWIB": "11:23:01",
+    "auditTimeWIB": "11:24:11",
+    "liter": 0,
+    "assets": 4,
+    "rows": 0,
+    "stage": "FILE_DISIAPKAN",
+    "downloadPermissionPrompt": "Download multiple files"
+  },
+  "executiveNonzeroOwnerConfirmation": {
+    "result": "PASS_REPORTED_BY_OWNER",
+    "evidence": "Konfirmasi pemilik dalam percakapan setelah instruksi uji data nonnol",
+    "pdfAttached": false
+  }
+}

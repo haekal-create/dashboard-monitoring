@@ -1,0 +1,51 @@
+{
+  "count": 100000,
+  "timeoutMs": 30000,
+  "heapMiB": 512,
+  "provider": "LOCAL_DATA_DUMMY",
+  "status": "COMPLETED",
+  "signal": null,
+  "heapExhausted": false,
+  "events": [
+    {
+      "operation": "FIXTURE",
+      "event": "START"
+    },
+    {
+      "operation": "FIXTURE",
+      "event": "END",
+      "ms": 559.542,
+      "peakRssMiB": 63.375
+    },
+    {
+      "operation": "BULK",
+      "event": "START"
+    },
+    {
+      "operation": "BULK",
+      "event": "END",
+      "ms": 26.133,
+      "peakRssMiB": 132.171875
+    },
+    {
+      "operation": "ALAT_DATA",
+      "event": "START"
+    },
+    {
+      "operation": "ALAT_DATA",
+      "event": "END",
+      "ms": 1932.362,
+      "peakRssMiB": 762.3125
+    },
+    {
+      "operation": "LAST_PAGE",
+      "event": "START"
+    },
+    {
+      "operation": "LAST_PAGE",
+      "event": "END",
+      "ms": 1906.565,
+      "peakRssMiB": 790.46875
+    }
+  ]
+}

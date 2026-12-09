@@ -70,7 +70,7 @@ test('BOOT-08 build separation and source integrity: no bootstrap endpoint in ap
 });
 
 test('LOG/TX: rejected mutation is audited once, no data/version changes; replay remains rejected',()=>{
- const f=boot(),t=admin(f),before=JSON.stringify(f.rows('MASTER_RINCIAN_ALAT')),logs=f.rows('ACTIVITY_LOG').length,r=request(f,t,'RINCIAN_CREATE',{name:'INVALID KIND DUMMY',kind:'UNKNOWN',color:'#bb9977'},null,null,'rejected-once');fail(f.app.call('apiMasterMutate',r),'INVALID_KIND');fail(f.app.call('apiMasterMutate',r),'INVALID_KIND');assert.equal(JSON.stringify(f.rows('MASTER_RINCIAN_ALAT')),before);assert.equal(f.rows('ACTIVITY_LOG').length,logs+1);assert.equal(f.rows('ACTIVITY_LOG').at(-1)[13],'Gagal');
+ const f=boot(),t=admin(f),before=JSON.stringify(f.rows('MASTER_RINCIAN_ALAT')),logs=f.rows('ACTIVITY_LOG').length,r=request(f,t,'RINCIAN_CREATE',{name:'INVALID KIND DUMMY',kind:'UNKNOWN',color:'#bb9977'},null,null,'rejected-once');fail(f.app.call('apiMasterMutate',r),'INVALID_KIND');fail(f.app.call('apiMasterMutate',r),'INVALID_KIND');assert.equal(JSON.stringify(f.rows('MASTER_RINCIAN_ALAT')),before);assert.equal(f.rows('ACTIVITY_LOG').length,logs+1);assert.equal(f.rows('ACTIVITY_LOG').at(-1)[13],'Ditolak');
 });
 test('AUTH-07 concurrent interleaving: two failures retain both counts; malformed input does not count',()=>{
  const f=boot();const initial=f.rows('LOGIN_LIMIT')[1][1];fail(call(f,'apiLogin',{path:'GLOBAL',role:'Admin',regional:null,kebun:null,password:'',remember:false,loginAttemptId:'malformed'}),'INVALID_LOGIN');assert.equal(f.rows('LOGIN_LIMIT')[1][1],initial);f.hook(()=>assert.equal(ok(login(f,'bad nested')).code,'LOGIN_FAILED'));assert.equal(ok(login(f,'bad outer')).code,'LOGIN_FAILED');assert.equal(f.rows('LOGIN_LIMIT')[1][1],2);

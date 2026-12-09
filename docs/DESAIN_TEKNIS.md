@@ -1,6 +1,12 @@
 # Desain Teknis — Monitoring Alat Berat v2.8
 
-Pelaksanaan fondasi: [DT-3 — Tahap 5](ADENDUM_TEKNIS_TAHAP_5.md), sumber backend dan uji lokal; belum penyiapan Google T5.
+Pelaksanaan keluaran/pelengkap: [DT-6 — Tahap 8](ADENDUM_TEKNIS_TAHAP_8.md), artifact terverifikasi, Log dan Pengaturan; bukti lokal dan batas Google terpisah.
+
+Pelaksanaan pemantauan: [DT-5 — Tahap 7](ADENDUM_TEKNIS_TAHAP_7.md), enam view Admin/Viewer dan bukti lokal terpisah dari gerbang Google.
+
+Pelaksanaan User: [DT-4 — Tahap 6](ADENDUM_TEKNIS_TAHAP_6.md), dengan bukti lokal dan batas Google pada paket tahap terkait.
+
+Pelaksanaan fondasi: [DT-3 — Tahap 5](ADENDUM_TEKNIS_TAHAP_5.md). Status aktual pada README; bagian bertanggal DT-1 di bawah mencatat keadaan rancangan awal, bukan status implementasi terkini.
 
 Pembaruan hasil percobaan: [DT-2 — Adendum Tahap 4](ADENDUM_TEKNIS_TAHAP_4.md). Bagian kandidat/belum diuji di DT-1 mencatat rancangan awal; gunakan adendum untuk bukti dan perubahan teknik terbaru.
 
@@ -266,7 +272,7 @@ Kode Kebun, Jenis, Liter, aktor dan timestamp tidak dapat ditulis client. Confir
 {
   "ok": true,
   "callId": "rpc-uuid",
-  "serverTime": "2026-10-27T03:00:00.000Z",
+  "serverTimeISO": "2026-10-27T03:00:00.000Z",
   "data": {
     "requestId": "mutation-uuid",
     "outcome": "COMMITTED",
@@ -286,7 +292,7 @@ Retry sukses mengembalikan hasil aksi terdahulu dengan replayed=true. committedV
 {
   "ok": false,
   "callId": "rpc-uuid",
-  "serverTime": "2026-10-27T03:00:00.000Z",
+  "serverTimeISO": "2026-10-27T03:00:00.000Z",
   "data": null,
   "error": {
     "code": "VALIDATION_FAILED",
@@ -294,7 +300,7 @@ Retry sukses mengembalikan hasil aksi terdahulu dengan replayed=true. committedV
     "fieldErrors": {
       "nilaiMeter": "Gunakan koma sebagai pemisah desimal, misalnya 2,00."
     },
-    "retryMode": "AFTER_CORRECTION",
+    "retryMode": "CORRECT_OR_RELOAD",
     "outcome": "NOT_COMMITTED"
   }
 }

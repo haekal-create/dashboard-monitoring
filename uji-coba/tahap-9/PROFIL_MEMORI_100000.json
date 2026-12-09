@@ -1,0 +1,169 @@
+{
+  "provider": "LOCAL_DATA_DUMMY",
+  "count": 100000,
+  "heapLimitMiB": 512,
+  "rssGateMiB": 400,
+  "status": "COMPLETED_ABOVE_RSS_GATE",
+  "snapshotStored": false,
+  "points": [
+    {
+      "phase": "setup",
+      "stage": "fixtureReady",
+      "elapsedMs": 617.13,
+      "rssMiB": 132.36,
+      "heapUsedMiB": 59.96,
+      "peakRssMiB": 132.38
+    },
+    {
+      "phase": "ALAT_DATA",
+      "stage": "beforeLoad",
+      "elapsedMs": 0.27,
+      "rssMiB": 132.42,
+      "heapUsedMiB": 60.02,
+      "peakRssMiB": 132.42
+    },
+    {
+      "phase": "ALAT_DATA",
+      "stage": "afterLoad",
+      "elapsedMs": 957.9,
+      "rssMiB": 609.66,
+      "heapUsedMiB": 364.28,
+      "peakRssMiB": 609.66
+    },
+    {
+      "phase": "ALAT_DATA",
+      "stage": "afterProjection",
+      "elapsedMs": 1191.72,
+      "rssMiB": 641.95,
+      "heapUsedMiB": 412.68,
+      "peakRssMiB": 641.95
+    },
+    {
+      "phase": "ALAT_DATA",
+      "stage": "afterCanonical",
+      "elapsedMs": 1849.26,
+      "rssMiB": 705.44,
+      "heapUsedMiB": 469.87,
+      "peakRssMiB": 705.44
+    },
+    {
+      "phase": "ALAT_DATA",
+      "stage": "afterDigest",
+      "elapsedMs": 1876.95,
+      "rssMiB": 754.61,
+      "heapUsedMiB": 467.92,
+      "peakRssMiB": 754.61
+    },
+    {
+      "phase": "ALAT_DATA",
+      "stage": "afterSnapshotAttempt",
+      "elapsedMs": 1992.55,
+      "rssMiB": 713.16,
+      "heapUsedMiB": 442.53,
+      "peakRssMiB": 816.75
+    },
+    {
+      "phase": "LAST_PAGE",
+      "stage": "beforeLoad",
+      "elapsedMs": 0.08,
+      "rssMiB": 713.16,
+      "heapUsedMiB": 442.55,
+      "peakRssMiB": 816.75
+    },
+    {
+      "phase": "LAST_PAGE",
+      "stage": "afterLoad",
+      "elapsedMs": 935.08,
+      "rssMiB": 683.38,
+      "heapUsedMiB": 385.76,
+      "peakRssMiB": 816.75
+    },
+    {
+      "phase": "LAST_PAGE",
+      "stage": "afterProjection",
+      "elapsedMs": 1275.58,
+      "rssMiB": 682.89,
+      "heapUsedMiB": 368.16,
+      "peakRssMiB": 816.75
+    },
+    {
+      "phase": "LAST_PAGE",
+      "stage": "afterCanonical",
+      "elapsedMs": 1830.85,
+      "rssMiB": 774.25,
+      "heapUsedMiB": 444.15,
+      "peakRssMiB": 816.75
+    },
+    {
+      "phase": "LAST_PAGE",
+      "stage": "afterDigest",
+      "elapsedMs": 1849.64,
+      "rssMiB": 798.81,
+      "heapUsedMiB": 468,
+      "peakRssMiB": 816.75
+    },
+    {
+      "phase": "LAST_PAGE",
+      "stage": "responseVerified",
+      "elapsedMs": 1849.71,
+      "rssMiB": 798.81,
+      "heapUsedMiB": 468.01,
+      "peakRssMiB": 816.75
+    }
+  ],
+  "caveat": "Observational checkpoints in a temporary instrumented VM source. The canonical string is named to place checkpoints, which can affect its lifetime.",
+  "repoBreakdown": {
+    "independentRun": true,
+    "points": [
+      {
+        "stage": "beforeRead",
+        "rowsOrTables": 6,
+        "rssMiB": 135.19,
+        "heapUsedMiB": 60.28,
+        "elapsedMs": 0.36
+      },
+      {
+        "stage": "afterRead",
+        "rowsOrTables": 6,
+        "rssMiB": 135.23,
+        "heapUsedMiB": 60.31,
+        "elapsedMs": 0.41
+      },
+      {
+        "stage": "beforeRead",
+        "rowsOrTables": 13,
+        "rssMiB": 135.31,
+        "heapUsedMiB": 60.41,
+        "elapsedMs": 0.64
+      },
+      {
+        "stage": "afterRead",
+        "rowsOrTables": 13,
+        "rssMiB": 440.95,
+        "heapUsedMiB": 211.67,
+        "elapsedMs": 187.53
+      },
+      {
+        "stage": "DATA_MONITORING_ALAT_BERAT",
+        "rowsOrTables": 100000,
+        "rssMiB": 574.81,
+        "heapUsedMiB": 356.3,
+        "elapsedMs": 442.5
+      },
+      {
+        "stage": "RELASI_LAPORAN_ASET",
+        "rowsOrTables": 100000,
+        "rssMiB": 585.55,
+        "heapUsedMiB": 352.05,
+        "elapsedMs": 528.9
+      },
+      {
+        "stage": "META_LAPORAN",
+        "rowsOrTables": 100000,
+        "rssMiB": 595.48,
+        "heapUsedMiB": 377.62,
+        "elapsedMs": 596.4
+      }
+    ]
+  }
+}

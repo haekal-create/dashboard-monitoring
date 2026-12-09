@@ -1,0 +1,56 @@
+{
+  "provider": "LOCAL_SYNTHETIC_SHEETS_REAL_SERVICE",
+  "results": [
+    {
+      "case": "XLSX_COMPLETE_CHECKSUM_IDENTICAL_RETRY",
+      "status": "PASS"
+    },
+    {
+      "case": "CORRUPT_CHUNK_NO_DOWNLOAD",
+      "status": "PASS"
+    },
+    {
+      "case": "PRINT_VERIFIED_HTML_NO_APP_CONTROLS",
+      "status": "PASS"
+    },
+    {
+      "case": "LOG_FILTER_DETAIL_READ_ONLY_NO_EXPORT",
+      "status": "PASS"
+    },
+    {
+      "case": "VIEWER_RESET_CONFIRM_ISOLATES_USER_ADMIN",
+      "status": "PASS"
+    },
+    {
+      "case": "ADMIN_CHANGE_UNKNOWN_NORMAL_LOGIN_ONLY",
+      "status": "PASS"
+    },
+    {
+      "case": "VIEWER_EXPORT_ALLOWED_LOG_SETTINGS_HIDDEN",
+      "status": "PASS"
+    },
+    {
+      "case": "CREATE_ONE_VIEWER_UI_THEN_RESET_ONLY",
+      "status": "PASS"
+    }
+  ],
+  "pageErrors": [],
+  "googleTested": false,
+  "sourceBuild": {
+    "stage": 8,
+    "files": [
+      {
+        "name": "Code.gs",
+        "sha256": "7d66a88abb76ec3fef0702b5d51ac013489e364bbe55178883ac6ff5d3f471f5"
+      },
+      {
+        "name": "UserApp.html",
+        "sha256": "fa2868aaf4436f1bfbaf5eaf84f4f2cc5bd1afb1910735e1077f1c2f33dac4a0"
+      },
+      {
+        "name": "appsscript.json",
+        "sha256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2"
+      }
+    ]
+  }
+}

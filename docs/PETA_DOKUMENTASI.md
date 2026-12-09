@@ -6,11 +6,14 @@ Pembaruan editorial 31 Oktober 2026. PRD v2.8 tetap acuan kebutuhan aktif; tidak
 |---|---|
 | [PRD](../PRD_Dashboard_Monitoring_AlatBerat_v2_8.md) | Kebutuhan aktif, akses, alur, skema dan perilaku |
 | [Pedoman UI](DESAIN_UI.md) | Ketentuan visual wajib PRD 13.1–13.1.2 |
-| [Desain Teknis](DESAIN_TEKNIS.md) dan adendum DT-2/DT-3 | Rancangan dan hasil teknis sesuai revisinya |
+| [Desain Teknis](DESAIN_TEKNIS.md) dan adendum DT-2/DT-3/[DT-4](ADENDUM_TEKNIS_TAHAP_6.md)/[DT-5](ADENDUM_TEKNIS_TAHAP_7.md)/[DT-6](ADENDUM_TEKNIS_TAHAP_8.md) | Rancangan dan hasil teknis sesuai revisinya |
 | [Checklist](CHECKLIST_PENGUJIAN.md) | Skenario dan pembuktian, termasuk skenario minimum asli PRD |
 | [Peta blok PRD](PETA_BLOK_PRD.md) | Penelusuran setiap blok baseline ke lokasi setelah restrukturisasi |
 | [Pedoman Pengembangan](../PANDUAN_PENGEMBANGAN.md) | Urutan dan batas tahap |
 | [README](../README.md) | Status aktual |
+| [UI Master Admin](ADENDUM_UI_MASTER_ADMIN.md) dan [bukti lokal](../uji-coba/ui-master-admin/README.md) | Pelaksanaan PRD Bagian 10, integrasi endpoint existing, hasil lokal dan batas Google/UAT |
+| [Bukti Tahap 9](../uji-coba/tahap-9/README.md) dan [matriks](../uji-coba/tahap-9/MATRIKS_PENERIMAAN.md) | Hasil aktual lintas fitur/kapasitas lokal, inventaris CP-1 dan gerbang Google yang belum terpenuhi |
+| [Paket Tahap 10](../uji-coba/tahap-10/README.md) | Rencana UAT, peserta/peran, panduan, lembar hasil kosong, temuan persiapan dan gerbang persetujuan operasional terpisah |
 | [AGENTS](../AGENTS.md) | Aturan kerja lokal |
 | [Riwayat](RIWAYAT_KEPUTUSAN.md) | Lampiran B asli dan keputusan #1–#167, bersifat historis |
 | [PRD sebelum restrukturisasi](arsip/PRD_v2_8_sebelum_restrukturisasi.md) | Salinan identik untuk menelusuri audit historis |

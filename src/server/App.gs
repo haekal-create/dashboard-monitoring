@@ -45,7 +45,7 @@ function AppCore_(p) {
             if (prior)
                 return prior;
             const applied = master.apply(db, e, ctx, prepared), receipt = mut.receipt(db, e, ctx, applied.result, initial.hash, initial.secret);
-            mut.audit(db, ctx, e.action, applied.result.targetId, e.requestId, 'Berhasil', applied.detail, receipt.event);
+            mut.audit(db, ctx, e.action, applied.result.targetId, e.requestId, 'Berhasil', applied.detail, receipt.event, applied.targetKebun);
             mut.finish(db, applied.domains.concat('LOG'));
             return receipt.value;
         });
@@ -64,7 +64,7 @@ function AppCore_(p) {
                 if (prior)
                     return prior;
                 const r = mut.receipt(db, e, ctx, { code: err.safeCode, field: err.field || null }, hash, secret, 'REJECTED');
-                mut.audit(db, ctx, e.action, e.targetId, e.requestId, 'Gagal', { code: err.safeCode }, r.event);
+                mut.audit(db, ctx, e.action, e.targetId, e.requestId, 'Ditolak', { code: err.safeCode }, r.event);
                 mut.finish(db, ['LOG']);
                 return r.value;
             });
@@ -179,6 +179,9 @@ function AppCore_(p) {
             if (capability) {
                 s = auth.fromToken(db, e.payload.logoutCapability, 'logout');
                 U_.assert(p.now() < s.ABSOLUTE_EXPIRES_AT_MS, 'SESSION_EXPIRED');
+                // Verified capability identifies its session; this grants no data access.
+                ctx = auth.context(db, auth.access(db, s.ACCESS_ID));
+                ctx.label = ctx.role === 'User Kebun' ? 'User Kebun — ' + ctx.kebun.KODE_KEBUN : ctx.role;
             }
             else {
                 ctx = auth.guard(db, e.sessionToken);
@@ -234,22 +237,32 @@ function AppCore_(p) {
     }
     function settings(e) { U_.keys(e.payload, []); return repo.locked(() => { const db = load(); auth.guard(db, e.sessionToken, ['Admin']); U_.unique(db.ACCESS_GLOBAL, ['ROLE']); return { accounts: db.ACCESS_GLOBAL.map(a => ({ id: a.ACCESS_ID, role: a.ROLE, version: a.VERSION })), canCreateViewer: !db.ACCESS_GLOBAL.some(a => a.ROLE === 'Viewer') }; }); }
     function inputReferences(e) { U_.keys(e.payload, ['date', 'rincian']); const date = U_.day(e.payload.date); U_.assert(date <= U_.today(p.now()), 'FUTURE_DATE'); return repo.locked(() => { const db = load(['MASTER_RINCIAN_ALAT', 'MASTER_ALAT_KEBUN']), ctx = auth.guard(db, e.sessionToken, ['User Kebun']); const details = db.MASTER_RINCIAN_ALAT.slice().sort((a, b) => Kinds_.indexOf(a.JENIS_ALAT) - Kinds_.indexOf(b.JENIS_ALAT) || a.URUTAN_DALAM_JENIS - b.URUTAN_DALAM_JENIS); const assets = db.MASTER_ALAT_KEBUN.filter(a => a.KODE_KEBUN === ctx.kebun.KODE_KEBUN && a.RINCIAN === e.payload.rincian && a.BERLAKU_MULAI <= date && (!a.TANGGAL_PENGHAPUSAN || date < a.TANGGAL_PENGHAPUSAN)); return { details: details.map(d => ({ name: d.NAMA_RINCIAN, kind: d.JENIS_ALAT, color: d.WARNA_HEX })), assets: assets.map(a => ({ id: a.ID_MASTER_ALAT, type: a.TYPE_UNIT })) }; }); }
-    function options(e) { U_.keys(e.payload, ['regional']); return repo.locked(() => { const db = repo.load(['MASTER_REGIONAL', 'MASTER_KEBUN', 'META_SISTEM']); mut.ready(db); return { regions: db.MASTER_REGIONAL.map(r => ({ code: r.KODE_REGIONAL, name: r.NAMA_REGIONAL })), estates: db.MASTER_KEBUN.filter(k => k.KODE_REGIONAL === e.payload.regional).map(k => ({ code: k.KODE_KEBUN, name: k.NAMA_KEBUN })) }; }); }
+    function options(e) { U_.keys(e.payload, ['regional']); return repo.locked(() => { const db = repo.load(['MASTER_REGIONAL', 'MASTER_KEBUN', 'META_SISTEM']); mut.ready(db); return { regions: db.MASTER_REGIONAL.map(r => ({ code: r.KODE_REGIONAL, name: r.NAMA_REGIONAL })), estates: db.MASTER_KEBUN.filter(k => k.KODE_REGIONAL === e.payload.regional).map(k => ({ code: k.KODE_KEBUN, name: k.NAMA_KEBUN, regional: k.KODE_REGIONAL })) }; }); }
     function status(e) { U_.keys(e.payload, ['requestId']); return repo.locked(() => { const db = load(), ctx = auth.guard(db, e.sessionToken), r = U_.one(db.HASIL_KIRIMAN, 'REQUEST_ID', e.payload.requestId, true); U_.assert(!r || r.ACTOR_ACCESS_ID === ctx.a.ACCESS_ID, 'FORBIDDEN'); return r ? JSON.parse(r.RESULT_JSON) : { outcome: 'UNRESOLVED', retryMode: 'VERIFY_ONLY' }; }); }
-    const routes = { apiLogin: login, apiLoginOptions: options, apiSession: e => session(e, false), apiActivity: e => session(e, true), apiLogout: e => logout(e, false), apiCompleteLogout: e => logout(e, true), apiMasterRead: masterRead, apiMasterMutate: e => mutate(e, false), apiAccessSettings: settings, apiAccessMutate: e => mutate(e, true), apiInputReferences: inputReferences, apiMutationStatus: status };
+    const reports = () => Reports_(p, repo, c, auth, mut);
+    const monitoring = () => Monitoring_(p, repo, c, auth, mut);
+    const exports = () => Exports_(p, repo, c, auth, mut, monitoring());
+    const log = () => ActivityLog_(p, repo, c, auth, mut);
+    const routes = { apiExport: e => exports().export(e), apiPrint: e => exports().print(e), apiExportChunk: e => exports().chunk(e), apiLogLoad: e => log().load(e), apiLogPage: e => log().page(e), apiLogDetail: e => log().detail(e), apiMonitoringReferences: e => monitoring().references(e), apiReportDetail: e => monitoring().detail(e), apiReportForEdit: e => reports().get(e), apiReportForDelete: e => reports().get(e), apiMutateReport: e => reports().mutate(e), apiLoadView: e => ['USER_MONITORING','USER_REKAP'].includes(e.payload.view) ? reports().load(e) : monitoring().load(e), apiPage: e => typeof e.payload.resultId === 'string' && e.payload.resultId.startsWith('monitor-') ? monitoring().page(e) : reports().page(e), apiLogin: login, apiLoginOptions: options, apiSession: e => session(e, false), apiActivity: e => session(e, true), apiLogout: e => logout(e, false), apiCompleteLogout: e => logout(e, true), apiMasterRead: masterRead, apiMasterMutate: e => mutate(e, false), apiAccessSettings: settings, apiAccessMutate: e => mutate(e, true), apiInputReferences: inputReferences, apiMutationStatus: status };
     function call(name, e) {
         const callId = e && typeof e.callId === 'string' ? e.callId.slice(0, 100) : null;
+        let routeStarted = false;
         try {
             envelope(e);
             U_.assert(Object.hasOwn(routes, name), 'ACTION_NOT_ALLOWED');
+            routeStarted = true;
             const data = routes[name](e);
-            if (name !== 'apiLogin' && data && data.outcome === 'REJECTED')
+            if (name !== 'apiLogin' && data && ['REJECTED', 'REJECTED_NO_COMMIT'].includes(data.outcome))
                 U_.fail(data.code || 'MUTATION_REJECTED', data.field);
             return { ok: true, callId, serverTimeISO: new Date(p.now()).toISOString(), data, error: null };
         }
         catch (err) {
             const code = err.safeCode || 'INTERNAL_ERROR';
-            return { ok: false, callId, serverTimeISO: new Date(p.now()).toISOString(), data: null, error: { code, message: code, fieldErrors: err.field ? { [err.field]: code } : {}, retryMode: ['COMMIT_UNKNOWN', 'RNG_UNAVAILABLE'].includes(code) ? 'VERIFY_ONLY' : 'CORRECT_OR_RELOAD', outcome: code === 'COMMIT_UNKNOWN' ? 'UNKNOWN' : 'NOT_COMMITTED' } };
+            // A provider can throw on lock exit after revocation/audit committed.
+            // Unexpected mutation failures cannot prove absence of a commit.
+            const unknown = code === 'COMMIT_UNKNOWN' || (routeStarted &&
+                ['apiLogout', 'apiCompleteLogout', 'apiMutateReport', 'apiExport', 'apiPrint', 'apiAccessMutate', 'apiMasterMutate'].includes(name) && code === 'INTERNAL_ERROR');
+            return { ok: false, callId, serverTimeISO: new Date(p.now()).toISOString(), data: null, error: { code, message: code, fieldErrors: err.field ? { [err.field]: code } : {}, retryMode: unknown || code === 'RNG_UNAVAILABLE' ? 'VERIFY_ONLY' : 'CORRECT_OR_RELOAD', outcome: unknown ? 'UNKNOWN' : 'NOT_COMMITTED' } };
         }
     }
     return { call };

@@ -6,13 +6,29 @@ function Repo_(p) {
     function load(names) {
         if (p.verifySchema)
             p.verifySchema();
-        const tables = p.read(names), data = {};
+        const tables = {...p.read(names)}, data = {};
         names.forEach(name => {
             const s = schema(name), rows = tables[name];
             U_.assert(rows && U_.canonical(rows[0]) === U_.canonical(s.headers), 'INTEGRITY_ERROR');
-            data[name] = rows.slice(1).map((r, i) => { U_.assert(typeof r[0] === 'string' && r[0].length > 0 && r.length <= s.headers.length && r.some(v => v !== null && v !== ''), 'INTEGRITY_ERROR'); const o = {}; s.headers.forEach((k, c) => o[k] = r[c] === undefined || r[c] === '' ? null : r[c]); Object.defineProperty(o, '_row', { value: i + 1 }); return o; });
-            if (!['MASTER_DROPDOWN', 'BUKTI_AKSES_PRIVAT'].includes(name))
-                U_.unique(data[name], [s.headers[0]]);
+            const seen = ['MASTER_DROPDOWN', 'BUKTI_AKSES_PRIVAT'].includes(name) ? null : new Set();
+            const records = [];
+            for (let i = 1; i < rows.length; i++) {
+                const r = rows[i], key = r[0];
+                U_.assert(typeof key === 'string' && key.length > 0 && r.length <= s.headers.length, 'INTEGRITY_ERROR');
+                if (seen) {
+                    U_.assert(!seen.has(key), 'INTEGRITY_ERROR');
+                    seen.add(key);
+                }
+                const record = {};
+                s.headers.forEach((header, column) => {
+                    const value = r[column];
+                    record[header] = value === undefined || value === '' ? null : value;
+                });
+                Object.defineProperty(record, '_row', { value: i });
+                records.push(record);
+            }
+            data[name] = records;
+            delete tables[name];
         });
         const requests = [];
         data.put = (name, row) => { U_.assert(Number.isInteger(row._row), 'INTEGRITY_ERROR'); requests.push(operation(name, row._row, row)); };

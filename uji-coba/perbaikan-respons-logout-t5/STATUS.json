@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-10",
+  "localTests": {
+    "passed": 64,
+    "failed": 0
+  },
+  "responseFix": "IMPLEMENTED_LOCAL",
+  "historicalCause": "BELUM_TERBUKTI",
+  "google": "BLOCKED_BROWSER_HOST_UNAVAILABLE",
+  "googleMutationsThisRun": false,
+  "newGoogleTestSessions": 0,
+  "currentGooglePending": null,
+  "currentGoogleSourceVerified": false,
+  "ownerRiskDecision": "PENUTUPAN_TAHAP_5_DIKONFIRMASI_DENGAN_BATAS_BUKTI_TERCATAT",
+  "stage5Closed": true,
+  "stage6Authorized": false,
+  "localBuildSourceMatches": true,
+  "localBuildInstrumentAbsent": true,
+  "appSHA256": "a6d6e81cd594ec0eb7f1491feae8f7882f426338d819362eedcc59f2e43006b1",
+  "latestVerification": "verifikasi-20261110-034623/HASIL_VERIFIKASI.json",
+  "latestCheckedAtUTC": "2026-11-10T03:46:23Z",
+  "closureBasis": "OWNER_CONFIRMATION",
+  "ownerConfirmation": "oke saya mengkonfirmasi untuk uji tahap 5 selesai",
+  "residualRisk": "TERCATAT_PENYEBAB_HISTORIS_BELUM_TERBUKTI"
+}

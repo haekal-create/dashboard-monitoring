@@ -1,0 +1,17 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),{createRequire}=require('node:module');
+const root=path.resolve(__dirname,'../..'),file=path.join(root,'uji-coba/tahap-5/tests/backend.test.cjs');
+let prefix=fs.readFileSync(file,'utf8').split("test('BOOT-01")[0].replace("require('./fake-google.cjs')","require("+JSON.stringify(path.join(root,'uji-coba/tahap-6/fake-google.cjs'))+")").replace("'Masters','App'","'Masters','ReportValidation','Reports','Monitoring','App'");
+const h=new Function('require','__dirname',prefix+'\nreturn {boot,admin,addK,addA,mutate,ok,call,userLogin,login,request,password};')(createRequire(file),path.dirname(file));
+const {request,send}=require('../tahap-6/harness.cjs');
+function fixture(){const f=h.boot();let admin=h.admin(f);h.addK(f,admin);h.ok(h.mutate(f,admin,'KEBUN_RENAME',{name:'Kebun Uji Lama'},'DUMMY-K1',1));h.ok(h.mutate(f,admin,'KEBUN_CREATE',{code:'DUMMY-K2',name:'Kebun Uji B',regional:'DUMMY-R02',password:h.password,confirmation:h.password}));h.ok(h.mutate(f,admin,'VIEWER_CREATE',{password:h.password,confirmation:h.password}));
+ const asset=h.addA(f,admin),g2=h.addA(f,admin,'GNS-002'),dt=h.ok(h.mutate(f,admin,'ASSET_CREATE',{kebun:'DUMMY-K1',rincian:'DUMP TRUCK',type:'DT-001',start:'2026-06-01'})),b=h.ok(h.mutate(f,admin,'ASSET_CREATE',{kebun:'DUMMY-K2',rincian:'GENSET',type:'GNS-001',start:'2026-06-01'}));
+ h.ok(h.mutate(f,admin,'ASSET_SCHEDULE_DELETE',{end:'2026-06-10'},g2.targetId,1));f.advance(11*86400000);admin=h.admin(f);
+ const user=h.ok(h.userLogin(f)),other=h.ok(h.call(f,'apiLogin',{path:'KEBUN',role:null,regional:'DUMMY-R02',kebun:'DUMMY-K2',password:h.password,remember:false,loginAttemptId:'user-b-new'})),viewer=h.ok(h.login(f,h.password,'Viewer'));
+ const x={f,admin,user,other,viewer,a:asset.targetId,ids:[]};
+ const specs=[[8,'Selesai','Baik','10',asset.targetId,'GENSET','GNS-001'],[8,'Selesai','Rusak Ringan','6',asset.targetId,'GENSET','GNS-001'],[8,'Selesai','Rusak Berat','0',g2.targetId,'GENSET','GNS-002'],[8,'Progres','Baik','4',asset.targetId,'GENSET','GNS-001'],[9,'Selesai','Baik','8',asset.targetId,'GENSET','GNS-001'],[10,'Selesai','Baik','2',asset.targetId,'GENSET','GNS-001'],[8,'Selesai','Baik','5',b.targetId,'GENSET','GNS-001'],[8,'Selesai','Baik','20',dt.targetId,'DUMP TRUCK','DT-001']];
+ specs.forEach(([d,statusPenginput,kondisi,nilaiMeter,assetId,rincian,expectedTypeLabel],i)=>{if(i===1)h.ok(h.mutate(f,admin,'KEBUN_RENAME',{name:'Kebun Uji Baru'},'DUMMY-K1',2));const r=h.ok(send({...x,user:i===6?other:user},request({...x,user:i===6?other:user},'REPORT_CREATE',{tanggal:'2026-06-'+String(d).padStart(2,'0'),statusPenginput,kondisi,keteranganRusak:kondisi==='Baik'?null:'Kerusakan DUMMY',nilaiMeter,faktorKonsumsi:'1',assetId,rincian,expectedTypeLabel},null,null,'t7-report-'+i)));x.ids.push(r.recordId);f.advance(1000);});
+ const H=f.rows('DATA_MONITORING_ALAT_BERAT')[0];f.rows('DATA_MONITORING_ALAT_BERAT').find(r=>r[0]===x.ids[3])[H.indexOf('NAMA KEBUN')]='Kebun Uji Lama';return x;}
+function filters(view,patch={}){return {year:'2026',month:'06',quarter:'',date:'2026-06-08',cro:'',regional:'',kebun:'',...(view==='EXECUTIVE'?{}:view==='ALAT_DATA'?{kind:'',rincian:'',condition:'',operation:'',status:'Semua'}:view.startsWith('ALAT_')?{kind:'',rincian:''}:{kind:''}),...patch};}
+const load=(x,view,patch={},token=x.admin,pageSize=25)=>h.call(x.f,'apiLoadView',{view,filters:filters(view,patch),pageSize},{sessionToken:token});
+module.exports={h,fixture,filters,load};

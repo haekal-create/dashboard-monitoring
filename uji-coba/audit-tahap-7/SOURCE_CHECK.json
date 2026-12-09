@@ -1,0 +1,33 @@
+{
+  "buildBasis": "Current stage8 builder; audit output separate from historical stage7/8",
+  "files": {
+    "src/bootstrap/OwnerMain.gs": "fe91f4738b6bc0abb348c7d25f1736b1f54b0ba2d7cb43fbab6837f48c4e5b32",
+    "src/bootstrap/Bootstrap.gs": "d66bc0319f8300abc1aafb358f14de54db2dc04788d7f6a3eede156ccd9fcdfb",
+    "src/server/Auth.gs": "f14c85d4b8db7bc473387656b17f84dc51a9914801e1c4221b3f977926e01c8e",
+    "src/server/Masters.gs": "9872efa6a9fcefa0f44bd0d43ea587a9b2e84882875c5da4e11be48d6997379e",
+    "src/server/Exports.gs": "23ba8d34e9191d9c4bf1621d6cd7788d16e83211df5fca1cbeeefb47686d76d5",
+    "src/server/Util.gs": "d793e79766fa85277e7375c447dd58c9aaaf4015522161f510fa991ef6cb0a47",
+    "src/server/Mutation.gs": "ba4f9fd289f50949be5a2edef164d902604042bbdb3f232fd2a67fea50d1114b",
+    "src/server/Monitoring.gs": "91b3a6b0c594e6fd02243a7f0047778de7271a017906917640d2081274cba2d3",
+    "src/server/Reports.gs": "b60924b55ac0d7a1b395f2b24f155ddd10755c36d118173dee0e46f1eb126b84",
+    "src/server/App.gs": "c1555dc92a7fdec7409dd33abef32e5f3bea678882ff29b4aa558b15b12234c0",
+    "src/server/GooglePorts.gs": "2ec4838e63d4e43824da219cade336f9090d1dc1bf81377f0961198516a4592f",
+    "src/server/ReportValidation.gs": "95fe1d9f47bf6970cdf6a1716680ae023ab45910605e544ce840d257d2661dec",
+    "src/server/Repo.gs": "ff7b4cf996484ac67570b80bd977325e5169ef0c33aca6a3776d1fdbab7d4073",
+    "src/server/Crypto.gs": "175c41c60d4a2a1155924305b243a24771f02a2c973ce4e78c6abf4bf7de850e",
+    "src/server/ActivityLog.gs": "e1504b7e964d0feb539bce27a01a161249f83dd8fc7affd8867f9a58f9b0ce51",
+    "src/server/Schema.gs": "d83d40010978f8ae129f797a9dff31e89b0c35ecf0c42fac7df696813cb3aca1",
+    "src/server/ReportRenderer.gs": "92fe41b6e499f36b9dd64f01fb75f76db3130ee2442ed85993d1031ea16514f0",
+    "src/server/CachePacket.gs": "9ffb36228d19b7501e70c663db81eec462b4bf75c620e4f4255953dc8d300888",
+    "src/server/Main.gs": "b51707c0e56d6219e96be441deb883a861879f59bcb95d761af4009c1e313704",
+    "src/client/monitoring.css": "44f6b8e5f7749bfb6aac537110f71da86b169187e3adf8040bfd810e8fff704c",
+    "src/client/gas-transport.js": "c1e39616a394d2253dd905e08b97d05353fcd4eebd419d00248f5eab7500e9c7",
+    "src/client/portal.js": "fe62faa75db2f39470da27a29413614f2acb59130084b33740764bd7d3a93659",
+    "src/client/monitoring-app.js": "f19c9c3c90111373d9403a31959da6f4055ce817be52d6cca99d1b2c1c05bf5b",
+    "src/client/portal-init.js": "1f8a07b4aaea534f3312e3ec8bf7feadf741d3b929301c88e77357e6bcab5f41",
+    "src/client/user-app.js": "95b76711a8c2b60fffd2c55bc769179bb0a7ac09245c3e4f53a5910ae225c2a2",
+    "src/client/google-adapter.js": "257ff3440bdbcc97193dd2bae2424f36df1d046e01c117c5abfcf7d60e1860c7",
+    "uji-coba/audit-tahap-7/batas.test.cjs": "080ad480ceb29ebc5e19692c33db78d895f81df3ce3e89088b1562af5f1e7fce",
+    "uji-coba/audit-tahap-7/browser.cjs": "7c6778fc53b6ed642305a0267719c765c06df22f5cc3073f7bdde8a8befd3608"
+  }
+}

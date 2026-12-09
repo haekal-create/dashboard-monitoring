@@ -1,0 +1,76 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><title>Verifikasi privat — DATA DUMMY</title>
+<style>body{font:16px sans-serif;max-width:900px;margin:32px auto;padding:16px}label{display:block;margin:12px 0}pre{white-space:pre-wrap}button,input,select{padding:10px}strong{color:#1B5E20}</style>
+<h1>Verifikasi privat — DATA DUMMY</h1>
+<p>Pemeriksaan sementara khusus pemilik. Login memakai endpoint normal. Password dan token tidak dimasukkan dalam hasil dan tidak disimpan oleh halaman ini.</p>
+<button id="state">Baca status transaksi (tanpa perubahan)</button>
+<pre id="state-result"></pre>
+<form id="login"><label>Peran <select id="role"><option>Admin</option><option>Viewer</option><option>User Kebun</option></select></label>
+<p>User Kebun menggunakan DUMMY-T5-K2 / DUMMY-R01.</p>
+<label>Password <input id="password" type="password" autocomplete="off" required></label>
+<button id="run">Login, uji penolakan, lalu logout</button></form>
+<p>Uji khusus isolasi K2 terhadap laporan K1 yang sudah diverifikasi Admin. Permintaan mutasi tidak memiliki payload/konfirmasi sah, sehingga tidak dapat mengubah laporan. Tidak membuktikan seluruh endpoint.</p>
+<pre id="results" aria-live="polite"></pre>
+<script>/* Fixed negative requests. No live record IDs, arbitrary RPC or credentials in evidence. */
+function verificationCases(role,date,foreignRecord='e4eb1bbd-3b89-45be-9505-6e574eda728f') {
+  const missing='verification-nonexistent-record',list=[];
+  const add=(name,payload,extra={},expected='FORBIDDEN')=>list.push({name,payload,extra,expected});
+  if(role==='Admin'||role==='Viewer') {
+    add('apiReportForEdit',{recordId:missing});
+    add('apiReportForDelete',{recordId:missing});
+    for(const action of ['REPORT_CREATE','REPORT_UPDATE','REPORT_DELETE'])add('apiMutateReport',{}, {action,targetId:action==='REPORT_CREATE'?null:missing,expectedVersion:action==='REPORT_CREATE'?null:1});
+    add('apiInputReferences',{date,rincian:'GENSET'});
+  }
+  if(role==='Viewer'||role==='User Kebun') {
+    add('apiMasterRead',{domain:'CRO',regional:null,kebun:null,rincian:null,page:1,pageSize:25});
+    add('apiMasterMutate',{type:'VERIFICATION DUMMY',start:date},{action:'ASSET_CORRECT',targetId:'verification-nonexistent-asset',expectedVersion:1,confirmation:{kind:'ASSET_CORRECT',payloadDigest:'invalid-digest'}});
+    add('apiAccessSettings',{});
+    add('apiLogLoad',{filters:{from:date,to:date,role:'',activity:'',kebun:''},pageSize:25});
+  }
+  if(role==='User Kebun') {
+    add('apiExport',{resultId:'verification-nonexistent-result',format:'PDF'});
+    add('apiPrint',{resultId:'verification-nonexistent-result'});
+    add('apiMonitoringReferences',{});
+  }
+  if(role==='User Kebun'){
+    for(const name of ['apiReportForEdit','apiReportForDelete'])add(name,{recordId:foreignRecord},{},'NOT_FOUND');
+    for(const action of ['REPORT_UPDATE','REPORT_DELETE'])add('apiMutateReport',{}, {action,targetId:foreignRecord,expectedVersion:1},'NOT_FOUND');
+  }
+  return list;
+}
+if(typeof module!=='undefined')module.exports=verificationCases;
+</script>
+<script>
+const output=document.querySelector('#results');let busy=false;
+const invoke=(name,e)=>new Promise((resolve,reject)=>google.script.run.withSuccessHandler(raw=>{try{resolve(JSON.parse(raw));}catch(_){reject(Error('TRANSPORT_UNAVAILABLE'));}}).withFailureHandler(()=>reject(Error('SERVICE_UNAVAILABLE')))[name](e));
+document.querySelector('#state').onclick=async()=>{try{document.querySelector('#state-result').textContent=JSON.stringify(await invoke('ownerVerificationState',{}),null,2);}catch(_){document.querySelector('#state-result').textContent='Pemeriksaan tidak tersedia.';}};
+document.querySelector('#login').onsubmit=async event=>{
+ event.preventDefault();if(busy)return;busy=true;document.querySelector('#run').disabled=true;
+ let session=null;const results=[],role=document.querySelector('#role').value;
+ const rpc=(name,payload,extra={})=>invoke(name,{protocolVersion:1,callId:crypto.randomUUID(),payload,...(session?{sessionToken:session.sessionToken}:{}),...extra});
+ try {
+  const state=await invoke('ownerVerificationState',{});
+  if(!state.ok||!state.data.ready||state.data.pending)throw Error('ENVIRONMENT_NOT_READY');
+  let password=document.querySelector('#password').value;document.querySelector('#password').value='';
+  let pending=rpc('apiLogin',{path:role==='User Kebun'?'KEBUN':'GLOBAL',role:role==='User Kebun'?null:role,regional:role==='User Kebun'?'DUMMY-R01':null,kebun:role==='User Kebun'?'DUMMY-T5-K2':null,password,remember:false,loginAttemptId:crypto.randomUUID()});password='';
+  const login=await pending;if(!login.ok||login.data.code!=='LOGIN_OK')throw Error('LOGIN_NOT_CONFIRMED');session=login.data;
+  const date=new Date(Date.parse(login.serverTimeISO)+7*3600000).toISOString().slice(0,10);
+  output.textContent='Login berhasil. Menguji endpoint…';
+  for(const c of verificationCases(role,date)){
+   const r=await rpc(c.name,c.payload,{requestId:crypto.randomUUID(),...c.extra});
+   const code=r.ok?'UNEXPECTED_SUCCESS':r.error.code;
+   results.push({endpoint:c.name,action:c.extra.action||null,expected:c.expected,actual:code,pass:!r.ok&&code===c.expected});
+   output.textContent=JSON.stringify({role,results},null,2);
+   if(r.ok)break;
+  }
+  if(role==='User Kebun'){
+   for(const view of ['USER_MONITORING','USER_REKAP']){const r=await rpc('apiLoadView',{view,filters:{status:'Semua',date:'',month:date.slice(0,7)},pageSize:25});results.push({view,pass:r.ok&&r.data.totalCount===0,totalCount:r.ok?r.data.totalCount:null});}
+   const refs=await rpc('apiInputReferences',{date,rincian:'GENSET'});results.push({case:'NO_K1_ASSETS_IN_K2',pass:refs.ok&&refs.data.assets.length===0,assetCount:refs.ok?refs.data.assets.length:null});
+  }
+ } catch(_){results.push({pass:false,error:'VERIFICATION_INCOMPLETE'});}
+ finally {
+  document.querySelector('#password').value='';
+  if(session){try{const r=await rpc('apiLogout',{confirmed:true});results.push({logoutConfirmed:r.ok&&r.data.revoked===true});}catch(_){results.push({logoutConfirmed:false});}session=null;}
+  output.textContent=JSON.stringify({role,results},null,2);busy=false;document.querySelector('#run').disabled=false;
+ }
+};
+</script></html>

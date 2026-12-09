@@ -1,0 +1,1126 @@
+{
+  "data": "DATA DUMMY",
+  "limits": {
+    "childTimeoutMs": 30000,
+    "childHeapMiB": 512,
+    "stopQueryMaxMs": 3000,
+    "stopPeakRssMiB": 400
+  },
+  "records": [
+    {
+      "mode": "volume",
+      "count": 100,
+      "status": "PASS_LOCAL",
+      "samples": [
+        {
+          "label": "EXECUTIVE",
+          "ms": 3.008
+        },
+        {
+          "label": "ALAT_DASHBOARD",
+          "ms": 2.778
+        },
+        {
+          "label": "ALAT_DATA",
+          "ms": 2.457
+        },
+        {
+          "label": "LAST_PAGE",
+          "ms": 2.365
+        },
+        {
+          "label": "ALAT_REKAP",
+          "ms": 4.137
+        },
+        {
+          "label": "BBM_DASHBOARD",
+          "ms": 1.947
+        },
+        {
+          "label": "BBM_REKAP",
+          "ms": 1.759
+        },
+        {
+          "label": "EXECUTIVE",
+          "ms": 1.762
+        },
+        {
+          "label": "ALAT_DASHBOARD",
+          "ms": 2.07
+        },
+        {
+          "label": "ALAT_DATA",
+          "ms": 2.467
+        },
+        {
+          "label": "LAST_PAGE",
+          "ms": 2.548
+        },
+        {
+          "label": "ALAT_REKAP",
+          "ms": 2.687
+        },
+        {
+          "label": "BBM_DASHBOARD",
+          "ms": 1.832
+        },
+        {
+          "label": "BBM_REKAP",
+          "ms": 1.791
+        },
+        {
+          "label": "EXECUTIVE",
+          "ms": 2.097
+        },
+        {
+          "label": "ALAT_DASHBOARD",
+          "ms": 2.046
+        },
+        {
+          "label": "ALAT_DATA",
+          "ms": 2.318
+        },
+        {
+          "label": "LAST_PAGE",
+          "ms": 2.451
+        },
+        {
+          "label": "ALAT_REKAP",
+          "ms": 3.489
+        },
+        {
+          "label": "BBM_DASHBOARD",
+          "ms": 1.93
+        },
+        {
+          "label": "BBM_REKAP",
+          "ms": 1.967
+        }
+      ],
+      "p50ms": 2.318,
+      "p95ms": 3.489,
+      "maxMs": 4.137,
+      "peakRssMiB": 79.41,
+      "reads": 42,
+      "readRows": 8988,
+      "batches": 0,
+      "totalLockHeldMs": 49.315,
+      "lockWaitMeasured": false,
+      "googleQuotasMeasured": false,
+      "checks": [
+        {
+          "expectedRows": 100,
+          "expectedLiter": 250,
+          "actualMatches": true,
+          "sourceConstructedDirectly": true
+        }
+      ],
+      "pendingCommit": false,
+      "provider": "IN_MEMORY_SYNTHETIC_SHEETS_REAL_SERVICES"
+    },
+    {
+      "mode": "volume",
+      "count": 1000,
+      "status": "PASS_LOCAL",
+      "samples": [
+        {
+          "label": "EXECUTIVE",
+          "ms": 40.656
+        },
+        {
+          "label": "ALAT_DASHBOARD",
+          "ms": 41.413
+        },
+        {
+          "label": "ALAT_DATA",
+          "ms": 56.391
+        },
+        {
+          "label": "LAST_PAGE",
+          "ms": 55.701
+        },
+        {
+          "label": "ALAT_REKAP",
+          "ms": 52.948
+        },
+        {
+          "label": "BBM_DASHBOARD",
+          "ms": 50.321
+        },
+        {
+          "label": "BBM_REKAP",
+          "ms": 42.734
+        },
+        {
+          "label": "EXECUTIVE",
+          "ms": 41.492
+        },
+        {
+          "label": "ALAT_DASHBOARD",
+          "ms": 39.786
+        },
+        {
+          "label": "ALAT_DATA",
+          "ms": 55.165
+        },
+        {
+          "label": "LAST_PAGE",
+          "ms": 58.544
+        },
+        {
+          "label": "ALAT_REKAP",
+          "ms": 45.52
+        },
+        {
+          "label": "BBM_DASHBOARD",
+          "ms": 38.109
+        },
+        {
+          "label": "BBM_REKAP",
+          "ms": 37.958
+        },
+        {
+          "label": "EXECUTIVE",
+          "ms": 37.138
+        },
+        {
+          "label": "ALAT_DASHBOARD",
+          "ms": 37.835
+        },
+        {
+          "label": "ALAT_DATA",
+          "ms": 54.665
+        },
+        {
+          "label": "LAST_PAGE",
+          "ms": 54.818
+        },
+        {
+          "label": "ALAT_REKAP",
+          "ms": 48.994
+        },
+        {
+          "label": "BBM_DASHBOARD",
+          "ms": 36.148
+        },
+        {
+          "label": "BBM_REKAP",
+          "ms": 37.025
+        }
+      ],
+      "p50ms": 42.734,
+      "p95ms": 56.391,
+      "maxMs": 58.544,
+      "peakRssMiB": 158.16,
+      "reads": 42,
+      "readRows": 65688,
+      "batches": 0,
+      "totalLockHeldMs": 962.48,
+      "lockWaitMeasured": false,
+      "googleQuotasMeasured": false,
+      "checks": [
+        {
+          "expectedRows": 1000,
+          "expectedLiter": 2500,
+          "actualMatches": true,
+          "sourceConstructedDirectly": true
+        }
+      ],
+      "pendingCommit": false,
+      "provider": "IN_MEMORY_SYNTHETIC_SHEETS_REAL_SERVICES"
+    },
+    {
+      "mode": "volume",
+      "count": 10000,
+      "status": "STOP_TIMEOUT",
+      "exitCode": null,
+      "signal": "SIGTERM",
+      "safeFailure": "See local benchmark log; no provider payload persisted"
+    },
+    {
+      "mode": "export",
+      "count": 100,
+      "status": "PASS_LOCAL",
+      "samples": [
+        {
+          "label": "XLSX",
+          "ms": 52.945
+        },
+        {
+          "label": "PRINT",
+          "ms": 4.97
+        },
+        {
+          "label": "PDF",
+          "ms": 4.089
+        }
+      ],
+      "p50ms": 4.97,
+      "p95ms": 52.945,
+      "maxMs": 52.945,
+      "peakRssMiB": 83.25,
+      "reads": 25,
+      "readRows": 1955,
+      "batches": 3,
+      "totalLockHeldMs": 16.854,
+      "lockWaitMeasured": false,
+      "googleQuotasMeasured": false,
+      "checks": [
+        {
+          "format": "XLSX",
+          "rows": 100,
+          "bytes": 6686,
+          "chunks": 1,
+          "checksumVerified": true,
+          "pdfProvider": null
+        },
+        {
+          "format": "PRINT",
+          "rows": 100,
+          "bytes": 159559,
+          "chunks": 5,
+          "checksumVerified": true,
+          "pdfProvider": null
+        },
+        {
+          "format": "PDF",
+          "rows": 100,
+          "bytes": 159575,
+          "chunks": 5,
+          "checksumVerified": true,
+          "pdfProvider": "STUB_CONTRACT_ONLY_NOT_VALID_PDF"
+        }
+      ],
+      "pendingCommit": false,
+      "provider": "IN_MEMORY_SYNTHETIC_SHEETS_REAL_SERVICES"
+    },
+    {
+      "mode": "export",
+      "count": 200,
+      "status": "PASS_LOCAL",
+      "samples": [
+        {
+          "label": "XLSX",
+          "ms": 34.91
+        },
+        {
+          "label": "PRINT",
+          "ms": 6.92
+        },
+        {
+          "label": "PDF",
+          "ms": 6.59
+        }
+      ],
+      "p50ms": 6.92,
+      "p95ms": 34.91,
+      "maxMs": 34.91,
+      "peakRssMiB": 89.5,
+      "reads": 27,
+      "readRows": 2420,
+      "batches": 3,
+      "totalLockHeldMs": 23.809,
+      "lockWaitMeasured": false,
+      "googleQuotasMeasured": false,
+      "checks": [
+        {
+          "format": "XLSX",
+          "rows": 200,
+          "bytes": 10167,
+          "chunks": 1,
+          "checksumVerified": true,
+          "pdfProvider": null
+        },
+        {
+          "format": "PRINT",
+          "rows": 200,
+          "bytes": 186815,
+          "chunks": 6,
+          "checksumVerified": true,
+          "pdfProvider": null
+        },
+        {
+          "format": "PDF",
+          "rows": 200,
+          "bytes": 186831,
+          "chunks": 6,
+          "checksumVerified": true,
+          "pdfProvider": "STUB_CONTRACT_ONLY_NOT_VALID_PDF"
+        }
+      ],
+      "pendingCommit": false,
+      "provider": "IN_MEMORY_SYNTHETIC_SHEETS_REAL_SERVICES"
+    },
+    {
+      "mode": "export",
+      "count": 201,
+      "status": "PASS_LOCAL",
+      "samples": [
+        {
+          "label": "XLSX",
+          "ms": 35.741
+        },
+        {
+          "label": "PRINT",
+          "ms": 3.252
+        },
+        {
+          "label": "PDF",
+          "ms": 2.85
+        }
+      ],
+      "p50ms": 3.252,
+      "p95ms": 35.741,
+      "maxMs": 35.741,
+      "peakRssMiB": 76.7,
+      "reads": 19,
+      "readRows": 1763,
+      "batches": 3,
+      "totalLockHeldMs": 16.295,
+      "lockWaitMeasured": false,
+      "googleQuotasMeasured": false,
+      "checks": [
+        {
+          "format": "XLSX",
+          "rows": 201,
+          "bytes": 10202,
+          "chunks": 1,
+          "checksumVerified": true,
+          "pdfProvider": null
+        },
+        {
+          "format": "PRINT",
+          "rows": 201,
+          "actual": "EXPORT_TOO_LARGE",
+          "auditCount": 1
+        },
+        {
+          "format": "PDF",
+          "rows": 201,
+          "actual": "EXPORT_TOO_LARGE",
+          "auditCount": 1
+        }
+      ],
+      "pendingCommit": false,
+      "provider": "IN_MEMORY_SYNTHETIC_SHEETS_REAL_SERVICES"
+    },
+    {
+      "mode": "export",
+      "count": 1000,
+      "status": "PASS_LOCAL",
+      "samples": [
+        {
+          "label": "XLSX",
+          "ms": 51.96
+        },
+        {
+          "label": "PRINT",
+          "ms": 10.076
+        },
+        {
+          "label": "PDF",
+          "ms": 10.106
+        }
+      ],
+      "p50ms": 10.106,
+      "p95ms": 51.96,
+      "maxMs": 51.96,
+      "peakRssMiB": 94.91,
+      "reads": 20,
+      "readRows": 4241,
+      "batches": 3,
+      "totalLockHeldMs": 88.001,
+      "lockWaitMeasured": false,
+      "googleQuotasMeasured": false,
+      "checks": [
+        {
+          "format": "XLSX",
+          "rows": 1000,
+          "bytes": 37439,
+          "chunks": 2,
+          "checksumVerified": true,
+          "pdfProvider": null
+        },
+        {
+          "format": "PRINT",
+          "rows": 1000,
+          "actual": "EXPORT_TOO_LARGE",
+          "auditCount": 1
+        },
+        {
+          "format": "PDF",
+          "rows": 1000,
+          "actual": "EXPORT_TOO_LARGE",
+          "auditCount": 1
+        }
+      ],
+      "pendingCommit": false,
+      "provider": "IN_MEMORY_SYNTHETIC_SHEETS_REAL_SERVICES"
+    },
+    {
+      "mode": "export",
+      "count": 1001,
+      "status": "PASS_LOCAL",
+      "samples": [
+        {
+          "label": "XLSX",
+          "ms": 11.201
+        },
+        {
+          "label": "PRINT",
+          "ms": 9.292
+        },
+        {
+          "label": "PDF",
+          "ms": 9.719
+        }
+      ],
+      "p50ms": 9.719,
+      "p95ms": 11.201,
+      "maxMs": 11.201,
+      "peakRssMiB": 84.45,
+      "reads": 20,
+      "readRows": 4244,
+      "batches": 3,
+      "totalLockHeldMs": 85.952,
+      "lockWaitMeasured": false,
+      "googleQuotasMeasured": false,
+      "checks": [
+        {
+          "format": "XLSX",
+          "rows": 1001,
+          "actual": "EXPORT_TOO_LARGE",
+          "auditCount": 1
+        },
+        {
+          "format": "PRINT",
+          "rows": 1001,
+          "actual": "EXPORT_TOO_LARGE",
+          "auditCount": 1
+        },
+        {
+          "format": "PDF",
+          "rows": 1001,
+          "actual": "EXPORT_TOO_LARGE",
+          "auditCount": 1
+        }
+      ],
+      "pendingCommit": false,
+      "provider": "IN_MEMORY_SYNTHETIC_SHEETS_REAL_SERVICES"
+    },
+    {
+      "mode": "sessions",
+      "count": 1,
+      "status": "PASS_LOCAL",
+      "samples": [
+        {
+          "label": "LOGIN",
+          "ms": 56.108
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.543
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.887
+        }
+      ],
+      "p50ms": 0.887,
+      "p95ms": 56.108,
+      "maxMs": 56.108,
+      "peakRssMiB": 63.97,
+      "reads": 11,
+      "readRows": 880,
+      "batches": 3,
+      "totalLockHeldMs": 3.413,
+      "lockWaitMeasured": false,
+      "googleQuotasMeasured": false,
+      "checks": [
+        {
+          "sessions": 1,
+          "dispatch": "SEQUENTIAL_NOT_CONCURRENT",
+          "writes": 1,
+          "duplicateAudits": 0,
+          "testSessionsRevoked": true
+        }
+      ],
+      "pendingCommit": false,
+      "provider": "IN_MEMORY_SYNTHETIC_SHEETS_REAL_SERVICES"
+    },
+    {
+      "mode": "sessions",
+      "count": 5,
+      "status": "PASS_LOCAL",
+      "samples": [
+        {
+          "label": "LOGIN",
+          "ms": 60.097
+        },
+        {
+          "label": "LOGIN",
+          "ms": 59.48
+        },
+        {
+          "label": "LOGIN",
+          "ms": 58.919
+        },
+        {
+          "label": "LOGIN",
+          "ms": 69.449
+        },
+        {
+          "label": "LOGIN",
+          "ms": 71.685
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.729
+        },
+        {
+          "label": "USER_READ",
+          "ms": 1.014
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.663
+        },
+        {
+          "label": "USER_READ",
+          "ms": 6.426
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.805
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.626
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.682
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.62
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.711
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.601
+        }
+      ],
+      "p50ms": 0.805,
+      "p95ms": 71.685,
+      "maxMs": 71.685,
+      "peakRssMiB": 75.88,
+      "reads": 51,
+      "readRows": 4580,
+      "batches": 15,
+      "totalLockHeldMs": 23.565,
+      "lockWaitMeasured": false,
+      "googleQuotasMeasured": false,
+      "checks": [
+        {
+          "sessions": 5,
+          "dispatch": "SEQUENTIAL_NOT_CONCURRENT",
+          "writes": 5,
+          "duplicateAudits": 0,
+          "testSessionsRevoked": true
+        }
+      ],
+      "pendingCommit": false,
+      "provider": "IN_MEMORY_SYNTHETIC_SHEETS_REAL_SERVICES"
+    },
+    {
+      "mode": "sessions",
+      "count": 10,
+      "status": "PASS_LOCAL",
+      "samples": [
+        {
+          "label": "LOGIN",
+          "ms": 59.275
+        },
+        {
+          "label": "LOGIN",
+          "ms": 59.753
+        },
+        {
+          "label": "LOGIN",
+          "ms": 59.367
+        },
+        {
+          "label": "LOGIN",
+          "ms": 59.666
+        },
+        {
+          "label": "LOGIN",
+          "ms": 59.314
+        },
+        {
+          "label": "LOGIN",
+          "ms": 59.466
+        },
+        {
+          "label": "LOGIN",
+          "ms": 59.502
+        },
+        {
+          "label": "LOGIN",
+          "ms": 58.783
+        },
+        {
+          "label": "LOGIN",
+          "ms": 60.101
+        },
+        {
+          "label": "LOGIN",
+          "ms": 61.731
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.813
+        },
+        {
+          "label": "USER_READ",
+          "ms": 1.05
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.868
+        },
+        {
+          "label": "USER_READ",
+          "ms": 11.285
+        },
+        {
+          "label": "WRITE",
+          "ms": 1.897
+        },
+        {
+          "label": "USER_READ",
+          "ms": 5.392
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.91
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.723
+        },
+        {
+          "label": "WRITE",
+          "ms": 2.328
+        },
+        {
+          "label": "USER_READ",
+          "ms": 2.115
+        },
+        {
+          "label": "WRITE",
+          "ms": 1.979
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.922
+        },
+        {
+          "label": "WRITE",
+          "ms": 1.489
+        },
+        {
+          "label": "USER_READ",
+          "ms": 1.81
+        },
+        {
+          "label": "WRITE",
+          "ms": 1.858
+        },
+        {
+          "label": "USER_READ",
+          "ms": 1.317
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.947
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.73
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.773
+        },
+        {
+          "label": "USER_READ",
+          "ms": 1.201
+        }
+      ],
+      "p50ms": 1.897,
+      "p95ms": 60.101,
+      "maxMs": 61.731,
+      "peakRssMiB": 81.66,
+      "reads": 101,
+      "readRows": 10375,
+      "batches": 30,
+      "totalLockHeldMs": 68.676,
+      "lockWaitMeasured": false,
+      "googleQuotasMeasured": false,
+      "checks": [
+        {
+          "sessions": 10,
+          "dispatch": "SEQUENTIAL_NOT_CONCURRENT",
+          "writes": 10,
+          "duplicateAudits": 0,
+          "testSessionsRevoked": true
+        }
+      ],
+      "pendingCommit": false,
+      "provider": "IN_MEMORY_SYNTHETIC_SHEETS_REAL_SERVICES"
+    },
+    {
+      "mode": "sessions",
+      "count": 25,
+      "status": "PASS_LOCAL",
+      "samples": [
+        {
+          "label": "LOGIN",
+          "ms": 61.191
+        },
+        {
+          "label": "LOGIN",
+          "ms": 62.605
+        },
+        {
+          "label": "LOGIN",
+          "ms": 62.417
+        },
+        {
+          "label": "LOGIN",
+          "ms": 62.025
+        },
+        {
+          "label": "LOGIN",
+          "ms": 61.883
+        },
+        {
+          "label": "LOGIN",
+          "ms": 61.669
+        },
+        {
+          "label": "LOGIN",
+          "ms": 62.328
+        },
+        {
+          "label": "LOGIN",
+          "ms": 61.438
+        },
+        {
+          "label": "LOGIN",
+          "ms": 62.043
+        },
+        {
+          "label": "LOGIN",
+          "ms": 61.308
+        },
+        {
+          "label": "LOGIN",
+          "ms": 62.593
+        },
+        {
+          "label": "LOGIN",
+          "ms": 61.946
+        },
+        {
+          "label": "LOGIN",
+          "ms": 62.709
+        },
+        {
+          "label": "LOGIN",
+          "ms": 60.444
+        },
+        {
+          "label": "LOGIN",
+          "ms": 61.861
+        },
+        {
+          "label": "LOGIN",
+          "ms": 61.026
+        },
+        {
+          "label": "LOGIN",
+          "ms": 61.02
+        },
+        {
+          "label": "LOGIN",
+          "ms": 60.266
+        },
+        {
+          "label": "LOGIN",
+          "ms": 60.888
+        },
+        {
+          "label": "LOGIN",
+          "ms": 60.848
+        },
+        {
+          "label": "LOGIN",
+          "ms": 60.631
+        },
+        {
+          "label": "LOGIN",
+          "ms": 60.445
+        },
+        {
+          "label": "LOGIN",
+          "ms": 61.786
+        },
+        {
+          "label": "LOGIN",
+          "ms": 61.948
+        },
+        {
+          "label": "LOGIN",
+          "ms": 62.19
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.953
+        },
+        {
+          "label": "USER_READ",
+          "ms": 1.117
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.846
+        },
+        {
+          "label": "USER_READ",
+          "ms": 6.606
+        },
+        {
+          "label": "WRITE",
+          "ms": 1.387
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.673
+        },
+        {
+          "label": "WRITE",
+          "ms": 1.042
+        },
+        {
+          "label": "USER_READ",
+          "ms": 1.447
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.89
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.665
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.868
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.73
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.828
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.758
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.845
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.798
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.91
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.872
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.998
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.856
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.916
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.931
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.972
+        },
+        {
+          "label": "USER_READ",
+          "ms": 2.009
+        },
+        {
+          "label": "WRITE",
+          "ms": 1.027
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.923
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.988
+        },
+        {
+          "label": "USER_READ",
+          "ms": 1.045
+        },
+        {
+          "label": "WRITE",
+          "ms": 1.09
+        },
+        {
+          "label": "USER_READ",
+          "ms": 1.148
+        },
+        {
+          "label": "WRITE",
+          "ms": 1.138
+        },
+        {
+          "label": "USER_READ",
+          "ms": 1.093
+        },
+        {
+          "label": "WRITE",
+          "ms": 1.115
+        },
+        {
+          "label": "USER_READ",
+          "ms": 2.567
+        },
+        {
+          "label": "WRITE",
+          "ms": 1.13
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.924
+        },
+        {
+          "label": "WRITE",
+          "ms": 0.952
+        },
+        {
+          "label": "USER_READ",
+          "ms": 0.988
+        },
+        {
+          "label": "WRITE",
+          "ms": 1.021
+        },
+        {
+          "label": "USER_READ",
+          "ms": 1.072
+        },
+        {
+          "label": "WRITE",
+          "ms": 1.062
+        },
+        {
+          "label": "USER_READ",
+          "ms": 1.077
+        },
+        {
+          "label": "WRITE",
+          "ms": 1.043
+        },
+        {
+          "label": "USER_READ",
+          "ms": 1.128
+        },
+        {
+          "label": "WRITE",
+          "ms": 2.285
+        },
+        {
+          "label": "USER_READ",
+          "ms": 1.082
+        },
+        {
+          "label": "WRITE",
+          "ms": 1.093
+        },
+        {
+          "label": "USER_READ",
+          "ms": 1.124
+        },
+        {
+          "label": "WRITE",
+          "ms": 1.054
+        },
+        {
+          "label": "USER_READ",
+          "ms": 1.137
+        }
+      ],
+      "p50ms": 1.117,
+      "p95ms": 62.417,
+      "maxMs": 62.709,
+      "peakRssMiB": 123.64,
+      "reads": 251,
+      "readRows": 35560,
+      "batches": 75,
+      "totalLockHeldMs": 128.752,
+      "lockWaitMeasured": false,
+      "googleQuotasMeasured": false,
+      "checks": [
+        {
+          "sessions": 25,
+          "dispatch": "SEQUENTIAL_NOT_CONCURRENT",
+          "writes": 25,
+          "duplicateAudits": 0,
+          "testSessionsRevoked": true
+        }
+      ],
+      "pendingCommit": false,
+      "provider": "IN_MEMORY_SYNTHETIC_SHEETS_REAL_SERVICES"
+    }
+  ],
+  "notRun": [
+    {
+      "mode": "volume",
+      "count": 100000,
+      "reason": "PREVIOUS_STEP_SAFETY_LIMIT"
+    }
+  ],
+  "simultaneousUsersTested": false,
+  "googleTested": false,
+  "localFunctionGate": "96 regression + 9 integration passed"
+}

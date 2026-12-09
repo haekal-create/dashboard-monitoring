@@ -1,0 +1,50 @@
+{
+  "instrument": "APN28_AUDIT_RUNTIME_DUMMY",
+  "results": [
+    {
+      "name": "Login dan batas role Admin",
+      "status": "PASS"
+    },
+    {
+      "name": "Login dan batas role User Kebun",
+      "status": "PASS"
+    },
+    {
+      "name": "Login dan batas role Viewer",
+      "status": "PASS"
+    },
+    {
+      "name": "F-02 reset sasaran dan retry",
+      "status": "PASS"
+    },
+    {
+      "name": "Login dan batas role User Kebun",
+      "status": "PASS"
+    },
+    {
+      "name": "F-01 penolakan dan retry",
+      "status": "PASS"
+    },
+    {
+      "name": "F-04 koreksi dan retry",
+      "status": "PASS"
+    },
+    {
+      "name": "ASSET_SCHEDULE_DELETE audit dan retry",
+      "status": "PASS"
+    },
+    {
+      "name": "ASSET_RESCHEDULE_DELETE audit dan retry",
+      "status": "PASS"
+    },
+    {
+      "name": "ASSET_CANCEL_DELETE audit dan retry",
+      "status": "PASS"
+    },
+    {
+      "name": "TERHENTI",
+      "status": "INTERNAL_ERROR"
+    }
+  ],
+  "limits": "Hasil lokal tidak membuktikan Google; hasil setiap variasi tercatat terpisah. Tanpa kredensial atau token."
+}

@@ -1,0 +1,18 @@
+✔ T9-01 F1 delete/status/date transitions propagate to dashboards, history and frozen export (570.67475ms)
+✔ T9-02 save/logout ordered commits saveFirst=true (574.313166ms)
+✔ T9-02 save/logout ordered commits saveFirst=false (531.037333ms)
+✔ T9-03 revocation blocks remaining chunks and pages; other sessions survive (653.992208ms)
+✔ T9-04 master palette/name changes invalidate pagination, preserve frozen output and report history (534.416833ms)
+✔ T9-05 midnight expires asset-dependent result, activates scheduled deletion, preserves backdate (666.148375ms)
+✔ T9-06 unknown export commit stops other writes; same action verified and replayed once (566.296417ms)
+✔ T9-07 no-witness fence stays unresolved, blocks replacement; original rows never partially change (533.734583ms)
+✔ T9-08 101 tied timestamps paginate uniquely, frozen101 export vs fresh100 after delete (580.447209ms)
+✔ T9-09 hostile text stays escaped; safe errors, receipts and Log expose no authentication material (539.638833ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5856.544417

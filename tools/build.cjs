@@ -1,12 +1,7 @@
-/* Reproducible local build. Uses installed TypeScript; installs nothing. */
+/* Canonical application build. No bootstrap or deployment side effects. */
 'use strict';
-const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
-const root=path.resolve(__dirname,'..'),vendor=path.join(root,'src/vendor/noble-hashes-2.4.0');
-const ts=require('/Applications/Visual Studio Code.app/Contents/Resources/app/extensions/node_modules/typescript/lib/typescript.js');
-const manifest=JSON.parse(fs.readFileSync(path.join(vendor,'MANIFEST.json')));
-for(const f of manifest.files)if(crypto.createHash('sha256').update(fs.readFileSync(path.join(vendor,f.path))).digest('hex')!==f.sha256)throw Error('SOURCE_HASH_MISMATCH');
-let noble='/* noble-hashes 2.4.0 — pinned MIT source.\n'+fs.readFileSync(path.join(vendor,'LICENSE'),'utf8')+'*/\nconst APN_NOBLE_ = (()=>{const mods=Object.create(null);const require=n=>{if(!Object.hasOwn(mods,n))throw Error("UNBUNDLED_MODULE");return mods[n];};\n';
-for(const file of ['utils.ts','_u64.ts','_md.ts','sha2.ts','hmac.ts','pbkdf2.ts']){const compiled=ts.transpileModule(fs.readFileSync(path.join(vendor,'src',file),'utf8'),{compilerOptions:{target:ts.ScriptTarget.ES2020,module:ts.ModuleKind.CommonJS,removeComments:true}}).outputText;noble+='(function(exports,require){\n'+compiled+'\n})(mods["./'+file+'"]={},require);\n';}
-noble+='return Object.freeze({sha256:mods["./sha2.ts"].sha256,hmac:mods["./hmac.ts"].hmac,pbkdf2:mods["./pbkdf2.ts"].pbkdf2});})();\n';
-const core=['Util','Schema','Repo','Crypto','Auth','Mutation','Masters','App','GooglePorts'].map(n=>fs.readFileSync(path.join(root,'src/server',n+'.gs'),'utf8')).join('\n');
-for(const [folder,entry] of [['app','src/server/Main.gs'],['bootstrap','src/bootstrap/Bootstrap.gs']]){const target=path.join(root,'uji-coba/tahap-5/build',folder);fs.mkdirSync(target,{recursive:true});let source=noble+core+'\n'+fs.readFileSync(path.join(root,entry),'utf8');if(folder==='bootstrap')source+='\n'+fs.readFileSync(path.join(root,'src/bootstrap/OwnerMain.gs'),'utf8');fs.writeFileSync(path.join(target,'Code.gs'),source);fs.copyFileSync(path.join(root,'src/appsscript.json'),path.join(target,'appsscript.json'));if(folder==='bootstrap')fs.copyFileSync(path.join(root,'src/bootstrap/OwnerSetup.html'),path.join(target,'OwnerSetup.html'));console.log(JSON.stringify({build:folder,bytes:Buffer.byteLength(source),sha256:crypto.createHash('sha256').update(source).digest('hex')}));}
+const fs=require('node:fs'),path=require('node:path'),Module=require('node:module');
+const file=path.join(__dirname,'build-stage8.cjs');
+const source=fs.readFileSync(file,'utf8').replace("base=path.join(root,'uji-coba/tahap-8/build/app')", "base=path.join(root,'build/app')");
+if(source===fs.readFileSync(file,'utf8'))throw Error('BUILD_RECIPE_CHANGED');
+const m=new Module(file,module);m.filename=file;m.paths=Module._nodeModulePaths(__dirname);m._compile(source,file);

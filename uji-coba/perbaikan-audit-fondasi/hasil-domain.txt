@@ -1,0 +1,13 @@
+PASS T3-D01 koma, nol, blank dan format salah
+PASS T3-D02 pembulatan dan batas representasi
+PASS T3-D03 tahun operasional dan opsional independen
+PASS T3-D04 rusak wajib keterangan dan nol sah
+PASS T3-D05 100 codepoint dan Type rentang historis
+PASS T3-D06 retry satu aksi, entri identik baru tetap sah
+PASS T3-D07 respons hilang diperiksa lewat receipt
+PASS T3-D08 Edit sama ID/timestamp, versi lama ditolak
+PASS T3-D09 Hapus mengurangi catatan, retry lama tidak memulihkan
+PASS T3-D10 pemisahan Kebun dan master dinamis
+PASS T3-D11 Rekap global-sort sebelum pagination dan histori nama
+PASS T3-D12 gagal berbeda dari kosong dan sesi dummy berakhir
+12 kelompok pemeriksaan domain/adapter dummy lulus. Bukan uji backend.

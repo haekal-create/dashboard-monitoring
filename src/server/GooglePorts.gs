@@ -15,6 +15,13 @@ function GooglePorts_() {
     let schemaVerified = false;
     const p = { config, now: () => Date.now(), uuid: () => Utilities.getUuid(), utf8: s => Uint8Array.from(Utilities.newBlob(s).getBytes(), b => (b + 256) % 256),
         crypto: { sha: b => APN_NOBLE_.sha256(b), hmac: (k, b) => APN_NOBLE_.hmac(APN_NOBLE_.sha256, k, b), kdf: (pw, s, c, n) => APN_NOBLE_.pbkdf2(APN_NOBLE_.sha256, pw, s, { c, dkLen: n }) },
+        reportLogo: typeof AppLogo_ === 'string' ? AppLogo_ : null,
+        files: {
+            base64: bytes => Utilities.base64Encode(Array.from(bytes, b => b > 127 ? b - 256 : b)),
+            xlsx: parts => Uint8Array.from(Utilities.zip(Object.keys(parts).map(name => Utilities.newBlob(parts[name], 'application/xml', name)), 'Report.xlsx').getBytes(), b => (b + 256) % 256),
+            pdf: html => Uint8Array.from(HtmlService.createHtmlOutput(html).getAs('application/pdf').getBytes(), b => (b + 256) % 256)
+        },
+        cache: { get: k => CacheService.getScriptCache().get(k), set: (k, v, ttl) => CacheService.getScriptCache().put(k, v, ttl) },
         props: { get: k => props.getProperty(k), set: (k, v) => props.setProperty(k, v), remove: k => props.deleteProperty(k) },
         lock: fn => {
             const lock = LockService.getScriptLock();

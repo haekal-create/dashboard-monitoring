@@ -1,0 +1,966 @@
+{
+  "date": "2026-11-10",
+  "data": "DATA DUMMY",
+  "note": "Rencana dan lembar hasil kosong; bukan sesi yang sudah dijalankan. Diskusi tidak menjadi bukti runtime.",
+  "participants": [
+    {
+      "id": "A",
+      "alias": "BH1",
+      "role": "User Kebun"
+    },
+    {
+      "id": "B",
+      "alias": "Riko",
+      "role": "Admin"
+    },
+    {
+      "id": "C",
+      "alias": "Raja",
+      "role": "Viewer"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "UAT-U01",
+      "participant": "A",
+      "prd": "5;6.3",
+      "task": "Masuk ke akses Kebun dummy yang disediakan dan jelaskan Kebun yang dapat Anda kelola.",
+      "expected": "Login privat; cakupan satu Kebun; tanpa akses nasional/keluaran.",
+      "prerequisites": [],
+      "variants": [
+        {
+          "id": "UAT-U01/utama",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-U02",
+      "participant": "A",
+      "prd": "7.4;7.7",
+      "task": "Catat aktivitas dummy bermeter nol yang belum selesai.",
+      "expected": "Progres tersimpan sekali, Liter0 numerik, field kosong wajib ditolak.",
+      "prerequisites": [],
+      "variants": [
+        {
+          "id": "UAT-U02/utama",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-U03",
+      "participant": "A",
+      "prd": "7.4.3;7.4.8",
+      "task": "Selesaikan catatan dummy bermeter1,01 dan faktor0,50; tinjau pembatalan sebelum menyetujui.",
+      "expected": "Batal tidak commit; konfirmasi Selesai menyimpan0,51Liter sekali.",
+      "prerequisites": [],
+      "variants": [
+        {
+          "id": "UAT-U03/utama",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-U04",
+      "participant": "A",
+      "prd": "7.4;10.2.3",
+      "task": "Catat aktivitas tanggal susulan yang dipilih fasilitator dan periksa pilihan Type.",
+      "expected": "Tanggal operasional sah/rentang aset menentukan Type; hari penghapusan eksklusif ditolak.",
+      "prerequisites": [
+        "fixture tanggal sah menurut server"
+      ],
+      "variants": [
+        {
+          "id": "UAT-U04/susulan-sah",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-U04/batas-tanggal-aset",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-U05",
+      "participant": "A",
+      "prd": "7.9",
+      "task": "Temukan kembali catatan sesi ini memakai filter yang tersedia.",
+      "expected": "Lima kolom, status/tanggal/bulan AND, scope Kebun sesi, pagination sesuai.",
+      "prerequisites": [],
+      "variants": [
+        {
+          "id": "UAT-U05/utama",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-U06",
+      "participant": "A",
+      "prd": "7.4.5;7.9",
+      "task": "Koreksi catatan; tinjau tindakan saat tab lain telah mengubah versi yang sama.",
+      "expected": "Record ID/waktu input tetap; tab usang ditolak, tinjau terbaru sebelum aksi baru.",
+      "prerequisites": [
+        "fasilitator dua tab/sesi dummy"
+      ],
+      "variants": [
+        {
+          "id": "UAT-U06/edit-sah",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-U06/konflik-dua-tab",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-U07",
+      "participant": "A",
+      "prd": "7.9",
+      "task": "Hapus hanya catatan dummy yang ditunjuk; coba Batal terlebih dahulu.",
+      "expected": "Batal tidak menghapus; konfirmasi hapus permanen tepat sasaran; master tetap.",
+      "prerequisites": [],
+      "variants": [
+        {
+          "id": "UAT-U07/utama",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-U08",
+      "participant": "A",
+      "prd": "7.10",
+      "task": "Tinjau catatan tersisa dan jelaskan dua kartu submit.",
+      "expected": "Rekap12 kolom kedua status; tanggal operasional berbeda dari timestamp submit, Edit tidak menambah, Hapus mengurangi sesuai rentang.",
+      "prerequisites": [],
+      "variants": [
+        {
+          "id": "UAT-U08/utama",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-U09",
+      "participant": "A",
+      "prd": "6.2;6.3;13.3.1",
+      "task": "Tinjau akhir sesi dan jelaskan tindakan bila hasil simpan atau Logout belum pasti.",
+      "expected": "Logout normal diverifikasi; diskusi hasil belum pasti dicatat sebagai pemahaman, bukan bukti runtime gangguan.",
+      "prerequisites": [],
+      "variants": [
+        {
+          "id": "UAT-U09/logout-normal",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-U09/diskusi-hasil-belum-pasti",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-A01",
+      "participant": "B",
+      "prd": "7.6;8",
+      "task": "Tinjau angka pada enam halaman untuk checkpoint dummy yang disepakati.",
+      "expected": "Filter/status/angka/oracle sesuai; stok hari ini berbeda dari jumlah laporan periode; Detail baca-saja.",
+      "prerequisites": [],
+      "variants": [
+        {
+          "id": "UAT-A01/EXECUTIVE",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A01/ALAT_DASHBOARD",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A01/ALAT_DATA",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A01/ALAT_REKAP",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A01/BBM_DASHBOARD",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A01/BBM_REKAP",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-A02",
+      "participant": "B",
+      "prd": "9;13.3.2",
+      "task": "Siapkan keluaran sesuai tiap halaman, lalu bandingkan dengan hasil filter dan waktunya.",
+      "expected": "Seluruh hasil filter; kolom/urutan/angka/teks sesuai; native reader/PDF Google dibuktikan tersendiri.",
+      "prerequisites": [
+        "runtime Google terkait dan konversi siap"
+      ],
+      "variants": [
+        {
+          "id": "UAT-A02/EXECUTIVE-XLSX",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A02/EXECUTIVE-PDF",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A02/EXECUTIVE-PRINT",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A02/ALAT_DASHBOARD-XLSX",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A02/ALAT_DASHBOARD-PDF",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A02/ALAT_DASHBOARD-PRINT",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A02/ALAT_DATA-XLSX",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A02/ALAT_DATA-PDF",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A02/ALAT_DATA-PRINT",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A02/ALAT_REKAP-XLSX",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A02/ALAT_REKAP-PDF",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A02/ALAT_REKAP-PRINT",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A02/BBM_DASHBOARD-XLSX",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A02/BBM_DASHBOARD-PDF",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A02/BBM_DASHBOARD-PRINT",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A02/BBM_REKAP-XLSX",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A02/BBM_REKAP-PDF",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A02/BBM_REKAP-PRINT",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-A03",
+      "participant": "B",
+      "prd": "11",
+      "task": "Telusuri aktivitas dummy yang diberikan fasilitator.",
+      "expected": "Filter kejadian/aktor/target tepat; Detail aman baca-saja; tanpa ekspor/Hapus log.",
+      "prerequisites": [],
+      "variants": [
+        {
+          "id": "UAT-A03/utama",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-A04",
+      "participant": "B",
+      "prd": "12",
+      "task": "Tinjau Pengaturan dan pembatalan perubahan; lakukan perubahan dummy hanya sesuai skenario privat.",
+      "expected": "Batal tidak mengubah; reset Viewer hanya mencabut sasaran; ganti Admin tanpa reset/pemulihan.",
+      "prerequisites": [
+        "pemilik hadir, password lama/baru diisi privat; koordinasi sesi Raja"
+      ],
+      "variants": [
+        {
+          "id": "UAT-A04/batal",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A04/reset-viewer",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A04/ganti-admin",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-A05",
+      "participant": "B",
+      "prd": "10",
+      "task": "Kelola data Master dummy melalui halaman Admin yang diwajibkan.",
+      "expected": "Wilayah/akses Kebun, Rincian/warna, Alat/rentang/histori tersedia sesuai PRD.",
+      "prerequisites": [
+        "T10-PREP-01 harus diperbaiki dan diuji sebelum tugas"
+      ],
+      "variants": [
+        {
+          "id": "UAT-A05/wilayah-akses",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A05/rincian-warna",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-A05/alat-jadwal",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-A06",
+      "participant": "B",
+      "prd": "5.2",
+      "task": "Jelaskan tindakan atas laporan operasional User yang perlu dikoreksi.",
+      "expected": "Admin tidak mengubah laporan; koreksi dilakukan User Kebun berwenang.",
+      "prerequisites": [],
+      "variants": [
+        {
+          "id": "UAT-A06/utama",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-A07",
+      "participant": "B",
+      "prd": "6.2",
+      "task": "Akhiri sesi Admin tanpa mengakhiri sesi dummy lain.",
+      "expected": "Pencabutan sesi terkait diverifikasi teknis; data terlindungi ditutup.",
+      "prerequisites": [],
+      "variants": [
+        {
+          "id": "UAT-A07/utama",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-V01",
+      "participant": "C",
+      "prd": "5.2;7.6;8",
+      "task": "Temukan data checkpoint dummy memakai enam halaman dan filter.",
+      "expected": "Hak baca nasional; angka/status/filter sesuai; tanpa Edit/Hapus laporan.",
+      "prerequisites": [],
+      "variants": [
+        {
+          "id": "UAT-V01/EXECUTIVE",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V01/ALAT_DASHBOARD",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V01/ALAT_DATA",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V01/ALAT_REKAP",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V01/BBM_DASHBOARD",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V01/BBM_REKAP",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-V02",
+      "participant": "C",
+      "prd": "9;13.3.2",
+      "task": "Siapkan salinan laporan tiap halaman dalam format yang diberikan.",
+      "expected": "Viewer boleh Excel/PDF/Print; data utuh/konsisten; tidak mendapat Log/Pengaturan.",
+      "prerequisites": [
+        "runtime Google terkait dan konversi siap"
+      ],
+      "variants": [
+        {
+          "id": "UAT-V02/EXECUTIVE-XLSX",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V02/EXECUTIVE-PDF",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V02/EXECUTIVE-PRINT",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V02/ALAT_DASHBOARD-XLSX",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V02/ALAT_DASHBOARD-PDF",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V02/ALAT_DASHBOARD-PRINT",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V02/ALAT_DATA-XLSX",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V02/ALAT_DATA-PDF",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V02/ALAT_DATA-PRINT",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V02/ALAT_REKAP-XLSX",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V02/ALAT_REKAP-PDF",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V02/ALAT_REKAP-PRINT",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V02/BBM_DASHBOARD-XLSX",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V02/BBM_DASHBOARD-PDF",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V02/BBM_DASHBOARD-PRINT",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V02/BBM_REKAP-XLSX",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V02/BBM_REKAP-PDF",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        },
+        {
+          "id": "UAT-V02/BBM_REKAP-PRINT",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-V03",
+      "participant": "C",
+      "prd": "5.2;11;12",
+      "task": "Jelaskan tindakan yang tersedia bila ingin mengubah data/master atau melihat log.",
+      "expected": "Viewer tidak mengelola laporan/Master/Log/Pengaturan.",
+      "prerequisites": [],
+      "variants": [
+        {
+          "id": "UAT-V03/utama",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-V04",
+      "participant": "C",
+      "prd": "7.6;8.2",
+      "task": "Jelaskan perbedaan angka aset, laporan, dan Liter yang Anda lihat.",
+      "expected": "Stok hari ini, laporan Selesai periode dan Estimasi Kebutuhan BBM dibedakan; nol bukan gagal baca.",
+      "prerequisites": [],
+      "variants": [
+        {
+          "id": "UAT-V04/utama",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    },
+    {
+      "id": "UAT-V05",
+      "participant": "C",
+      "prd": "6.2",
+      "task": "Akhiri sesi Viewer dan periksa tampilan yang tersisa.",
+      "expected": "Logout sesi terkait; terlindungi ditutup; sesi lain tetap; hasil belum pasti tidak diklaim sukses.",
+      "prerequisites": [],
+      "variants": [
+        {
+          "id": "UAT-V05/utama",
+          "status": "Belum diuji",
+          "actual": null,
+          "evidence": [],
+          "sessionRunId": null,
+          "observedAtWIB": null,
+          "assistance": null,
+          "durationSeconds": null
+        }
+      ]
+    }
+  ]
+}

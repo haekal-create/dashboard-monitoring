@@ -1,0 +1,84 @@
+{
+  "provider": "LOCAL_FAKE_GOOGLE",
+  "foreignRecordExists": true,
+  "sourceUnchanged": true,
+  "results": [
+    {
+      "endpoint": "apiMasterRead",
+      "action": null,
+      "expected": "FORBIDDEN",
+      "actual": "FORBIDDEN",
+      "pass": true
+    },
+    {
+      "endpoint": "apiMasterMutate",
+      "action": "ASSET_CORRECT",
+      "expected": "FORBIDDEN",
+      "actual": "FORBIDDEN",
+      "pass": true
+    },
+    {
+      "endpoint": "apiAccessSettings",
+      "action": null,
+      "expected": "FORBIDDEN",
+      "actual": "FORBIDDEN",
+      "pass": true
+    },
+    {
+      "endpoint": "apiLogLoad",
+      "action": null,
+      "expected": "FORBIDDEN",
+      "actual": "FORBIDDEN",
+      "pass": true
+    },
+    {
+      "endpoint": "apiExport",
+      "action": null,
+      "expected": "FORBIDDEN",
+      "actual": "FORBIDDEN",
+      "pass": true
+    },
+    {
+      "endpoint": "apiPrint",
+      "action": null,
+      "expected": "FORBIDDEN",
+      "actual": "FORBIDDEN",
+      "pass": true
+    },
+    {
+      "endpoint": "apiMonitoringReferences",
+      "action": null,
+      "expected": "FORBIDDEN",
+      "actual": "FORBIDDEN",
+      "pass": true
+    },
+    {
+      "endpoint": "apiReportForEdit",
+      "action": null,
+      "expected": "NOT_FOUND",
+      "actual": "NOT_FOUND",
+      "pass": true
+    },
+    {
+      "endpoint": "apiReportForDelete",
+      "action": null,
+      "expected": "NOT_FOUND",
+      "actual": "NOT_FOUND",
+      "pass": true
+    },
+    {
+      "endpoint": "apiMutateReport",
+      "action": "REPORT_UPDATE",
+      "expected": "NOT_FOUND",
+      "actual": "NOT_FOUND",
+      "pass": true
+    },
+    {
+      "endpoint": "apiMutateReport",
+      "action": "REPORT_DELETE",
+      "expected": "NOT_FOUND",
+      "actual": "NOT_FOUND",
+      "pass": true
+    }
+  ]
+}

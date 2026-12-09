@@ -1,0 +1,39 @@
+{
+  "source": "Konfirmasi pemilik melalui percakapan",
+  "participants": [
+    {
+      "alias": "BH1",
+      "role": "User Kebun"
+    },
+    {
+      "alias": "Riko",
+      "role": "Admin"
+    },
+    {
+      "alias": "Raja",
+      "role": "Viewer"
+    }
+  ],
+  "reportedOutcome": "Pemilik menyatakan uji coba real time seluruh peserta selesai dan aman",
+  "reportedIssues": [],
+  "evidenceLevel": "OWNER_REPORTED_PARTICIPANT_SESSION",
+  "taskLevelResultsAvailable": false,
+  "durationsAndAssistanceAvailable": false,
+  "acceptanceDecision": "DITERIMA_DAN_PENGUJIAN_T5_DITUTUP",
+  "deploymentApproved": false,
+  "note": "Tidak mengisi kelulusan setiap variasi dari konfirmasi umum; tanggal/jam sesi dan bukti per tugas belum diberikan.",
+  "ownerAcceptanceStatement": "oke saya ingin pastikan ini dengan persetujuan mentor dan saya bahwa semua uji kita anggap selesai",
+  "acceptedScope": "Penutupan pengujian T5 Data Dummy berdasarkan hasil dan batas bukti yang tercatat",
+  "conditions": [],
+  "previousAcceptance": {
+    "acceptanceDecision": "DITERIMA_BERSYARAT",
+    "ownerAcceptanceStatement": "Saya menerima hasil UAT secara bersyarat untuk cakupan yang telah diuji, dengan pengujian teknis tersisa tetap ditindaklanjuti",
+    "acceptedScope": "Cakupan yang telah diuji pada lingkungan T5 DATA DUMMY",
+    "conditions": [
+      "Pengujian teknis tersisa tetap ditindaklanjuti"
+    ]
+  },
+  "testingClosed": true,
+  "closureDateWIB": "2026-12-08",
+  "closureSource": "Pernyataan pemilik dalam percakapan yang menyampaikan persetujuan dirinya dan mentor"
+}

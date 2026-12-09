@@ -2,6 +2,10 @@
 
 Folder ini disiapkan untuk data dummy, skenario percobaan dan bukti pengujian berdasarkan [PRD v2.8 Final](../PRD_Dashboard_Monitoring_AlatBerat_v2_8.md), terutama Bagian 13.3.4.
 
+**Persiapan Tahap 10, 10 November 2026:** [paket calon pengguna](tahap-10/README.md) tersedia untuk BH1/User Kebun, Riko/Admin dan Raja/Viewer; jadwal menyusul. Belum ada sesi/hasil UAT, kesiapan operasional atau izin deployment. Panduan, tugas dan register mengungkap penghalang teknis aktual.
+
+**Hasil Tahap 9, 10 November 2026:** [paket pengujian](tahap-9/README.md) mencatat 134 tes regresi dan 27 kelompok browser lokal; volume 100/1.000 lulus, rangkaian 10.000 timeout dan 100.000 belum dijalankan. Google serta uji pengguna simultan belum dibuktikan. Tahap 9 belum ditutup; catatan tahap lama di bawah tetap merupakan riwayat.
+
 Ikuti [Pedoman Pengembangan](../PANDUAN_PENGEMBANGAN.md) untuk urutan tahap, pemisahan lingkungan dan kriteria bukti. Tahap 2 telah menyediakan [Desain Teknis](../docs/DESAIN_TEKNIS.md) dan [Checklist Pengujian](../docs/CHECKLIST_PENGUJIAN.md), termasuk fixture/oracle, 120 skenario dan format pencatatan bukti.
 
 - Pisahkan percobaan dari database dan laporan operasional nyata.

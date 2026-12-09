@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-10",
+  "checkedAtUTC": "2026-11-10T10:15:15Z",
+  "stage": 8,
+  "authorization": "EXPLICIT_OWNER_STAGE8_REQUEST",
+  "implementation": "LOCAL_EXPORTS_LOG_SETTINGS",
+  "localRegression": {
+    "passed": 96,
+    "failed": 0,
+    "stage8TestsIncluded": 12,
+    "provider": "SYNTHETIC_SHEETS_REAL_SERVICE"
+  },
+  "browser": {
+    "groupsPassed": 8,
+    "pageErrors": 0,
+    "googleTested": false
+  },
+  "artifacts": {
+    "xlsxSamples": 7,
+    "pdfSamples": 7,
+    "printHtmlSamples": 7,
+    "pdfPages": 56,
+    "pdfProvider": "LOCAL_CHROMIUM_SAME_APP_HTML",
+    "xlsxReader": "OPENPYXL",
+    "nativeExcelNewFilesVerified": false,
+    "googlePdfVerified": false,
+    "physicalPrintVerified": false
+  },
+  "sourceMatchesBuild": true,
+  "bootstrapDummyAdapterAndFaultPanelAbsent": true,
+  "manifestAndScopesUnchanged": true,
+  "google": {
+    "status": "BROWSER_ACCESS_HOST_UNAVAILABLE",
+    "sourceInstalled": false,
+    "mutationsThisRun": 0,
+    "newResources": 0,
+    "newSessions": 0,
+    "currentSourceVerified": false,
+    "pendingCommit": null,
+    "privateAccessVerifiedThisRun": false
+  },
+  "pendingGoogleStages": [
+    6,
+    7,
+    8
+  ],
+  "stage8Closed": false,
+  "stage9Started": false,
+  "sourceBuild": {
+    "stage": 8,
+    "files": [
+      {
+        "name": "Code.gs",
+        "sha256": "7d66a88abb76ec3fef0702b5d51ac013489e364bbe55178883ac6ff5d3f471f5"
+      },
+      {
+        "name": "UserApp.html",
+        "sha256": "fa2868aaf4436f1bfbaf5eaf84f4f2cc5bd1afb1910735e1077f1c2f33dac4a0"
+      },
+      {
+        "name": "appsscript.json",
+        "sha256": "3975178ac392671568740ed14f930dc47e769116a9554eac5b9d1be6c7a736e2"
+      }
+    ]
+  }
+}

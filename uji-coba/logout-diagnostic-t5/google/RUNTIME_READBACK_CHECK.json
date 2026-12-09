@@ -1,0 +1,9 @@
+{
+  "codeAndHtmlMatch": true,
+  "manifestMatches": true,
+  "webapp": {
+    "executeAs": "USER_DEPLOYING",
+    "access": "MYSELF"
+  },
+  "codeSHA256": "9c099df5ed49606a5b1f26fe5b54633240d62458661f96841874fc2d4fb9c65d"
+}

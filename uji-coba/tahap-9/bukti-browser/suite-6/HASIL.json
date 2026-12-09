@@ -1,0 +1,43 @@
+{
+  "provider": "LOCAL_FAKE_SHEETS_REAL_SERVICE",
+  "results": [
+    {
+      "case": "LOGIN_REAL_SERVICE_LOCAL",
+      "result": "PASS"
+    },
+    {
+      "case": "SAVE_ZERO_PROGRESS",
+      "result": "PASS"
+    },
+    {
+      "case": "CONFIRM_DONE_COMMA_RESPONSE_LOSS_VERIFY",
+      "result": "PASS"
+    },
+    {
+      "case": "EDIT_SAME_RECORD",
+      "result": "PASS"
+    },
+    {
+      "case": "TWO_TABS_VERSION_CONFLICT_SESSION_ISOLATION",
+      "result": "PASS"
+    },
+    {
+      "case": "DELETE_CONFIRM_ATOMIC",
+      "result": "PASS"
+    },
+    {
+      "case": "RECAP_12_COLUMNS_CARDS",
+      "result": "PASS"
+    },
+    {
+      "case": "LOGOUT_CLOSE_PROTECTED",
+      "result": "PASS"
+    },
+    {
+      "case": "SESSION_EXPIRED_CLEARS_PROTECTED",
+      "result": "PASS"
+    }
+  ],
+  "pageErrors": [],
+  "googleTested": false
+}
